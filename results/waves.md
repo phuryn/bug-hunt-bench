@@ -4768,3 +4768,28 @@ Effort. In these runs the main conversation thought 110,817 to 141,805 tokens pe
 Paused legs. Five legs (xhigh run 2 both repos, xhigh run 3 repo 1, high run 2 both repos) were ended mid-task after 12 to 14 minutes so the legs ahead of them could finish inside the subscription's usage window, and continued 18 to 25 minutes later on their own conversations. Their walls exclude the pause.
 
 Cost is a list estimate at Google's gemini-4-neon rate ($3 input, $0.15 cached, $15 output per million) from the CLI's own per-step token counts, sub-agents included; on the Argon rows those counts read 10 to 38% below Google's per-call usage, so it may still read low. Walls come from cloud machines and do not compare directly with the laptop rows. Judged by Grok (grok-4.7), the judge of the Nov 19 rows. Xhigh and high are featured; medium and low are not.
+
+## Gemini 4 Neon — all four levels again on Antigravity CLI 1.5.20: xhigh and high means of 5, medium and low means of 3 (Dec 1-2)
+
+Google's Gemini 4 Neon at all four thinking levels through the Antigravity CLI 1.5.20, signed in with a Google AI Ultra subscription (no API key), one Linux cloud machine per leg, the setup of the Nov 25 rows (1.5.16). The prompt, model strings, timeout, price table and judge are the same. Every leg read CLI version 1.5.20.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Gemini 4 Neon (xhigh effort, Antigravity CLI 1.5.20) - mean of 5 | Antigravity CLI 1.5.20 | **60.4** / 105 | 22.8 / 45 | 37.6 / 60 | 69.1 min | $34.13 |
+| Gemini 4 Neon (xhigh effort, Antigravity CLI 1.5.16) - mean of 3 (superseded) | Antigravity CLI 1.5.16 | 61 / 105 | 22.3 / 45 | 38.7 / 60 | 55.5 min | $34.42 |
+| Gemini 4 Neon (high effort, Antigravity CLI 1.5.20) - mean of 5 | Antigravity CLI 1.5.20 | **57.6** / 105 | 22.2 / 45 | 35.4 / 60 | 45.1 min | $31.71 |
+| Gemini 4 Neon (high effort, Antigravity CLI 1.5.16) - mean of 3 (superseded) | Antigravity CLI 1.5.16 | 56 / 105 | 21.3 / 45 | 34.7 / 60 | 37.2 min | $20.33 |
+| Gemini 4 Neon (medium effort, Antigravity CLI 1.5.20) - mean of 3 | Antigravity CLI 1.5.20 | **44** / 105 | 18.7 / 45 | 25.3 / 60 | 27.4 min | $11.26 |
+| Gemini 4 Neon (medium effort, Antigravity CLI 1.5.16) - mean of 3 (superseded) | Antigravity CLI 1.5.16 | 48.3 / 105 | 19.3 / 45 | 29 / 60 | 22.6 min | $11.10 |
+| Gemini 4 Neon (low effort, Antigravity CLI 1.5.20) - mean of 3 | Antigravity CLI 1.5.20 | **29.7** / 105 | 13 / 45 | 16.7 / 60 | 11.8 min | $5.03 |
+| Gemini 4 Neon (low effort, Antigravity CLI 1.5.16) - mean of 3 (superseded) | Antigravity CLI 1.5.16 | 29.7 / 105 | 14 / 45 | 15.7 / 60 | 10.8 min | $4.36 |
+
+Runs: xhigh 61, 63, 60, 59 and 59; high 57, 62, 59, 53 and 57; medium 43, 48 and 41; low 28, 31 and 30 of 105.
+
+What it shows. Against 1.5.16 the scores moved xhigh -0.6, high +1.6, medium -4.3, low +0.0, within the run-to-run spread. Cost per run (1.5.16 in brackets): xhigh $34.13 ($34.42), high $31.71 ($20.33), medium $11.26 ($11.10), low $5.03 ($4.36). High's rise is the one clear change: every 1.5.20 high run cost more than every 1.5.16 high run. Wall per run rose at every level (xhigh +25%, high +21%, medium +21%, low +9%). Cache hit rate, the share of input tokens read from cache with sub-agents included (1.5.16 in brackets): xhigh 94.9% (93.3%), high 93.6% (92.3%), medium 89.1% (89.2%), low 81.7% (81.5%). The cache moved by under two points at every level; cost follows how many tokens a run reads, sub-agents included. xhigh and high got two extra runs each because at three runs high cost more than xhigh; at five it costs less.
+
+The four Nov 25 rows are superseded and stay in the receipts; no score is retracted.
+
+Effort. In these runs the main conversation thought xhigh 107,552 to 159,486; high 56,429 to 73,317; medium 19,336 to 27,085; low 5,668 to 7,366 tokens per run, no overlap.
+
+Cost is a list estimate at Google's gemini-4-neon rate ($3 input, $0.15 cached, $15 output per million) from the CLI's own per-step token counts, sub-agents included. xhigh run 3 was cancelled 13 minutes in to save the subscription's usage window and rerun from scratch; the published run is the rerun. Judged by Grok (grok-4.7), blind, the judge of the Nov 25 rows. Published on Pawel's word ("Publish and replace old rows"); xhigh and high take over the featured spots of the rows they supersede.

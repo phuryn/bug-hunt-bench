@@ -240,3 +240,7 @@ GPT-6.2 Astra (low effort) - mean of 3,Codex CLI,27.7,2.3,0.0,27.0,0,8.7,3.25
 "Gemini 4 Neon (medium effort, Antigravity CLI 1.5.16) - mean of 3",Antigravity CLI,29.0,1.0,1.7,15.0,0,14.3,7.38
 "Gemini 4 Neon (high effort, Antigravity CLI 1.5.16) - mean of 3",Antigravity CLI,34.7,1.7,0.3,24.3,0,21.1,12.31
 "Gemini 4 Neon (xhigh effort, Antigravity CLI 1.5.16) - mean of 3",Antigravity CLI,38.7,3.3,0.0,29.0,0,30.4,22.9
+"Gemini 4 Neon (xhigh effort, Antigravity CLI 1.5.20) - mean of 5",Antigravity CLI,37.6,2.4,0.6,32.6,0,37.9,18.48
+"Gemini 4 Neon (high effort, Antigravity CLI 1.5.20) - mean of 5",Antigravity CLI,35.4,2.2,0.0,30.2,0,27.5,17.43
+"Gemini 4 Neon (medium effort, Antigravity CLI 1.5.20) - mean of 3",Antigravity CLI,25.3,0.3,3.3,19.0,0,16.8,7.06
+"Gemini 4 Neon (low effort, Antigravity CLI 1.5.20) - mean of 3",Antigravity CLI,16.7,1.7,2.0,3.0,0,7.6,3.18
