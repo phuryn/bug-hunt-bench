@@ -1,0 +1,5 @@
+harness,version,runs,fixed_run_1,fixed_run_2,fixed_run_3,mean_fixed,wall_minutes_per_run,cost_per_run_usd
+opencode,2.4.4,3,44,38,41,41.0,71,9.63
+pi,1.5.2,1,40,,,40.0,64,9.72
+mini-harness,1.2.1,3,36,38,36,36.7,96,12.51
+claude-code,2.1.321,3,38,34,33,35.0,63,7.99

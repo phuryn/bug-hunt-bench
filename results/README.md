@@ -16,6 +16,7 @@ place, marked.
 | `judge-calibration.md` | The judge-routing controls: re-judging under a second vendor reproduced every published arm exactly. |
 | `effort-dial-probes/` | Per serving path, whether the reasoning-effort parameter does anything: token sweeps, zero-token ACP readbacks, wire readbacks, ceiling checks. Index in its README. |
 | `waves.md` | The findings, wave by wave, as written when each wave landed. |
+| `harness-comparisons/` | The same model in several harnesses (DeepSeek V4.1 Flash 1017, Amazon Ergo 1.0): per-run scores, wall clock and cost per harness, behind the site's Harness Comparisons pages. |
 
 ## Columns that need a definition
 
