@@ -1,13 +1,13 @@
 # Bug Hunt Bench · Amazon Ergo 1.0
 
 [Bug Hunt Bench](https://bughunt.productcompass.pm/) plants 105 bugs in two codebases (45 and 60) and counts how many an
-agent fixes; a blind judge grades each fix from the agent's diff, not from its report. Three runs per harness (one for
-Pi), Amazon Ergo 1.0 on OpenRouter pinned to Amazon Bedrock, with no effort setting sent.
+agent fixes; a blind judge grades each fix from the agent's diff, not from its report. Three runs per harness, Amazon
+Ergo 1.0 on OpenRouter pinned to Amazon Bedrock, with no effort setting sent.
 
 | Harness | Version | Run 1 | Run 2 | Run 3 | Mean fixed, of 105 | Wall min per run | Cost per run |
 |---|---|---|---|---|---|---|---|
 | OpenCode 2 | 2.4.4 | 44 | 38 | 41 | **41.0** | 71 | $9.63 |
-| Pi | 1.5.2 | 40 | – | – | **40.0** | 64 | $9.72 |
+| Pi | 1.5.2 | 40 | 46 | 34 | **40.0** | 65 | $9.76 |
 | Mini Harness | 1.2.1 | 36 | 38 | 36 | **36.7** | 96 | $12.51 |
 | Claude Code | 2.1.321 | 38 | 34 | 33 | **35.0** | 63 | $7.99 |
 

@@ -7,4 +7,4 @@ the rest.
 | Model | Runs per harness | Harnesses | Folder | Page |
 |---|---|---|---|---|
 | DeepSeek V4.1 Flash 1017 | 5 | 10 | [deepseek-v4.1-flash-1017](deepseek-v4.1-flash-1017/) | [site](https://bughunt.productcompass.pm/harness/bug-hunt-bench-deepseek-v4-1-flash-1017) |
-| Amazon Ergo 1.0 | 1–3 | 4 | [amazon-ergo-1.0](amazon-ergo-1.0/) | [site](https://bughunt.productcompass.pm/harness/bug-hunt-bench-amazon-ergo-1-0) |
+| Amazon Ergo 1.0 | 3 | 4 | [amazon-ergo-1.0](amazon-ergo-1.0/) | [site](https://bughunt.productcompass.pm/harness/bug-hunt-bench-amazon-ergo-1-0) |
