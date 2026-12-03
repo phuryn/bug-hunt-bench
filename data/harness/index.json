@@ -16,13 +16,12 @@
     "bench": "Bug Hunt Bench",
     "model": "Ergo 1.0",
     "harness_count": 4,
-    "runs_per_harness": null,
+    "runs_per_harness": 3,
     "title": "Bug Hunt Bench · Ergo 1.0",
     "board_model": "Ergo 1.0",
     "score_total": 105,
     "other_harness_count": 3,
-    "updated": "2026-12-03",
-    "runs_label": "1–3 runs each"
+    "updated": "2026-12-04"
   },
   {
     "slug": "terminal-bench-2-1-claude-haiku-5-5",
