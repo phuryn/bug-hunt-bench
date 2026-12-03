@@ -1,0 +1,14 @@
+Amazon Ergo 1.0 (amazon/ergo-1.0) via OpenRouter pinned to Amazon Bedrock, Claude Code 2.1.335 through a local OpenRouter shim
+Wire-tapped 2026-12-03 with a wire tap on both sides of the proxy, one `claude -p` read-and-answer task each.
+
+WHAT CLAUDE CODE SENDS WITH NO --effort FLAG (tap between the CLI and the proxy):
+  thinking={'type': 'adaptive', 'display': 'omitted'} output_config={'effort': 'high'} reasoning=None max_tokens=64000
+  thinking={'type': 'adaptive', 'display': 'omitted'} output_config={'effort': 'high'} reasoning=None max_tokens=64000
+
+WHAT REACHES OPENROUTER WITH --strip-effort (tap between the proxy and OpenRouter):
+  thinking=None output_config=None reasoning=None keys=['context_management', 'max_tokens', 'messages', 'metadata', 'model', 'provider', 'stream', 'system', 'tools']
+  thinking=None output_config=None reasoning=None keys=['context_management', 'max_tokens', 'messages', 'metadata', 'model', 'provider', 'stream', 'system', 'tools']
+
+READING: the arm runs Ergo at the route's own default effort - no effort or thinking field is sent. Ergo always reasons (model card: fixed
+reasoning effort), and Bedrock documents reasoning_effort low|medium|high|xhigh|max. Label: effort=default, no tier asserted.
+Whether the default behaves like a named tier is a separate sweep (the effort probe, levels none,low,high,max, n=5).

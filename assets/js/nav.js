@@ -22,7 +22,9 @@ comparisonIndex.then((reports) => {
   for (const report of reports) {
     const link = links.find((item) => item.getAttribute('href') === `/harness/${report.slug}`);
     if (!link) continue;
-    link.querySelector('.navmenu__meta').textContent = report.board_model
+    link.querySelector('.navmenu__meta').textContent = report.runs_label
+      ? `${report.harness_count} harnesses · ${report.runs_label}`
+      : report.board_model
       ? `${report.harness_count} harnesses · ${report.runs_per_harness} high-effort runs each`
       : `${report.harness_count} harnesses · ${report.score_total} tasks · ${report.runs_per_harness} passes each`;
   }

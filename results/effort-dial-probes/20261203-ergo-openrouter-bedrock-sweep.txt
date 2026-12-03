@@ -1,0 +1,13 @@
+Amazon Ergo 1.0 (amazon/ergo-1.0) via OpenRouter Chat Completions, pinned to Amazon Bedrock (allow_fallbacks=false)
+Probe 2026-12-03: the effort probe --transport openrouter --model amazon/ergo-1.0 --provider "Amazon Bedrock" --levels none,low,high,max -n 5 --max-tokens 120000
+(an earlier pass at the default 8,000-token cap saturated at 8,000 on every call and was discarded)
+
+level=  (none)  reasoning_tok=[28961, 20427, 11799, 12011, 15790]  mean=17798  min=11799 max=28961  within-level=2.45x  wall_s=[68.8, 49.7, 30.6, 30.8, 38.5]
+level=     low  reasoning_tok=[10844, 6953, 26749, 9533, 14302]  mean=13676  min=6953 max=26749  within-level=3.85x  wall_s=[27.5, 19.4, 64.8, 26.1, 35.4]
+level=    high  reasoning_tok=[10048, 9116, 16948, 16003, 24769]  mean=15377  min=9116 max=24769  within-level=2.72x  wall_s=[27.0, 25.5, 41.8, 40.7, 62.0]
+level=     max  reasoning_tok=[20471, 12596, 14841, 23037, 35944]  mean=21378  min=12596 max=35944  within-level=2.85x  wall_s=[49.1, 31.0, 36.1, 56.8, 85.0]
+
+between-level ratio (max mean / min mean): 1.56x  — ~1x = INERT (V4-Flash/OR was 1.06x), >>1x = ACTIVE (Qwen/DashScope was ~10x)
+worst within-level spread: 3.85x  — the between-level number means NOTHING unless it clears this. grok-4.5/OR read 1.49x between vs 4.95x within = noise; grok-4.5/xAI read 3.49x between on NON-OVERLAPPING low-vs-medium samples = real. Compare the sample RANGES, not just the means.
+
+READING: INCONCLUSIVE, no tier separates. Every level overlaps every other (low 6,953-26,749; high 9,116-24,769; max 12,596-35,944; no parameter 11,799-28,961); between-level 1.56x does not clear the 3.85x within-level spread. The no-parameter default sits inside every range, so nothing here says it behaves like medium or any named tier. The bench arms send no effort field (label: default).

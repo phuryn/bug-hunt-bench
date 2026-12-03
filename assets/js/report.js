@@ -1,12 +1,12 @@
 /* The report keeps every harness in view. Shared renderers take the benchmark's
    score scale, measurement labels and per-run observations from the report data. */
-import { COLUMNS, GROUPS, el, fmtDate, runName, reportFootnotes } from './format.js?v=5919157f8a';
-import { renderColgroup, renderHead, renderBody } from './table.js?v=5919157f8a';
-import { AXES, renderScatter } from './scatter.js?v=5919157f8a';
-import { renderCoverage, coverageOrderNote, coverageSummaryNote } from './coverage.js?v=5919157f8a';
-import { initTheme } from './theme.js?v=5919157f8a';
-import { exportView } from './export-png.js?v=5919157f8a';
-import './nav.js?v=5919157f8a';
+import { COLUMNS, GROUPS, el, fmtDate, runName, reportFootnotes } from './format.js?v=11e9967a90';
+import { renderColgroup, renderHead, renderBody } from './table.js?v=11e9967a90';
+import { AXES, renderScatter } from './scatter.js?v=11e9967a90';
+import { renderCoverage, coverageOrderNote, coverageSummaryNote } from './coverage.js?v=11e9967a90';
+import { initTheme } from './theme.js?v=11e9967a90';
+import { exportView } from './export-png.js?v=11e9967a90';
+import './nav.js?v=11e9967a90';
 
 const $ = (id) => document.getElementById(id);
 const names = (runs) => new Intl.ListFormat('en').format(runs.map(runName).sort());
@@ -17,7 +17,7 @@ function renderIntro(meta, runs) {
     : 'the same planted bugs across both repositories';
   $('report-lede').textContent =
     `Every run uses ${meta.model} at ${meta.effort} effort on ${setup}. `
-    + `Only the harness varies, with ${meta.runs_per_harness} runs for each of ${meta.harness_count} harnesses.`;
+    + `Only the harness varies, with ${runsPhrase(meta)}.`;
   if (meta.task_names) {
     const counted = runs.filter((run) => Number.isFinite(run.turns));
     if (meta.has_turns) {
@@ -36,8 +36,14 @@ function renderIntro(meta, runs) {
   $('report-time-note').textContent = meta.time_note;
 }
 
+/* Most reports run every harness the same number of times. One that does not (Ergo 1.0: one run for Pi,
+   three for the rest) carries `runs_text`, which names the counts per harness, and no `runs_per_harness`. */
+const runsPhrase = (meta) => meta.runs_text
+  || `${meta.runs_per_harness} runs for each of ${meta.harness_count} harnesses`;
+
 function scoreNote(meta) {
-  return `The bar shows the mean of ${meta.runs_per_harness} runs on a shared scale out of ${meta.score_total}. Each dot marks one run, with a lane for each run so equal scores stay visible.`;
+  const runs = meta.runs_text ? 'each harness’s runs' : `${meta.runs_per_harness} runs`;
+  return `The bar shows the mean of ${runs} on a shared scale out of ${meta.score_total}. Each dot marks one run, with a lane for each run so equal scores stay visible.`;
 }
 
 function renderKeys(meta, runs) {

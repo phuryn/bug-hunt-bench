@@ -8,9 +8,9 @@
    straight at them: a reader who clicks "cost tag" under the table should land
    on that definition, not at the top of this page. */
 
-import { glossaryTerm, fmtDate, el } from './format.js?v=5919157f8a';
-import { initTheme } from './theme.js?v=5919157f8a';
-import './nav.js?v=5919157f8a';
+import { glossaryTerm, fmtDate, el } from './format.js?v=11e9967a90';
+import { initTheme } from './theme.js?v=11e9967a90';
+import './nav.js?v=11e9967a90';
 
 const $ = (id) => document.getElementById(id);
 

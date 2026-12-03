@@ -12,11 +12,11 @@ import {
   COLUMNS, GROUPS, TOTALS, BAR_SCALE_NOTE, NOTE_MARK, fmtCost, fmtWall, fmtInt,
   fmtDate, barRatio, barScales, effortSuffix, compareRuns, firstSentence,
   costSentence, segmentsText, runName, reportRunNotes, reportFootnotes,
-} from './format.js?v=5919157f8a';
-import { scatterLayout, resolveAxis } from './scatter.js?v=5919157f8a';
-import { coverageLayout, coverageOrderNote, coverageSummaryNote, coverageColor } from './coverage.js?v=5919157f8a';
-import { runColor, activeTheme } from './theme.js?v=5919157f8a';
-import { nRuns } from './table.js?v=5919157f8a';
+} from './format.js?v=11e9967a90';
+import { scatterLayout, resolveAxis } from './scatter.js?v=11e9967a90';
+import { coverageLayout, coverageOrderNote, coverageSummaryNote, coverageColor } from './coverage.js?v=11e9967a90';
+import { runColor, activeTheme } from './theme.js?v=11e9967a90';
+import { nRuns } from './table.js?v=11e9967a90';
 
 const SCALE = 2;
 const PAD = 32;
@@ -842,7 +842,8 @@ export async function exportView({
   const subtitle = report ? `Harness Comparisons · ${report.viewName}` : isCoverage
     ? 'Which of the 105 planted bugs each run fixed, and where models overlap.'
     : 'Planted bugs only — unplanted fixes are never added to the score.';
-  const runsLine = report ? `${meta.harness_count} harnesses × ${meta.runs_per_harness} runs each` : null;
+  const runsLine = report
+    ? `${meta.harness_count} harnesses × ${meta.runs_label || `${meta.runs_per_harness} runs each`}` : null;
   ctx.__y = drawHeader(ctx, T, w, title, subtitle, { updatedLong: fmtDate(meta.updated) }, siteUrl, runsLine);
 
   if (isChart) drawScatter(ctx, T, runs, allRuns, w, axis, defLines, reportChart);

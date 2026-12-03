@@ -244,3 +244,4 @@ GPT-6.2 Astra (low effort) - mean of 3,Codex CLI,46.3,18.7,27.7,39.0,17.7,7.28
 "Gemini 4 Neon (high effort, Antigravity CLI 1.5.20) - mean of 5",Antigravity CLI,57.6,22.2,35.4,43.2,45.1,31.71
 "Gemini 4 Neon (medium effort, Antigravity CLI 1.5.20) - mean of 3",Antigravity CLI,44.0,18.7,25.3,24.3,27.4,11.26
 "Gemini 4 Neon (low effort, Antigravity CLI 1.5.20) - mean of 3",Antigravity CLI,29.7,13.0,16.7,4.7,11.8,5.03
+Ergo 1.0 - mean of 3,OpenCode 2 / OpenRouter,41.0,18.3,22.7,38.3,70.8,9.63

@@ -4793,3 +4793,22 @@ The four Nov 25 rows are superseded and stay in the receipts; no score is retrac
 Effort. In these runs the main conversation thought xhigh 107,552 to 159,486; high 56,429 to 73,317; medium 19,336 to 27,085; low 5,668 to 7,366 tokens per run, no overlap.
 
 Cost is a list estimate at Google's gemini-4-neon rate ($3 input, $0.15 cached, $15 output per million) from the CLI's own per-step token counts, sub-agents included. xhigh run 3 was cancelled 13 minutes in to save the subscription's usage window and rerun from scratch; the published run is the rerun. Judged by Grok (grok-4.7), blind, the judge of the Nov 25 rows. Published on Pawel's word ("Publish and replace old rows"); xhigh and high take over the featured spots of the rows they supersede.
+
+## Amazon Ergo 1.0 — four harnesses, OpenCode 2 on the board (Dec 3)
+
+Amazon's open-weights Ergo 1.0 (`amazon/ergo-1.0`, released December 1) on OpenRouter, every model call pinned to Amazon Bedrock with fallbacks off and no effort parameter (Ergo reasons by default). Amazon's own agent, Kiro, offers Ergo only as a preview on its paid plans and was not tested. Ergo ran in four other harnesses, all through OpenRouter on the same host with no effort parameter, each leg on its own Linux cloud machine. The board shows the best of the four, OpenCode 2; the comparison page shows all four.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Ergo 1.0 - mean of 3 | OpenCode 2.4.4 | **41.0** / 105 | 18.3 / 45 | 22.7 / 60 | 70.8 min | $9.63 |
+| Ergo 1.0 (one run) | Pi 1.5.2 | 40.0 / 105 | 20.0 / 45 | 20.0 / 60 | 64.2 min | $9.72 |
+| Ergo 1.0 (mean of 3) | Mini Harness 1.2.1 | 36.7 / 105 | 17.0 / 45 | 19.7 / 60 | 95.8 min | $12.51 |
+| Ergo 1.0 (mean of 3) | Claude Code 2.1.321 | 35.0 / 105 | 15.0 / 45 | 20.0 / 60 | 63.1 min | $7.99 |
+| DeepSeek V4.1 Flash 1017 (max effort, DeepSeek Harness) - mean of 7 | DeepSeek Harness / DeepSeek API | 42.7 / 105 | 19 / 45 | 23.7 / 60 | 62.1 min | $1.84 |
+| Opus 5.5 (max effort) - mean of 3 | Claude Code | 41.7 / 105 | 19 / 45 | 22.7 / 60 | 66.9 min | $58.53 |
+
+OpenCode 2 runs: 44, 38 and 41 of 105 (repo 1: 21, 17 and 17 - repo 2: 23, 21 and 24).
+
+What it shows. Ergo 1.0 averages 41.0 of 105 in OpenCode 2, just under Opus 5.5 at max (41.7) and DeepSeek V4.1 Flash 1017 at max (42.7), which costs about a fifth as much a run. The harness moves it by about six points: OpenCode 2's weakest run (38) equals Claude Code's best. Pi's single run (40) sits inside OpenCode 2's range, so the order of those two is not settled.
+
+Cost is a list estimate at Amazon Bedrock's price as OpenRouter shows it ($1 input, $1.25 cache write, $0.03 cache read, $3 output per million); OpenRouter's own charges for the same calls were within about 1%. Judged by grok-4.7, blinded to the arm's identity.

@@ -44,6 +44,16 @@
   status = 301
 
 [[redirects]]
+  from = "/harness/bug-hunt-bench-amazon-ergo-1-0"
+  to = "/harness/bug-hunt-bench-amazon-ergo-1-0.html"
+  status = 200
+
+[[redirects]]
+  from = "/harness/bug-hunt-bench-amazon-ergo-1-0.html"
+  to = "/harness/bug-hunt-bench-amazon-ergo-1-0"
+  status = 301
+
+[[redirects]]
   from = "/harness/terminal-bench-2-1-claude-haiku-5-5"
   to = "/harness/terminal-bench-2-1-claude-haiku-5-5.html"
   status = 200

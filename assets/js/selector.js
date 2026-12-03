@@ -40,8 +40,8 @@
    model's efforts to behave "just like the whole provider" is asking for exactly
    this, at both levels. */
 
-import { el, fmtDate, effortSuffix, harnessShort } from './format.js?v=5919157f8a';
-import { runColor } from './theme.js?v=5919157f8a';
+import { el, fmtDate, effortSuffix, harnessShort } from './format.js?v=11e9967a90';
+import { runColor } from './theme.js?v=11e9967a90';
 
 const OTHER_MAX_RUNS = 3;
 const OTHER_LABEL = 'Other';
@@ -146,7 +146,11 @@ function subGroup(id, title, all, opts, nameRows) {
   const { selected, onToggle, onGroupToggle, matches, searching, comparisons } = opts;
   const group = all.filter(matches);
   if (!group.length) return null;
-  const link = !nameRows && comparisonLink(comparisons.get(title));
+  /* Inside OTHER the heading names the vendor, so the report is found by the rows' one model (Ergo 1.0, the
+     only Amazon model: its vendor is small enough to fold into OTHER). A vendor with several models gets none. */
+  const models = new Set(all.map((r) => r.model));
+  const report = nameRows ? (models.size === 1 ? comparisons.get([...models][0]) : null) : comparisons.get(title);
+  const link = comparisonLink(report);
   if (all.length === 1) {
     const row = runRow(group[0], selected, onToggle, { showName: true, showSwatch: true });
     return link ? el('div', {}, [row, link]) : row;
