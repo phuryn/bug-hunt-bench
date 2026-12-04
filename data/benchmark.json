@@ -57,6 +57,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "xhigh",
@@ -232,7 +233,8 @@
       "harness_version": "Antigravity CLI 1.5.11",
       "model_id": "gemini-4-neon-xhigh",
       "group_rank": 1,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.2 Astra (max effort) - mean of 3",
@@ -241,6 +243,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -416,7 +419,8 @@
       "harness_version": "codex-cli 0.166.0",
       "model_id": "gpt-6.2-astra",
       "group_rank": 0,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Neon (xhigh effort, Antigravity CLI 1.5.16) - mean of 3",
@@ -425,6 +429,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "xhigh",
@@ -592,7 +597,8 @@
       "harness_version": "Antigravity CLI 1.5.16",
       "model_id": "gemini-4-neon-xhigh",
       "group_rank": 1,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Neon (xhigh effort, Antigravity CLI 1.5.20) - mean of 5",
@@ -601,6 +607,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "xhigh",
@@ -774,7 +781,8 @@
       "harness_version": "Antigravity CLI 1.5.20",
       "model_id": "gemini-4-neon-xhigh",
       "group_rank": 1,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.2 Astra (xhigh effort) - mean of 5",
@@ -783,6 +791,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "xhigh",
@@ -952,7 +961,8 @@
       "harness_version": "codex-cli 0.166.0",
       "model_id": "gpt-6.2-astra",
       "group_rank": 1,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.2 Astra (xhigh effort) - mean of 3",
@@ -961,6 +971,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "xhigh",
@@ -1128,7 +1139,8 @@
       "harness_version": "codex-cli 0.166.0",
       "model_id": "gpt-6.2-astra",
       "group_rank": 1,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.2 Astra (high effort) - mean of 5",
@@ -1137,6 +1149,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "high",
@@ -1312,7 +1325,8 @@
       "harness_version": "codex-cli 0.166.0",
       "model_id": "gpt-6.2-astra",
       "group_rank": 2,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Fable 5.2 (max effort) - mean of 3",
@@ -1321,6 +1335,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -1488,7 +1503,8 @@
       "harness_version": "Claude Code 2.1.321",
       "model_id": "claude-fable-5-2",
       "group_rank": 0,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Neon (high effort, Antigravity CLI 1.5.20) - mean of 5",
@@ -1497,6 +1513,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "high",
@@ -1664,7 +1681,8 @@
       "harness_version": "Antigravity CLI 1.5.20",
       "model_id": "gemini-4-neon-high",
       "group_rank": 2,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Carbon (high effort, Antigravity CLI) - mean of 3",
@@ -1673,6 +1691,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "high",
@@ -1840,7 +1859,8 @@
       "harness_version": "agy 1.5.5",
       "model_id": "gemini-4-carbon",
       "group_rank": 102,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Neon (high effort, Antigravity CLI) - mean of 3",
@@ -1849,6 +1869,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "high",
@@ -2008,7 +2029,8 @@
       "harness_version": "Antigravity CLI 1.5.11",
       "model_id": "gemini-4-neon-high",
       "group_rank": 2,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Sonnet 5.5 (max effort)",
@@ -2017,6 +2039,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -2104,7 +2127,8 @@
       "harness_version": "Claude Code 2.1.283",
       "model_id": "claude-sonnet-5-5",
       "group_rank": 600,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Neon (high effort, Antigravity CLI 1.5.16) - mean of 3",
@@ -2113,6 +2137,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "high",
@@ -2272,7 +2297,8 @@
       "harness_version": "Antigravity CLI 1.5.16",
       "model_id": "gemini-4-neon-high",
       "group_rank": 2,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Carbon (medium effort, Antigravity CLI) - mean of 3",
@@ -2281,6 +2307,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "medium",
@@ -2442,7 +2469,8 @@
       "harness_version": "Antigravity CLI 1.5.5",
       "model_id": "gemini-4-carbon",
       "group_rank": 103,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Sonnet 5.5 (max effort) - mean of 2",
@@ -2451,6 +2479,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -2608,7 +2637,8 @@
       "harness_version": "Claude Code 2.1.283",
       "model_id": "claude-sonnet-5-5",
       "group_rank": 600,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.2 Sol (max effort) - mean of 3",
@@ -2617,6 +2647,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -2770,7 +2801,8 @@
       "harness_version": "codex-cli 0.166.0",
       "model_id": "gpt-6.2-sol",
       "group_rank": 200,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Sonnet 5.5 (max effort) - mean of 3",
@@ -2779,6 +2811,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -2940,7 +2973,8 @@
       "harness_version": "Claude Code 2.1.283",
       "model_id": "claude-sonnet-5-5",
       "group_rank": 600,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.2 Astra (medium effort) - mean of 3",
@@ -2949,6 +2983,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "medium",
@@ -3096,7 +3131,8 @@
       "harness_version": "codex-cli 0.166.0",
       "model_id": "gpt-6.2-astra",
       "group_rank": 3,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.2 Sol (high effort) - mean of 3",
@@ -3105,6 +3141,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "high",
@@ -3260,7 +3297,8 @@
       "harness_version": "codex-cli 0.166.0",
       "model_id": "gpt-6.2-sol",
       "group_rank": 202,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.2 Sol (xhigh effort) - mean of 3",
@@ -3269,6 +3307,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "xhigh",
@@ -3416,7 +3455,8 @@
       "harness_version": "codex-cli 0.166.0",
       "model_id": "gpt-6.2-sol",
       "group_rank": 201,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Fable 5.2 (xhigh effort) - mean of 3",
@@ -3425,6 +3465,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "xhigh",
@@ -3578,7 +3619,8 @@
       "harness_version": "Claude Code 2.1.321",
       "model_id": "claude-fable-5-2",
       "group_rank": 1,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Neon (medium effort, Antigravity CLI 1.5.16) - mean of 3",
@@ -3587,6 +3629,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "medium",
@@ -3728,7 +3771,8 @@
       "harness_version": "Antigravity CLI 1.5.16",
       "model_id": "gemini-4-neon-medium",
       "group_rank": 3,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Astra (max effort)",
@@ -3737,6 +3781,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -3815,7 +3860,8 @@
       "harness_version": null,
       "model_id": "gpt-6-astra",
       "group_rank": 100,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Neon (medium effort, Antigravity CLI) - mean of 3",
@@ -3824,6 +3870,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "medium",
@@ -3967,7 +4014,8 @@
       "harness_version": "Antigravity CLI 1.5.11",
       "model_id": "gemini-4-neon-medium",
       "group_rank": 3,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.2 Astra (low effort) - mean of 3",
@@ -3976,6 +4024,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "low",
@@ -4115,7 +4164,8 @@
       "harness_version": "codex-cli 0.166.0",
       "model_id": "gpt-6.2-astra",
       "group_rank": 4,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Carbon (low effort, Antigravity CLI) - mean of 3",
@@ -4124,6 +4174,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "low",
@@ -4271,7 +4322,8 @@
       "harness_version": null,
       "model_id": "gemini-4-carbon-low",
       "group_rank": 104,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.2 Sol (medium effort) - mean of 3",
@@ -4280,6 +4332,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "medium",
@@ -4419,7 +4472,8 @@
       "harness_version": "codex-cli 0.166.0",
       "model_id": "gpt-6.2-sol",
       "group_rank": 203,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Astra (max effort) - mean of 3",
@@ -4428,6 +4482,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -4571,7 +4626,8 @@
       "harness_version": null,
       "model_id": "gpt-6-astra",
       "group_rank": 100,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.1 Sol (max effort) - mean of 3",
@@ -4580,6 +4636,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -4721,7 +4778,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-sol",
       "group_rank": 300,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.1 Sol (max effort)",
@@ -4730,6 +4788,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -4804,7 +4863,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-sol",
       "group_rank": 300,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Neon (medium effort, Antigravity CLI 1.5.20) - mean of 3",
@@ -4813,6 +4873,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "medium",
@@ -4948,7 +5009,8 @@
       "harness_version": "Antigravity CLI 1.5.20",
       "model_id": "gemini-4-neon-medium",
       "group_rank": 3,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Muse Wonder Full 1.0 (max effort, Muse Code, Meta API)",
@@ -4957,6 +5019,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "max",
@@ -5031,7 +5094,8 @@
       "harness_version": "Muse Code 1.4.1",
       "model_id": "muse-wonder-full-1.0-contributor",
       "group_rank": 0,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "Muse Wonder Full 1.0 (xhigh effort, Muse Code, Meta API)",
@@ -5040,6 +5104,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "xhigh",
@@ -5114,7 +5179,8 @@
       "harness_version": "Muse Code 1.4.1",
       "model_id": "muse-wonder-full-1.0-contributor",
       "group_rank": 1,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Sol (max effort) - mean of 2",
@@ -5123,6 +5189,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -5260,7 +5327,8 @@
       "harness_version": "codex-cli 0.154.0",
       "model_id": "gpt-5.6-sol",
       "group_rank": 700,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Hydrogen (xhigh effort, Antigravity CLI)",
@@ -5269,6 +5337,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "xhigh",
@@ -5342,7 +5411,8 @@
       "harness_version": "agy 1.5.8",
       "model_id": "gemini-4-hydrogen-xhigh",
       "group_rank": 301,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Astra (xhigh effort)",
@@ -5351,6 +5421,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "xhigh",
@@ -5424,7 +5495,8 @@
       "harness_version": null,
       "model_id": "gpt-6-astra",
       "group_rank": 101,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Fable 5.2 (high effort) - mean of 2",
@@ -5433,6 +5505,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -5562,7 +5635,8 @@
       "harness_version": "Claude Code 2.1.321",
       "model_id": "claude-fable-5-2",
       "group_rank": 2,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (max effort)",
@@ -5571,6 +5645,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -5644,7 +5719,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 300,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Fable 5.1 (max effort)",
@@ -5653,6 +5729,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -5726,7 +5803,8 @@
       "harness_version": "Claude Code 2.1.251",
       "model_id": "claude-fable-5-1",
       "group_rank": 100,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "DeepSeek V4.1 Flash 1017 (max effort, DeepSeek Harness) - mean of 7",
@@ -5735,6 +5813,7 @@
       "vendor": "DeepSeek",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "harness": "DeepSeek Harness / DeepSeek API",
       "effort": "max",
@@ -5888,7 +5967,8 @@
       "harness_version": "dsh 0.2.1-rc.2",
       "model_id": "deepseek-flash",
       "group_rank": 0,
-      "vendor_color": "#5A3EC8"
+      "vendor_color": "#5A3EC8",
+      "open_weights_view": true
     },
     {
       "id": "GPT-6.1 Sol (xhigh effort) - mean of 3",
@@ -5897,6 +5977,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "xhigh",
@@ -6034,7 +6115,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-sol",
       "group_rank": 301,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Sol (max effort)",
@@ -6043,6 +6125,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -6115,7 +6198,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-sol",
       "group_rank": 700,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Muse Wonder Full 1.0 (max effort, Muse Code, Meta API) - mean of 2",
@@ -6124,6 +6208,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "max",
@@ -6249,7 +6334,8 @@
       "harness_version": "Muse Code 1.4.1",
       "model_id": "muse-wonder-full-1.0-contributor",
       "group_rank": 0,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (max effort) - mean of 3",
@@ -6258,6 +6344,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -6387,7 +6474,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 300,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Fable 5.2 (medium effort) - mean of 2",
@@ -6396,6 +6484,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "medium",
@@ -6523,7 +6612,8 @@
       "harness_version": "Claude Code 2.1.321",
       "model_id": "claude-fable-5-2",
       "group_rank": 3,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Muse Wonder Full 1.0 (xhigh effort, Muse Code, Meta API) - mean of 2",
@@ -6532,6 +6622,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "xhigh",
@@ -6661,7 +6752,8 @@
       "harness_version": "Muse Code 1.4.1",
       "model_id": "muse-wonder-full-1.0-contributor",
       "group_rank": 1,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.1 Sol (xhigh effort)",
@@ -6670,6 +6762,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "xhigh",
@@ -6741,7 +6834,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-sol",
       "group_rank": 301,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Ergo 1.0 - mean of 3",
@@ -6750,6 +6844,7 @@
       "vendor": "Amazon",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "Amazon-FMR/Ergo",
       "harness": "OpenCode 2 / OpenRouter",
       "effort": "default",
@@ -6891,7 +6986,8 @@
       "harness_version": "opencode-ai 2.4.4",
       "model_id": "amazon/ergo-1.0",
       "group_rank": 6,
-      "vendor_color": "#E8A020"
+      "vendor_color": "#E8A020",
+      "open_weights_view": true
     },
     {
       "id": "Fable 5.2 (low effort) - mean of 2",
@@ -6900,6 +6996,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "low",
@@ -7025,7 +7122,8 @@
       "harness_version": "Claude Code 2.1.321",
       "model_id": "claude-fable-5-2",
       "group_rank": 4,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (max effort) - mean of 2",
@@ -7034,6 +7132,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -7159,7 +7258,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 300,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.1 Terra (max effort) - mean of 3",
@@ -7168,6 +7268,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -7313,7 +7414,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-terra",
       "group_rank": 500,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Argon (high effort, Antigravity CLI) - mean of 3",
@@ -7322,6 +7424,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "high",
@@ -7457,7 +7560,8 @@
       "harness_version": "agy 1.3.5",
       "model_id": "gemini-4-argon-high",
       "group_rank": 202,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Argon (medium effort, Antigravity CLI) - mean of 3",
@@ -7466,6 +7570,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "medium",
@@ -7599,7 +7704,8 @@
       "harness_version": null,
       "model_id": "gemini-4-argon-medium",
       "group_rank": 203,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "DeepSeek V4.1 Flash 1017 (high effort, DeepSeek Harness) - mean of 5",
@@ -7608,6 +7714,7 @@
       "vendor": "DeepSeek",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "harness": "DeepSeek Harness / DeepSeek API",
       "effort": "high",
@@ -7755,7 +7862,8 @@
       "harness_version": "dsh 0.2.1-rc.2",
       "model_id": "deepseek-flash",
       "group_rank": 2,
-      "vendor_color": "#5A3EC8"
+      "vendor_color": "#5A3EC8",
+      "open_weights_view": true
     },
     {
       "id": "GPT-5.6 Sol (xhigh effort)",
@@ -7764,6 +7872,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "xhigh",
@@ -7833,7 +7942,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-sol",
       "group_rank": 701,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Sonnet 5.5 (xhigh effort)",
@@ -7842,6 +7952,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "xhigh",
@@ -7911,7 +8022,8 @@
       "harness_version": "Claude Code 2.1.283",
       "model_id": "claude-sonnet-5-5",
       "group_rank": 601,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.1 Sol (high effort)",
@@ -7920,6 +8032,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "high",
@@ -7988,7 +8101,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-sol",
       "group_rank": 302,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.1 Sol (high effort) - mean of 2",
@@ -7997,6 +8111,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "high",
@@ -8118,7 +8233,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-sol",
       "group_rank": 302,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.2 Sol (low effort) - mean of 3",
@@ -8127,6 +8243,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "low",
@@ -8258,7 +8375,8 @@
       "harness_version": "codex-cli 0.166.0",
       "model_id": "gpt-6.2-sol",
       "group_rank": 204,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Argon (medium effort, Antigravity CLI) - mean of 2",
@@ -8267,6 +8385,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "medium",
@@ -8378,7 +8497,8 @@
       "harness_version": null,
       "model_id": "gemini-4-argon-medium",
       "group_rank": 203,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Kimi K3.1 Pro (max effort, Moonshot API) - mean of 3",
@@ -8387,6 +8507,7 @@
       "vendor": "Moonshot AI",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "moonshotai/Kimi-K3.1-Pro",
       "harness": "Claude Code / Moonshot API",
       "effort": "max",
@@ -8512,7 +8633,8 @@
       "harness_version": "Claude Code 2.1.309",
       "model_id": "kimi-k3.1-pro",
       "group_rank": 0,
-      "vendor_color": "#9333EA"
+      "vendor_color": "#9333EA",
+      "open_weights_view": true
     },
     {
       "id": "Opus 5.5 (xhigh effort) - mean of 3",
@@ -8521,6 +8643,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "xhigh",
@@ -8640,7 +8763,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 301,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (xhigh effort) - mean of 2",
@@ -8649,6 +8773,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "xhigh",
@@ -8762,7 +8887,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 301,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Sonnet 5.5 (xhigh effort) - mean of 3",
@@ -8771,6 +8897,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "xhigh",
@@ -8892,7 +9019,8 @@
       "harness_version": "Claude Code 2.1.283",
       "model_id": "claude-sonnet-5-5",
       "group_rank": 601,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Argon (low effort, Antigravity CLI) - mean of 3",
@@ -8901,6 +9029,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "low",
@@ -9022,7 +9151,8 @@
       "harness_version": null,
       "model_id": "gemini-4-argon-low",
       "group_rank": 204,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Astra (high effort)",
@@ -9031,6 +9161,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "high",
@@ -9096,7 +9227,8 @@
       "harness_version": null,
       "model_id": "gpt-6-astra",
       "group_rank": 102,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (xhigh effort)",
@@ -9105,6 +9237,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "xhigh",
@@ -9170,7 +9303,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 301,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "DeepSeek V4.1 Flash 1017 (low effort, DeepSeek Harness) - mean of 5",
@@ -9179,6 +9313,7 @@
       "vendor": "DeepSeek",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "harness": "DeepSeek Harness / DeepSeek API",
       "effort": "low",
@@ -9314,7 +9449,8 @@
       "harness_version": "dsh 0.2.1-rc.2",
       "model_id": "deepseek-flash",
       "group_rank": 4,
-      "vendor_color": "#5A3EC8"
+      "vendor_color": "#5A3EC8",
+      "open_weights_view": true
     },
     {
       "id": "Sonnet 5.5 (high effort) - mean of 3",
@@ -9323,6 +9459,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -9434,7 +9571,8 @@
       "harness_version": "Claude Code 2.1.283",
       "model_id": "claude-sonnet-5-5",
       "group_rank": 602,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Astra (medium effort)",
@@ -9443,6 +9581,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "medium",
@@ -9507,7 +9646,8 @@
       "harness_version": null,
       "model_id": "gpt-6-astra",
       "group_rank": 103,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Sol (re-run Jul 31)",
@@ -9516,6 +9656,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "high",
@@ -9580,7 +9721,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-sol",
       "group_rank": 702,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Muse Spark 1.3 (max effort, Muse Code, Meta API) - mean of 3",
@@ -9589,6 +9731,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "max",
@@ -9712,7 +9855,8 @@
       "harness_version": "Muse Code 1.1.1 / Muse Code 1.2.1",
       "model_id": "muse-spark-1.3",
       "group_rank": 200,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Luna (max effort)",
@@ -9721,6 +9865,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -9784,7 +9929,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-luna",
       "group_rank": 900,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Muse Spark 1.3 (max effort, Muse Code, Meta API)",
@@ -9793,6 +9939,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "max",
@@ -9856,7 +10003,8 @@
       "harness_version": "Muse Code 1.1.1",
       "model_id": "muse-spark-1.3",
       "group_rank": 200,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "Fable 5.1",
@@ -9865,6 +10013,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -9928,7 +10077,8 @@
       "harness_version": "Claude Code 2.1.251",
       "model_id": "claude-fable-5-1",
       "group_rank": 102,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Hydrogen (xhigh effort, Antigravity CLI) - mean of 3",
@@ -9937,6 +10087,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "xhigh",
@@ -10064,7 +10215,8 @@
       "harness_version": "agy 1.5.8",
       "model_id": "gemini-4-hydrogen-xhigh",
       "group_rank": 301,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Muse Spark 1.3 (max effort, Muse Code, Meta API) - mean of 5",
@@ -10073,6 +10225,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "max",
@@ -10204,7 +10357,8 @@
       "harness_version": "Muse Code 1.1.1 / Muse Code 1.2.1 / Muse Code 1.3.0",
       "model_id": "muse-spark-1.3",
       "group_rank": 200,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "Union Alpha (stealth; free)",
@@ -10213,6 +10367,7 @@
       "vendor": "Unbiased",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -10275,7 +10430,8 @@
       "harness_version": "Claude Code 2.1.274",
       "model_id": "stealth/union-alpha",
       "group_rank": 6,
-      "vendor_color": "#EC13EC"
+      "vendor_color": "#EC13EC",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Argon (low effort, Antigravity CLI)",
@@ -10284,6 +10440,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "low",
@@ -10346,7 +10503,8 @@
       "harness_version": null,
       "model_id": "gemini-4-argon-low",
       "group_rank": 204,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Sol (max effort)",
@@ -10355,6 +10513,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -10417,7 +10576,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-sol",
       "group_rank": 400,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Sonnet 5.5 (high effort)",
@@ -10426,6 +10586,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -10488,7 +10649,8 @@
       "harness_version": "Claude Code 2.1.283",
       "model_id": "claude-sonnet-5-5",
       "group_rank": 602,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (high effort) - mean of 2",
@@ -10497,6 +10659,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -10602,7 +10765,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 302,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (high effort)",
@@ -10611,6 +10775,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -10673,7 +10838,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 302,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Terra (max effort)",
@@ -10682,6 +10848,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -10744,7 +10911,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-terra",
       "group_rank": 800,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (high effort) - mean of 3",
@@ -10753,6 +10921,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -10860,7 +11029,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 302,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Muse Wonder 1.0 (max effort, Muse Code, Meta API) - mean of 3",
@@ -10869,6 +11039,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "max",
@@ -10984,7 +11155,8 @@
       "harness_version": "Muse Code 1.4.1",
       "model_id": "muse-wonder-1.0 / muse-wonder-1.0-contributor",
       "group_rank": 100,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Luna (max effort) - mean of 2",
@@ -10993,6 +11165,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -11104,7 +11277,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-luna",
       "group_rank": 900,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Luna (max effort) - mean of 3",
@@ -11113,6 +11287,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -11226,7 +11401,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-luna",
       "group_rank": 900,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "MiniMax M4 (max effort, MiniMax API) - mean of 3",
@@ -11234,7 +11410,8 @@
       "model": "MiniMax M4",
       "vendor": "MiniMax",
       "local": false,
-      "open_weights": false,
+      "open_weights": true,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code / MiniMax API",
       "effort": "max",
@@ -11255,7 +11432,7 @@
       "ceiling": true,
       "featured": true,
       "superseded": null,
-      "caveat": "Mean of 3 runs (34, 29 and 31 of 105), spread 5. Effort max is the top of MiniMax's validated list and M4's default; max above high was not shown. Cost is a list-price estimate: the runs used a subscription quota and account credit, not a per-run bill. Judged by Grok.",
+      "caveat": "Mean of 3 runs (34, 29 and 31 of 105), spread 5. Effort max is the top of MiniMax's validated list and M4's default; max above high was not shown. Cost is a list-price estimate: the runs used a subscription quota and account credit, not a per-run bill. Judged by Grok. Open weights expected, not yet released: MiniMax released the weights of every earlier M-series model.",
       "note": "MiniMax's M4 (model id MiniMax-M4) at max effort through Claude Code 2.1.321, pointed straight at MiniMax's own Anthropic-compatible API with a MiniMax M Plan key - no proxy, no aggregator - each repo on its own Linux cloud machine. MEAN OF 3 RUNS: Runs scored 34, 29 and 31 of 105 (repo 1: 18, 14, 13 - repo 2: 16, 15, 18). Mean 31.3, range 5. *** THE REPLICATES ARE IDENTICAL TO THE FIRST RUN *** same model, key, endpoint, effort, CLI build, prompt, timeout, price table and blind judge; only the arm name differs, so the spread is run-to-run variance. *** EFFORT max IS THE TOP OF A VALIDATED LIST *** Claude Code sends output_config.effort=max with adaptive thinking. MiniMax's endpoint rejects an invented tier, and ultra, with HTTP 400 naming low, medium, high, xhigh and max, and max is M4's documented default; thinking cannot be switched off. On a probe through the same path low and max do not overlap in reasoning length, so the dial binds; whether max thinks longer than high was not shown (3 samples each, overlapping). Claude Code does not recognise the model and caps each call at 32,000 output tokens, thinking included. *** 529 OVERLOADED *** MiniMax answered 17 requests in run 1 with HTTP 529 overloaded, 0 in run 2 and 0 in run 3; Claude Code retried each and no call failed. *** WALL, COST AND TURNS *** walls 55.5, 67.4 and 57.7 minutes (both repos added); turns 376, 459 and 405. *** GENUINE EXTRAS *** 7, 7 and 5 across the runs, never folded into the score. *** COST IS A LIST ESTIMATE *** Claude Code's token counts at MiniMax's pay-as-you-go list price: $0.80 input, $0.05 cache read, $3.10 output per million; MiniMax caches automatically and prices every uncached input token at the input rate, so cache writes cost the input rate. Runs $7.61, $9.21 and $7.73. The runs drew on the plan's weekly quota and then on account credit, so there is no per-leg bill. *** JUDGE *** judged by Grok (grok-4.7), blinded to the arm's identity; a model may never judge itself or a sibling. For comparison the board publishes, also in Claude Code on each vendor's own API: Kimi K3.1 Pro at max (Moonshot API), mean of 3: 36.0, $13.76 a run; DeepSeek V4.1 Flash 1017 at max, mean of 7: 39.1, $1.01 a run; GLM-5.4 at max (Z.ai API), one run: 28.0; Qwen3.8-Max at max (Alibaba API), mean of 3: 25.7, $26.76 a run. *** RECEIPTS *** every leg exited 0 with a report written. The machine was otherwise idle for every leg, so the wall figures compare directly against other uncontended rows.",
       "fixed_bugs": [
         13,
@@ -11346,7 +11523,8 @@
       "harness_version": "Claude Code 2.1.321",
       "model_id": "MiniMax-M4",
       "group_rank": 0,
-      "vendor_color": "#D15EBA"
+      "vendor_color": "#D15EBA",
+      "open_weights_view": true
     },
     {
       "id": "GPT-6.1 Sol (low effort)",
@@ -11355,6 +11533,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "low",
@@ -11416,7 +11595,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-sol",
       "group_rank": 304,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Sol (max effort) - mean of 2",
@@ -11425,6 +11605,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -11526,7 +11707,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-sol",
       "group_rank": 400,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Sol",
@@ -11535,6 +11717,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "high",
@@ -11596,7 +11779,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-sol",
       "group_rank": 702,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Union Alpha (stealth; free) - mean of 3",
@@ -11605,6 +11789,7 @@
       "vendor": "Unbiased",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -11720,7 +11905,8 @@
       "harness_version": "Claude Code 2.1.274",
       "model_id": "stealth/union-alpha",
       "group_rank": 6,
-      "vendor_color": "#EC13EC"
+      "vendor_color": "#EC13EC",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (medium effort) - mean of 3",
@@ -11729,6 +11915,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "medium",
@@ -11834,7 +12021,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 303,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (medium effort) - mean of 2",
@@ -11843,6 +12031,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "medium",
@@ -11946,7 +12135,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 303,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (medium effort)",
@@ -11955,6 +12145,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "medium",
@@ -12015,7 +12206,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 303,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.7 (medium)",
@@ -12024,6 +12216,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "medium",
@@ -12084,7 +12277,8 @@
       "harness_version": null,
       "model_id": "grok-4.7",
       "group_rank": 3,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Neon (low effort, Antigravity CLI 1.5.16) - mean of 3",
@@ -12093,6 +12287,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "low",
@@ -12194,7 +12389,8 @@
       "harness_version": "Antigravity CLI 1.5.16",
       "model_id": "gemini-4-neon-low",
       "group_rank": 4,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Neon (low effort, Antigravity CLI 1.5.20) - mean of 3",
@@ -12203,6 +12399,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "low",
@@ -12306,7 +12503,8 @@
       "harness_version": "Antigravity CLI 1.5.20",
       "model_id": "gemini-4-neon-low",
       "group_rank": 4,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Neon (low effort, Antigravity CLI) - mean of 3",
@@ -12315,6 +12513,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "low",
@@ -12418,7 +12617,8 @@
       "harness_version": "Antigravity CLI 1.5.11",
       "model_id": "gemini-4-neon-low",
       "group_rank": 4,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Sol (max effort) - mean of 3",
@@ -12427,6 +12627,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -12528,7 +12729,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-sol",
       "group_rank": 400,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.1 Sol (medium effort) - mean of 2",
@@ -12537,6 +12739,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "medium",
@@ -12636,7 +12839,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-sol",
       "group_rank": 303,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Sol (medium effort)",
@@ -12645,6 +12849,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "medium",
@@ -12704,7 +12909,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-sol",
       "group_rank": 703,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.7 (xhigh) - mean of 5",
@@ -12713,6 +12919,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "xhigh",
@@ -12836,7 +13043,8 @@
       "harness_version": "grok 1.0.30",
       "model_id": "grok-4.7",
       "group_rank": 1,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Fable 5.1 (low effort)",
@@ -12845,6 +13053,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "low",
@@ -12904,7 +13113,8 @@
       "harness_version": "Claude Code 2.1.251",
       "model_id": "claude-fable-5-1",
       "group_rank": 104,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Fable 5.1 (xhigh effort)",
@@ -12913,6 +13123,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "xhigh",
@@ -12972,7 +13183,8 @@
       "harness_version": "Claude Code 2.1.267",
       "model_id": "claude-fable-5-1",
       "group_rank": 101,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Fable 5 (max effort)",
@@ -12981,6 +13193,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -13040,7 +13253,8 @@
       "harness_version": "Claude Code 2.1.220",
       "model_id": "claude-fable-5",
       "group_rank": 200,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.7 (xhigh) seq - mean of 4",
@@ -13049,6 +13263,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "xhigh",
@@ -13164,7 +13379,8 @@
       "harness_version": "grok 1.0.30",
       "model_id": "grok-4.7",
       "group_rank": 1,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.6 (xhigh) seq - mean of 3",
@@ -13173,6 +13389,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "xhigh",
@@ -13286,7 +13503,8 @@
       "harness_version": "grok 1.0.5",
       "model_id": "grok-4.6",
       "group_rank": 101,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.7 (xhigh) seq - mean of 3",
@@ -13295,6 +13513,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "xhigh",
@@ -13406,7 +13625,8 @@
       "harness_version": "grok 1.0.30",
       "model_id": "grok-4.7",
       "group_rank": 1,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Hydrogen (high effort, Antigravity CLI) - mean of 3",
@@ -13415,6 +13635,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "high",
@@ -13518,7 +13739,8 @@
       "harness_version": "agy 1.5.8",
       "model_id": "gemini-4-hydrogen-high",
       "group_rank": 302,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.1 Sol (medium effort)",
@@ -13527,6 +13749,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "medium",
@@ -13585,7 +13808,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-sol",
       "group_rank": 303,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Qwen3.8-Max (max effort, Alibaba API)",
@@ -13594,6 +13818,7 @@
       "vendor": "Alibaba",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "Qwen/Qwen3.8-2.4T-A95B",
       "harness": "Claude Code / Alibaba API",
       "effort": "max",
@@ -13652,7 +13877,8 @@
       "harness_version": "Claude Code 2.1.267",
       "model_id": "qwen3.8-max",
       "group_rank": 0,
-      "vendor_color": "#387000"
+      "vendor_color": "#387000",
+      "open_weights_view": false
     },
     {
       "id": "GLM-5.4 (max effort, Z.ai API)",
@@ -13660,7 +13886,8 @@
       "model": "GLM-5.4",
       "vendor": "Z.ai",
       "local": false,
-      "open_weights": false,
+      "open_weights": true,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code / Z.ai API",
       "effort": "max",
@@ -13681,7 +13908,7 @@
       "ceiling": true,
       "featured": false,
       "superseded": null,
-      "caveat": "One run, 28 of 105. Z.ai's API refused 73 requests with 529 overloaded during it; repo 2 was resumed in the same conversation once Z.ai accepted requests again, and a first attempt that ran out of retries was voided. Wall excludes the waits. No cost: GLM-5.4 has no published per-token price.",
+      "caveat": "One run, 28 of 105. Z.ai's API refused 73 requests with 529 overloaded during it; repo 2 was resumed in the same conversation once Z.ai accepted requests again, and a first attempt that ran out of retries was voided. Wall excludes the waits. No cost: GLM-5.4 has no published per-token price. Open weights expected, not yet released: Z.ai released the weights of GLM-5.3 and GLM-5.3 Flash.",
       "note": "Z.ai's GLM-5.4 at max effort through Claude Code 2.1.321 on Z.ai's own Anthropic-compatible API, with a GLM Coding Plan Pro key, ONE RUN: 28 of 105 (13/45 + 15/60), each repo on its own Linux cloud machine. *** EFFORT max IS Z.AI'S TOP TIER *** Claude Code sends output_config.effort=max; Z.ai's docs map xhigh, max and ultra to max, and max is the default. On a probe through the same path low and medium switch thinking off and high and above switch it on, so the dial binds; whether max thinks longer than high was not shown (n=2, overlapping), and the endpoint accepts any effort value, an invented one included. *** Z.AI'S API REFUSED REQUESTS WITH 529 *** during this run Z.ai answered 73 requests with HTTP 529 \"The service may be temporarily overloaded\" (repo 1: 22; repo 2: 51, 21 of them in a voided first attempt). Claude Code retries a 529; repo 1 finished on its retries. *** REPO 2 WAS RESUMED *** its first attempt ended with no report when Z.ai's 429 rate-limit retries ran out, and was voided, not scored. The rerun was cut off at 04:45 Warsaw time when Claude Code gave up on the 529s; Z.ai kept refusing the requests sent to resume it from 08:15 to about 10:15. Once it accepted them the leg continued its own conversation with a short continue message and finished. A resumed leg is not a clean single-session run. *** WALL IS WORKING TIME ONLY *** 36.7 + 33.7 = 70.4 minutes: the agent's running time in each segment, with the waits removed - for the plan's five-hour credit window to refill and for Z.ai to accept requests again. Turns 430. *** NO COST *** Z.ai publishes no per-token price for GLM-5.4, and the run used subscription credits. *** GENUINE EXTRAS *** 3, never folded into the score. *** JUDGE *** judged by grok-4.7, blinded to the arm's identity. A model may never judge itself or a sibling. For comparison the board publishes GLM-5.3 (max effort, Z.ai API) 19 of 105, also one run. *** RECEIPTS *** both legs exited 0 with a report written. The machine was otherwise idle for every leg, so the wall figures compare directly against other uncontended rows.",
       "fixed_bugs": [
         13,
@@ -13719,7 +13946,8 @@
       "harness_version": "Claude Code 2.1.321",
       "model_id": "glm-5.4",
       "group_rank": 0,
-      "vendor_color": "#14B5C9"
+      "vendor_color": "#14B5C9",
+      "open_weights_view": true
     },
     {
       "id": "GPT-6 Astra (low effort)",
@@ -13728,6 +13956,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "low",
@@ -13785,7 +14014,8 @@
       "harness_version": null,
       "model_id": "gpt-6-astra",
       "group_rank": 104,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.6 (xhigh) seq",
@@ -13794,6 +14024,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "xhigh",
@@ -13851,7 +14082,8 @@
       "harness_version": "grok 1.0.5",
       "model_id": "grok-4.6",
       "group_rank": 101,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.6 (xhigh)",
@@ -13860,6 +14092,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "xhigh",
@@ -13917,7 +14150,8 @@
       "harness_version": null,
       "model_id": "grok-4.6",
       "group_rank": 101,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5 (max effort)",
@@ -13926,6 +14160,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -13983,7 +14218,8 @@
       "harness_version": "Claude Code 2.1.220",
       "model_id": "claude-opus-5",
       "group_rank": 400,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.7 (medium) - mean of 3",
@@ -13992,6 +14228,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "medium",
@@ -14099,7 +14336,8 @@
       "harness_version": null,
       "model_id": "grok-4.7",
       "group_rank": 3,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Qwen3.8-Flash (max effort)",
@@ -14108,6 +14346,7 @@
       "vendor": "Alibaba",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "Qwen/Qwen3.8-Flash-Next",
       "harness": "Claude Code / Alibaba API",
       "effort": "max",
@@ -14164,7 +14403,8 @@
       "harness_version": "Claude Code 2.1.267",
       "model_id": "qwen3.8-flash",
       "group_rank": 300,
-      "vendor_color": "#387000"
+      "vendor_color": "#387000",
+      "open_weights_view": true
     },
     {
       "id": "Opus 5 (xhigh effort)",
@@ -14173,6 +14413,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "xhigh",
@@ -14229,7 +14470,8 @@
       "harness_version": "Claude Code 2.1.248",
       "model_id": "claude-opus-5",
       "group_rank": 401,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Qwen3.8-Max (max effort, Alibaba API) - mean of 3",
@@ -14238,6 +14480,7 @@
       "vendor": "Alibaba",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "Qwen/Qwen3.8-2.4T-A95B",
       "harness": "Claude Code / Alibaba API",
       "effort": "max",
@@ -14341,7 +14584,8 @@
       "harness_version": "Claude Code 2.1.267 / Claude Code 2.1.272",
       "model_id": "qwen3.8-max",
       "group_rank": 0,
-      "vendor_color": "#387000"
+      "vendor_color": "#387000",
+      "open_weights_view": true
     },
     {
       "id": "GPT-6 Sol (xhigh effort)",
@@ -14350,6 +14594,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "xhigh",
@@ -14405,7 +14650,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-sol",
       "group_rank": 401,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 4 Hydrogen (medium effort, Antigravity CLI) - mean of 3",
@@ -14414,6 +14660,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "medium",
@@ -14515,7 +14762,8 @@
       "harness_version": "agy 1.5.8",
       "model_id": "gemini-4-hydrogen-medium",
       "group_rank": 303,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "DeepSeek V4.1 Flash (max effort)",
@@ -14524,6 +14772,7 @@
       "vendor": "DeepSeek",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "deepseek-ai/DeepSeek-V4.1-Flash",
       "harness": "Claude Code / DeepSeek API",
       "effort": "max",
@@ -14578,7 +14827,8 @@
       "harness_version": "Claude Code 2.1.267",
       "model_id": "deepseek-flash",
       "group_rank": 100,
-      "vendor_color": "#5A3EC8"
+      "vendor_color": "#5A3EC8",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (low effort) - mean of 2",
@@ -14587,6 +14837,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "low",
@@ -14682,7 +14933,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 304,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5 (medium effort)",
@@ -14691,6 +14943,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "medium",
@@ -14745,7 +14998,8 @@
       "harness_version": "Claude Code 2.1.247",
       "model_id": "claude-opus-5",
       "group_rank": 403,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Fable 5",
@@ -14754,6 +15008,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -14808,7 +15063,8 @@
       "harness_version": "Claude Code 2.1.215 / Claude Code 2.1.218",
       "model_id": "claude-fable-5",
       "group_rank": 202,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "MiMo-V2.6-Flash - mean of 3",
@@ -14817,6 +15073,7 @@
       "vendor": "Xiaomi",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -14924,7 +15181,8 @@
       "harness_version": "Claude Code 2.1.278 / Claude Code 2.1.280",
       "model_id": "xiaomi/mimo-v2.6-flash",
       "group_rank": 106,
-      "vendor_color": "#1A1AA6"
+      "vendor_color": "#1A1AA6",
+      "open_weights_view": true
     },
     {
       "id": "Sonnet 5.5 (medium effort) - mean of 3",
@@ -14933,6 +15191,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "medium",
@@ -15036,7 +15295,8 @@
       "harness_version": "Claude Code 2.1.283",
       "model_id": "claude-sonnet-5-5",
       "group_rank": 603,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Qwen3.8-Flash (low effort)",
@@ -15045,6 +15305,7 @@
       "vendor": "Alibaba",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "Qwen/Qwen3.8-Flash-Next",
       "harness": "Claude Code / Alibaba API",
       "effort": "low",
@@ -15098,7 +15359,8 @@
       "harness_version": "Claude Code 2.1.267",
       "model_id": "qwen3.8-flash",
       "group_rank": 304,
-      "vendor_color": "#387000"
+      "vendor_color": "#387000",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Luna (xhigh effort)",
@@ -15107,6 +15369,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "xhigh",
@@ -15160,7 +15423,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-luna",
       "group_rank": 901,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (low effort)",
@@ -15169,6 +15433,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "low",
@@ -15222,7 +15487,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 304,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.6 (medium)",
@@ -15231,6 +15497,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "medium",
@@ -15284,7 +15551,8 @@
       "harness_version": "grok 1.0.3",
       "model_id": "grok-4.6",
       "group_rank": 103,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.6 (high)",
@@ -15293,6 +15561,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "high",
@@ -15346,7 +15615,8 @@
       "harness_version": null,
       "model_id": "grok-4.6",
       "group_rank": 102,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "MiMo-V2.6-Pro - mean of 3",
@@ -15355,6 +15625,7 @@
       "vendor": "Xiaomi",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -15452,7 +15723,8 @@
       "harness_version": "Claude Code 2.1.278",
       "model_id": "xiaomi/mimo-v2.6-pro",
       "group_rank": 6,
-      "vendor_color": "#1A1AA6"
+      "vendor_color": "#1A1AA6",
+      "open_weights_view": true
     },
     {
       "id": "GPT-6.1 Sol (low effort) - mean of 2",
@@ -15461,6 +15733,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "low",
@@ -15556,7 +15829,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-sol",
       "group_rank": 304,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Opus 5.5 (low effort) - mean of 3",
@@ -15565,6 +15839,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "low",
@@ -15662,7 +15937,8 @@
       "harness_version": "Claude Code 2.1.280",
       "model_id": "claude-opus-5-5",
       "group_rank": 304,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "MiMo-V2.6-Pro - mean of 2",
@@ -15671,6 +15947,7 @@
       "vendor": "Xiaomi",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -15758,7 +16035,8 @@
       "harness_version": "Claude Code 2.1.278",
       "model_id": "xiaomi/mimo-v2.6-pro",
       "group_rank": 6,
-      "vendor_color": "#1A1AA6"
+      "vendor_color": "#1A1AA6",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.6 (medium) seq",
@@ -15767,6 +16045,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "medium",
@@ -15819,7 +16098,8 @@
       "harness_version": "grok 1.0.5",
       "model_id": "grok-4.6",
       "group_rank": 103,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Haiku 5.5 (max effort)",
@@ -15828,6 +16108,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -15880,7 +16161,8 @@
       "harness_version": "Claude Code 2.1.292",
       "model_id": "claude-haiku-5-5",
       "group_rank": 800,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 3.7 Flash (high)",
@@ -15889,6 +16171,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Gemini CLI (retired) + model-pinning gateway",
       "effort": "high",
@@ -15941,7 +16224,8 @@
       "harness_version": "Gemini CLI 0.56.0",
       "model_id": "gemini-3.7-flash",
       "group_rank": 502,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "DeepSeek V4.1 Flash (max effort) - mean of 3",
@@ -15950,6 +16234,7 @@
       "vendor": "DeepSeek",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "deepseek-ai/DeepSeek-V4.1-Flash",
       "harness": "Claude Code / DeepSeek API",
       "effort": "max",
@@ -16049,7 +16334,8 @@
       "harness_version": "Claude Code 2.1.267 / Claude Code 2.1.270",
       "model_id": "deepseek-flash",
       "group_rank": 100,
-      "vendor_color": "#5A3EC8"
+      "vendor_color": "#5A3EC8",
+      "open_weights_view": false
     },
     {
       "id": "Haiku 5.5 (max effort) - mean of 2",
@@ -16058,6 +16344,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -16141,7 +16428,8 @@
       "harness_version": "Claude Code 2.1.292",
       "model_id": "claude-haiku-5-5",
       "group_rank": 800,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Fable 5.1 (medium effort)",
@@ -16150,6 +16438,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "medium",
@@ -16201,7 +16490,8 @@
       "harness_version": "Claude Code 2.1.267",
       "model_id": "claude-fable-5-1",
       "group_rank": 103,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Kimi K3",
@@ -16210,6 +16500,7 @@
       "vendor": "Moonshot AI",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "moonshotai/Kimi-K3",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -16261,7 +16552,8 @@
       "harness_version": "Claude Code 2.1.215 / Claude Code 2.1.218",
       "model_id": "moonshotai/kimi-k3",
       "group_rank": 106,
-      "vendor_color": "#9333EA"
+      "vendor_color": "#9333EA",
+      "open_weights_view": true
     },
     {
       "id": "Opus 5",
@@ -16270,6 +16562,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -16321,7 +16614,8 @@
       "harness_version": "Claude Code 2.1.218",
       "model_id": "claude-opus-5",
       "group_rank": 402,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Muse Spark 1.3 (xhigh effort, Muse Code, Meta API) - mean of 3",
@@ -16330,6 +16624,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "xhigh",
@@ -16423,7 +16718,8 @@
       "harness_version": "Muse Code 1.2.1",
       "model_id": "muse-spark-1.3",
       "group_rank": 201,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "MiMo-V2.6-Pro",
@@ -16432,6 +16728,7 @@
       "vendor": "Xiaomi",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -16482,7 +16779,8 @@
       "harness_version": "Claude Code 2.1.278",
       "model_id": "xiaomi/mimo-v2.6-pro",
       "group_rank": 6,
-      "vendor_color": "#1A1AA6"
+      "vendor_color": "#1A1AA6",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Sol (high effort)",
@@ -16491,6 +16789,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "high",
@@ -16541,7 +16840,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-sol",
       "group_rank": 402,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Sonnet 5.5 (low effort)",
@@ -16550,6 +16850,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "low",
@@ -16600,7 +16901,8 @@
       "harness_version": "Claude Code 2.1.283",
       "model_id": "claude-sonnet-5-5",
       "group_rank": 604,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Terra (xhigh effort)",
@@ -16609,6 +16911,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "xhigh",
@@ -16659,7 +16962,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-terra",
       "group_rank": 801,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 3.8 Flash",
@@ -16668,6 +16972,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "high",
@@ -16718,7 +17023,8 @@
       "harness_version": "agy 1.1.22",
       "model_id": "gemini-3.8-flash-high",
       "group_rank": 402,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Muse Spark 1.3 (xhigh effort, Muse Code, Meta API)",
@@ -16727,6 +17033,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "xhigh",
@@ -16777,7 +17084,8 @@
       "harness_version": "Muse Code 1.2.1",
       "model_id": "muse-spark-1.3",
       "group_rank": 201,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.7 (high) - mean of 3",
@@ -16786,6 +17094,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "high",
@@ -16873,7 +17182,8 @@
       "harness_version": null,
       "model_id": "grok-4.7",
       "group_rank": 2,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "DeepSeek V4.1 Flash (high effort)",
@@ -16882,6 +17192,7 @@
       "vendor": "DeepSeek",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "deepseek-ai/DeepSeek-V4.1-Flash",
       "harness": "Claude Code / DeepSeek API",
       "effort": "high",
@@ -16931,7 +17242,8 @@
       "harness_version": "Claude Code 2.1.267",
       "model_id": "deepseek-flash",
       "group_rank": 102,
-      "vendor_color": "#5A3EC8"
+      "vendor_color": "#5A3EC8",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Luna (max effort) - mean of 2",
@@ -16940,6 +17252,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -17025,7 +17338,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-luna",
       "group_rank": 600,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GLM-5.3 Flash (max effort, Z.ai API)",
@@ -17034,6 +17348,7 @@
       "vendor": "Z.ai",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "zai-org/GLM-5.3-Flash",
       "harness": "Claude Code / Z.ai API",
       "effort": "max",
@@ -17083,7 +17398,8 @@
       "harness_version": "Claude Code 2.1.269",
       "model_id": "glm-5.3-flash",
       "group_rank": 200,
-      "vendor_color": "#14B5C9"
+      "vendor_color": "#14B5C9",
+      "open_weights_view": false
     },
     {
       "id": "Sonnet 5.5 (low effort) - mean of 3",
@@ -17092,6 +17408,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "low",
@@ -17171,7 +17488,8 @@
       "harness_version": "Claude Code 2.1.283",
       "model_id": "claude-sonnet-5-5",
       "group_rank": 604,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Muse Spark 1.3 (high effort, Muse Code, Meta API)",
@@ -17180,6 +17498,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "high",
@@ -17229,7 +17548,8 @@
       "harness_version": "Muse Code 1.2.1",
       "model_id": "muse-spark-1.3",
       "group_rank": 202,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.7 (high)",
@@ -17238,6 +17558,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "high",
@@ -17287,7 +17608,8 @@
       "harness_version": null,
       "model_id": "grok-4.7",
       "group_rank": 2,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "GLM-5.3 (max effort, Z.ai API)",
@@ -17296,6 +17618,7 @@
       "vendor": "Z.ai",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "zai-org/GLM-5.3",
       "harness": "Claude Code / Z.ai API",
       "effort": "max",
@@ -17345,7 +17668,8 @@
       "harness_version": "Claude Code 2.1.267",
       "model_id": "glm-5.3",
       "group_rank": 100,
-      "vendor_color": "#14B5C9"
+      "vendor_color": "#14B5C9",
+      "open_weights_view": true
     },
     {
       "id": "GLM-5.3",
@@ -17354,6 +17678,7 @@
       "vendor": "Z.ai",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "zai-org/GLM-5.3",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -17403,7 +17728,8 @@
       "harness_version": "Claude Code 2.1.243",
       "model_id": "z-ai/glm-5.3",
       "group_rank": 106,
-      "vendor_color": "#14B5C9"
+      "vendor_color": "#14B5C9",
+      "open_weights_view": false
     },
     {
       "id": "Qwen3.8-Max",
@@ -17412,6 +17738,7 @@
       "vendor": "Alibaba",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "Qwen/Qwen3.8-2.4T-A95B",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -17461,7 +17788,8 @@
       "harness_version": "Claude Code 2.1.220",
       "model_id": "qwen3.8-max",
       "group_rank": 6,
-      "vendor_color": "#387000"
+      "vendor_color": "#387000",
+      "open_weights_view": false
     },
     {
       "id": "Muse Spark 1.3 (high effort, Muse Code, Meta API) - mean of 3",
@@ -17470,6 +17798,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "high",
@@ -17563,7 +17892,8 @@
       "harness_version": "Muse Code 1.2.1",
       "model_id": "muse-spark-1.3",
       "group_rank": 202,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Luna (max effort) - mean of 3",
@@ -17572,6 +17902,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -17663,7 +17994,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-luna",
       "group_rank": 600,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Haiku 5.5 (xhigh effort) - mean of 3",
@@ -17672,6 +18004,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "xhigh",
@@ -17765,7 +18098,8 @@
       "harness_version": "Claude Code 2.1.292",
       "model_id": "claude-haiku-5-5",
       "group_rank": 801,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "MiMo-V2.6-Pro (first-party)",
@@ -17774,6 +18108,7 @@
       "vendor": "Xiaomi",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
       "harness": "Claude Code / Xiaomi first-party",
       "effort": "enabled",
@@ -17822,7 +18157,8 @@
       "harness_version": "Claude Code 2.1.278",
       "model_id": "mimo-v2.6-pro",
       "group_rank": 8,
-      "vendor_color": "#1A1AA6"
+      "vendor_color": "#1A1AA6",
+      "open_weights_view": false
     },
     {
       "id": "Hy4 Preview",
@@ -17831,6 +18167,7 @@
       "vendor": "Tencent",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "tencent/Hy4-preview",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -17879,7 +18216,8 @@
       "harness_version": "Claude Code 2.1.250",
       "model_id": "tencent/hy4-preview",
       "group_rank": 6,
-      "vendor_color": "#7C2D12"
+      "vendor_color": "#7C2D12",
+      "open_weights_view": true
     },
     {
       "id": "GPT-5.6 Terra (high effort)",
@@ -17888,6 +18226,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "high",
@@ -17936,7 +18275,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-terra",
       "group_rank": 802,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Sonnet 5.5 (medium effort)",
@@ -17945,6 +18285,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "medium",
@@ -17993,7 +18334,8 @@
       "harness_version": "Claude Code 2.1.283",
       "model_id": "claude-sonnet-5-5",
       "group_rank": 603,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 3.7 Flash (high; Antigravity CLI retest)",
@@ -18002,6 +18344,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "high",
@@ -18050,7 +18393,8 @@
       "harness_version": null,
       "model_id": "gemini-3.7-flash-high",
       "group_rank": 502,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Muse Spark 1.3 (high effort, Muse Code, OpenRouter)",
@@ -18059,6 +18403,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / OpenRouter",
       "effort": "high",
@@ -18107,7 +18452,8 @@
       "harness_version": "MUSE CODE 0.1.0",
       "model_id": "muse-spark-1.3",
       "group_rank": 202,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 3.8 Flash - mean of 3",
@@ -18116,6 +18462,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "high",
@@ -18197,7 +18544,8 @@
       "harness_version": "agy 1.1.22",
       "model_id": "gemini-3.8-flash-high",
       "group_rank": 402,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "GLM-5.3 Flash (max effort, Z.ai API) - mean of 3",
@@ -18206,6 +18554,7 @@
       "vendor": "Z.ai",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "zai-org/GLM-5.3-Flash",
       "harness": "Claude Code / Z.ai API",
       "effort": "max",
@@ -18285,7 +18634,8 @@
       "harness_version": "Claude Code 2.1.269 / Claude Code 2.1.270",
       "model_id": "glm-5.3-flash",
       "group_rank": 200,
-      "vendor_color": "#14B5C9"
+      "vendor_color": "#14B5C9",
+      "open_weights_view": true
     },
     {
       "id": "GPT-6 Luna (max effort)",
@@ -18294,6 +18644,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "max",
@@ -18341,7 +18692,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-luna",
       "group_rank": 600,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.5 (re-run Aug 6)",
@@ -18350,6 +18702,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "high",
@@ -18397,7 +18750,8 @@
       "harness_version": null,
       "model_id": "grok-4.5",
       "group_rank": 202,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Muse Spark 1.2 (xhigh, Meta API)",
@@ -18406,6 +18760,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code / Meta API",
       "effort": "xhigh",
@@ -18453,7 +18808,8 @@
       "harness_version": "Claude Code 2.1.222",
       "model_id": "muse-spark-1.2",
       "group_rank": 301,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "Ox Alpha (stealth; free)",
@@ -18462,6 +18818,7 @@
       "vendor": "Z.ai",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -18508,7 +18865,8 @@
       "harness_version": "Claude Code 2.1.243",
       "model_id": "stealth/ox-alpha",
       "group_rank": 306,
-      "vendor_color": "#14B5C9"
+      "vendor_color": "#14B5C9",
+      "open_weights_view": false
     },
     {
       "id": "GLM-5.3 Flash (high effort, Z.ai API)",
@@ -18517,6 +18875,7 @@
       "vendor": "Z.ai",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "zai-org/GLM-5.3-Flash",
       "harness": "Claude Code / Z.ai API",
       "effort": "high",
@@ -18563,7 +18922,8 @@
       "harness_version": "Claude Code 2.1.269",
       "model_id": "glm-5.3-flash",
       "group_rank": 202,
-      "vendor_color": "#14B5C9"
+      "vendor_color": "#14B5C9",
+      "open_weights_view": true
     },
     {
       "id": "DeepSeek V4-Pro (max effort, DeepSeek API)",
@@ -18572,6 +18932,7 @@
       "vendor": "DeepSeek",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "deepseek-ai/DeepSeek-V4-Pro",
       "harness": "Claude Code / DeepSeek API",
       "effort": "max",
@@ -18618,7 +18979,8 @@
       "harness_version": "Claude Code 2.1.267",
       "model_id": "deepseek-v4-pro",
       "group_rank": 200,
-      "vendor_color": "#5A3EC8"
+      "vendor_color": "#5A3EC8",
+      "open_weights_view": true
     },
     {
       "id": "Grok 4.5",
@@ -18627,6 +18989,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "high",
@@ -18673,7 +19036,8 @@
       "harness_version": null,
       "model_id": "grok-4.5",
       "group_rank": 202,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Haiku 5.5 (high effort) - mean of 2",
@@ -18682,6 +19046,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -18755,7 +19120,8 @@
       "harness_version": "Claude Code 2.1.292",
       "model_id": "claude-haiku-5-5",
       "group_rank": 802,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Gemini 3.7 Flash seq",
@@ -18764,6 +19130,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "high",
@@ -18810,7 +19177,8 @@
       "harness_version": "Antigravity CLI 1.1.20",
       "model_id": "gemini-3.7-flash-high",
       "group_rank": 502,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.7 (low) - mean of 3",
@@ -18819,6 +19187,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "low",
@@ -18898,7 +19267,8 @@
       "harness_version": null,
       "model_id": "grok-4.7",
       "group_rank": 4,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Haiku 5.5 (high effort)",
@@ -18907,6 +19277,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -18952,7 +19323,8 @@
       "harness_version": "Claude Code 2.1.292",
       "model_id": "claude-haiku-5-5",
       "group_rank": 802,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Terra (medium effort)",
@@ -18961,6 +19333,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "medium",
@@ -19006,7 +19379,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-terra",
       "group_rank": 803,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.6 (low)",
@@ -19015,6 +19389,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "low",
@@ -19060,7 +19435,8 @@
       "harness_version": "grok 1.0.5",
       "model_id": "grok-4.6",
       "group_rank": 104,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Qwen3.8-27B (xhigh effort, Alibaba API) - mean of 3",
@@ -19069,6 +19445,7 @@
       "vendor": "Alibaba",
       "local": true,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "Qwen/Qwen3.8-27B",
       "harness": "Claude Code / Alibaba API",
       "effort": "xhigh",
@@ -19148,7 +19525,8 @@
       "harness_version": "Claude Code 2.1.268 / Claude Code 2.1.272",
       "model_id": "qwen3.8-27b",
       "group_rank": 101,
-      "vendor_color": "#387000"
+      "vendor_color": "#387000",
+      "open_weights_view": true
     },
     {
       "id": "Qwen3.8-27B (xhigh effort, Alibaba API)",
@@ -19157,6 +19535,7 @@
       "vendor": "Alibaba",
       "local": true,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "Qwen/Qwen3.8-27B",
       "harness": "Claude Code / Alibaba API",
       "effort": "xhigh",
@@ -19202,7 +19581,8 @@
       "harness_version": "Claude Code 2.1.268",
       "model_id": "qwen3.8-27b",
       "group_rank": 101,
-      "vendor_color": "#387000"
+      "vendor_color": "#387000",
+      "open_weights_view": false
     },
     {
       "id": "Mistral Large 4 - mean of 3",
@@ -19211,6 +19591,7 @@
       "vendor": "Mistral",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "mistralai/Mistral-Large-4-1T-A52B",
       "harness": "Claude Code / OpenRouter",
       "effort": "high",
@@ -19290,7 +19671,8 @@
       "harness_version": "Claude Code 2.1.291",
       "model_id": "mistralai/mistral-large-4-0",
       "group_rank": 2,
-      "vendor_color": "#E10500"
+      "vendor_color": "#E10500",
+      "open_weights_view": true
     },
     {
       "id": "Opus 4.8 (max effort)",
@@ -19299,6 +19681,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -19344,7 +19727,8 @@
       "harness_version": "Claude Code 2.1.267",
       "model_id": "claude-opus-4-8",
       "group_rank": 500,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Luna (xhigh effort)",
@@ -19353,6 +19737,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "xhigh",
@@ -19397,7 +19782,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-luna",
       "group_rank": 601,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "DeepSeek V4-Flash 0731",
@@ -19406,6 +19792,7 @@
       "vendor": "DeepSeek",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "deepseek-ai/DeepSeek-V4-Flash",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -19450,7 +19837,8 @@
       "harness_version": "Claude Code 2.1.220",
       "model_id": "deepseek/deepseek-v4-flash-0731",
       "group_rank": 306,
-      "vendor_color": "#5A3EC8"
+      "vendor_color": "#5A3EC8",
+      "open_weights_view": true
     },
     {
       "id": "GPT-6 Sol (medium effort)",
@@ -19459,6 +19847,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "medium",
@@ -19503,7 +19892,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-sol",
       "group_rank": 403,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Muse Spark 1.2 (default effort, OpenRouter)",
@@ -19512,6 +19902,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -19556,7 +19947,8 @@
       "harness_version": "Claude Code 2.1.222",
       "model_id": "meta/muse-spark-1.2",
       "group_rank": 306,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Luna (high effort)",
@@ -19565,6 +19957,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "high",
@@ -19608,7 +20001,8 @@
       "harness_version": null,
       "model_id": "gpt-5.6-luna",
       "group_rank": 902,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GLM-5.3 Flash",
@@ -19617,6 +20011,7 @@
       "vendor": "Z.ai",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "zai-org/GLM-5.3-Flash",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -19660,7 +20055,8 @@
       "harness_version": "Claude Code 2.1.247",
       "model_id": "z-ai/glm-5.3-flash",
       "group_rank": 206,
-      "vendor_color": "#14B5C9"
+      "vendor_color": "#14B5C9",
+      "open_weights_view": false
     },
     {
       "id": "DeepSeek V4-Pro (high effort, DeepSeek API)",
@@ -19669,6 +20065,7 @@
       "vendor": "DeepSeek",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "deepseek-ai/DeepSeek-V4-Pro",
       "harness": "Claude Code / DeepSeek API",
       "effort": "high",
@@ -19712,7 +20109,8 @@
       "harness_version": "Claude Code 2.1.267",
       "model_id": "deepseek-v4-pro",
       "group_rank": 202,
-      "vendor_color": "#5A3EC8"
+      "vendor_color": "#5A3EC8",
+      "open_weights_view": true
     },
     {
       "id": "Muse Spark 1.3 (medium effort, Muse Code, Meta API) - mean of 3",
@@ -19721,6 +20119,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "medium",
@@ -19800,7 +20199,8 @@
       "harness_version": "Muse Code 1.2.1",
       "model_id": "muse-spark-1.3",
       "group_rank": 203,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.5 (high re-run - CLI has no max)",
@@ -19809,6 +20209,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "high",
@@ -19852,7 +20253,8 @@
       "harness_version": null,
       "model_id": "grok-4.5",
       "group_rank": 202,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Haiku 5.5 (medium effort)",
@@ -19861,6 +20263,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "medium",
@@ -19903,7 +20306,8 @@
       "harness_version": "Claude Code 2.1.292",
       "model_id": "claude-haiku-5-5",
       "group_rank": 803,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.1 Terra (xhigh effort) - mean of 3",
@@ -19912,6 +20316,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "xhigh",
@@ -19979,7 +20384,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-terra",
       "group_rank": 501,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Haiku 5.5 (low effort)",
@@ -19988,6 +20394,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "low",
@@ -20029,7 +20436,8 @@
       "harness_version": "Claude Code 2.1.292",
       "model_id": "claude-haiku-5-5",
       "group_rank": 804,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Grok 4.7 (low)",
@@ -20038,6 +20446,7 @@
       "vendor": "xAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Grok Build CLI (ACP)",
       "effort": "low",
@@ -20079,7 +20488,8 @@
       "harness_version": null,
       "model_id": "grok-4.7",
       "group_rank": 4,
-      "vendor_color": "#414852"
+      "vendor_color": "#414852",
+      "open_weights_view": false
     },
     {
       "id": "Qwen3.8-27B 8-bit (OpenRouter/Parasail) - mean of 3",
@@ -20088,6 +20498,7 @@
       "vendor": "Alibaba",
       "local": true,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "Qwen/Qwen3.8-27B-FP8",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -20157,7 +20568,8 @@
       "harness_version": "Claude Code 2.1.272",
       "model_id": "qwen/qwen3.8-27b",
       "group_rank": 206,
-      "vendor_color": "#387000"
+      "vendor_color": "#387000",
+      "open_weights_view": true
     },
     {
       "id": "Gemini 4 Hydrogen (low effort, Antigravity CLI) - mean of 3",
@@ -20166,6 +20578,7 @@
       "vendor": "Google",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Antigravity CLI",
       "effort": "low",
@@ -20231,7 +20644,8 @@
       "harness_version": "agy 1.5.8",
       "model_id": "gemini-4-hydrogen-low",
       "group_rank": 304,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "DeepSeek V4-Pro",
@@ -20240,6 +20654,7 @@
       "vendor": "DeepSeek",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "deepseek-ai/DeepSeek-V4-Pro",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -20280,7 +20695,8 @@
       "harness_version": "Claude Code 2.1.220",
       "model_id": "deepseek/deepseek-v4-pro",
       "group_rank": 206,
-      "vendor_color": "#5A3EC8"
+      "vendor_color": "#5A3EC8",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.1 Terra (high effort) - mean of 3",
@@ -20289,6 +20705,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "high",
@@ -20348,7 +20765,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-terra",
       "group_rank": 502,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Muse Spark 1.3 (low effort, Muse Code, Meta API) - mean of 3",
@@ -20357,6 +20775,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "low",
@@ -20432,7 +20851,8 @@
       "harness_version": "Muse Code 1.2.1",
       "model_id": "muse-spark-1.3",
       "group_rank": 204,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Luna (high effort)",
@@ -20441,6 +20861,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "high",
@@ -20480,7 +20901,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-luna",
       "group_rank": 602,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Luna (medium effort)",
@@ -20489,6 +20911,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "medium",
@@ -20528,7 +20951,8 @@
       "harness_version": "codex-cli 0.150.0-alpha.8",
       "model_id": "gpt-5.6-luna",
       "group_rank": 903,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GLM-5.3 Flash (low effort, Z.ai API)",
@@ -20537,6 +20961,7 @@
       "vendor": "Z.ai",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "zai-org/GLM-5.3-Flash",
       "harness": "Claude Code / Z.ai API",
       "effort": "low",
@@ -20576,7 +21001,8 @@
       "harness_version": "Claude Code 2.1.269",
       "model_id": "glm-5.3-flash",
       "group_rank": 204,
-      "vendor_color": "#14B5C9"
+      "vendor_color": "#14B5C9",
+      "open_weights_view": false
     },
     {
       "id": "Muse Spark 1.3 (medium effort, Muse Code, Meta API)",
@@ -20585,6 +21011,7 @@
       "vendor": "Meta",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Muse Code / Meta API",
       "effort": "medium",
@@ -20624,7 +21051,8 @@
       "harness_version": "Muse Code 1.2.1",
       "model_id": "muse-spark-1.3",
       "group_rank": 203,
-      "vendor_color": "#D6336C"
+      "vendor_color": "#D6336C",
+      "open_weights_view": false
     },
     {
       "id": "Sonnet 5",
@@ -20633,6 +21061,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -20672,7 +21101,8 @@
       "harness_version": "Claude Code 2.1.218",
       "model_id": "claude-sonnet-5",
       "group_rank": 702,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Sonnet 5 (max effort)",
@@ -20681,6 +21111,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "max",
@@ -20720,7 +21151,8 @@
       "harness_version": "Claude Code 2.1.267",
       "model_id": "claude-sonnet-5",
       "group_rank": 700,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "Opus 4.8",
@@ -20729,6 +21161,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "high",
@@ -20768,7 +21201,8 @@
       "harness_version": "Claude Code 2.1.215 / Claude Code 2.1.218",
       "model_id": "claude-opus-4-8",
       "group_rank": 502,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "DeepSeek V4-Flash",
@@ -20777,6 +21211,7 @@
       "vendor": "DeepSeek",
       "local": false,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "deepseek-ai/DeepSeek-V4-Flash",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -20815,7 +21250,8 @@
       "harness_version": "Claude Code 2.1.220",
       "model_id": "deepseek/deepseek-v4-flash",
       "group_rank": 306,
-      "vendor_color": "#5A3EC8"
+      "vendor_color": "#5A3EC8",
+      "open_weights_view": false
     },
     {
       "id": "Qwen3.8-27B 8-bit (OpenRouter/Parasail)",
@@ -20824,6 +21260,7 @@
       "vendor": "Alibaba",
       "local": true,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "Qwen/Qwen3.8-27B-FP8",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -20862,7 +21299,8 @@
       "harness_version": "Claude Code 2.1.272",
       "model_id": "qwen/qwen3.8-27b",
       "group_rank": 206,
-      "vendor_color": "#387000"
+      "vendor_color": "#387000",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.1 Terra (medium effort) - mean of 3",
@@ -20871,6 +21309,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "medium",
@@ -20920,7 +21359,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-terra",
       "group_rank": 503,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6.1 Terra (low effort) - mean of 3",
@@ -20929,6 +21369,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "low",
@@ -20978,7 +21419,8 @@
       "harness_version": "codex-cli 0.159.0",
       "model_id": "gpt-6.1-terra",
       "group_rank": 504,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Sol (low effort)",
@@ -20987,6 +21429,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "low",
@@ -21023,7 +21466,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-sol",
       "group_rank": 404,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Luna (medium effort)",
@@ -21032,6 +21476,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "medium",
@@ -21066,7 +21511,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-luna",
       "group_rank": 603,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-5.6 Luna (low effort)",
@@ -21075,6 +21521,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "low",
@@ -21109,7 +21556,8 @@
       "harness_version": "codex-cli 0.150.0-alpha.8",
       "model_id": "gpt-5.6-luna",
       "group_rank": 904,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "GPT-6 Luna (low effort)",
@@ -21118,6 +21566,7 @@
       "vendor": "OpenAI",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Codex CLI",
       "effort": "low",
@@ -21152,7 +21601,8 @@
       "harness_version": "codex-cli 0.155.1",
       "model_id": "gpt-6-luna",
       "group_rank": 604,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "Gemma 4 31B (OpenRouter/Crusoe)",
@@ -21161,6 +21611,7 @@
       "vendor": "Google",
       "local": true,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "google/gemma-4-31B-it",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -21195,7 +21646,8 @@
       "harness_version": "Claude Code 2.1.272",
       "model_id": "google/gemma-4-31b-it",
       "group_rank": 606,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Gemma 4 31B 4-bit (OpenRouter/CoreWeave)",
@@ -21204,6 +21656,7 @@
       "vendor": "Google",
       "local": true,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "google/gemma-4-31B-it-qat-q4_0-gguf",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -21237,7 +21690,8 @@
       "harness_version": "Claude Code 2.1.272",
       "model_id": "google/gemma-4-31b-it",
       "group_rank": 706,
-      "vendor_color": "#2C6FE0"
+      "vendor_color": "#2C6FE0",
+      "open_weights_view": false
     },
     {
       "id": "Haiku 4.5 - mean of 2",
@@ -21246,6 +21700,7 @@
       "vendor": "Anthropic",
       "local": false,
       "open_weights": false,
+      "weights_released": false,
       "weights_repo": null,
       "harness": "Claude Code",
       "effort": "default",
@@ -21285,7 +21740,8 @@
       "harness_version": "Claude Code 2.1.292",
       "model_id": "claude-haiku-4-5-20251001",
       "group_rank": 906,
-      "vendor_color": "#D9542B"
+      "vendor_color": "#D9542B",
+      "open_weights_view": false
     },
     {
       "id": "gpt-oss-20b",
@@ -21294,6 +21750,7 @@
       "vendor": "OpenAI",
       "local": true,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "openai/gpt-oss-20b",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -21323,7 +21780,8 @@
       "harness_version": "Claude Code 2.1.269",
       "model_id": "openai/gpt-oss-20b",
       "group_rank": 1106,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "gpt-oss-120b - mean of 3",
@@ -21332,6 +21790,7 @@
       "vendor": "OpenAI",
       "local": true,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "openai/gpt-oss-120b",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -21363,7 +21822,8 @@
       "harness_version": "Claude Code 2.1.269 / Claude Code 2.1.272",
       "model_id": "openai/gpt-oss-120b",
       "group_rank": 1006,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "gpt-oss-20b - mean of 3",
@@ -21372,6 +21832,7 @@
       "vendor": "OpenAI",
       "local": true,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "openai/gpt-oss-20b",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -21403,7 +21864,8 @@
       "harness_version": "Claude Code 2.1.269 / Claude Code 2.1.272",
       "model_id": "openai/gpt-oss-20b",
       "group_rank": 1106,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     },
     {
       "id": "gpt-oss-120b",
@@ -21412,6 +21874,7 @@
       "vendor": "OpenAI",
       "local": true,
       "open_weights": true,
+      "weights_released": true,
       "weights_repo": "openai/gpt-oss-120b",
       "harness": "Claude Code / OpenRouter",
       "effort": "default",
@@ -21441,7 +21904,8 @@
       "harness_version": "Claude Code 2.1.269",
       "model_id": "openai/gpt-oss-120b",
       "group_rank": 1006,
-      "vendor_color": "#1B9E77"
+      "vendor_color": "#1B9E77",
+      "open_weights_view": false
     }
   ],
   "harness_comparison_runs": [
