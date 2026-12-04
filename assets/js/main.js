@@ -24,6 +24,8 @@ const PRESETS = {
   featured: { test: (r) => r.featured === true, name: 'Featured runs' },
   all: { test: () => true, name: 'All runs' },
   ceiling: { test: (r) => r.ceiling === true, name: 'Ceiling runs only' },
+  /* Weights downloadable today (the generator's OPEN_WEIGHTS registry, one repo per model). */
+  'open-weights': { test: (r) => r.open_weights === true, name: 'Open-weights runs' },
   /* One row per vendor: its best `fixed` score, ties broken by the cheaper
      run. RUNS never carries a superseded row — newestPerTier() filters those
      out at boot — so "non-superseded" needs no test of its own here. Exists
