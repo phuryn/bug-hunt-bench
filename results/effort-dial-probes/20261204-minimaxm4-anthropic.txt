@@ -1,0 +1,32 @@
+Does MiniMax's own endpoint serve MiniMax-M4 to Claude Code, and does its effort dial bind? - 2026-12-04
+
+Path: Claude Code -> https://api.minimax.io/anthropic (Anthropic-compatible), an M Plan subscription key. The probe script and the sweep rows are kept unpublished.
+
+VERDICT: SERVED; THE ENDPOINT VALIDATES THE ENUM AND MAX IS ITS TOP; THE DIAL BINDS (low vs max separate); MAX VS HIGH IS
+INCONCLUSIVE at n=3. Arms minimaxm4max* run at max, the top tier Claude Code can send and M4's documented default.
+
+1. WHAT THE CLI SENDS (a wire tap), CLI 2.1.321 (the droplets' pinned build, run on the laptop from a side install),
+   leg-shaped (CLAUDE*/ANTHROPIC* stripped, cwd outside the home folder, --setting-sources project,local), model `MiniMax-M4[1m]`:
+       --effort max: model=MiniMax-M4  output_config={"effort": "max"}  thinking={"type": "adaptive", "display": "omitted"}  max_tokens=32000  n_tools=15
+       --effort low: model=MiniMax-M4  output_config={"effort": "low"}  thinking={"type": "adaptive", "display": "omitted"}  max_tokens=32000  n_tools=15
+   Both answered "OK". The CLI does not know the model (stderr: unrecognized_model) and caps each turn at 32,000 output tokens;
+   MiniMax counts thinking toward max_tokens.
+
+2. ENUM (direct calls, output_config.effort, one-word prompt):
+       (none)     200  served=MiniMax-M4
+       none       400  "model "MiniMax-M4" requires adaptive thinking; reasoning effort none is not allowed (2013)"
+       minimal    200  (accepted though not in the accept-list below)
+       low|medium|high|xhigh|max   200  served=MiniMax-M4
+       ultra      400  "invalid reasoning_effort: "ultra" (allowed: low, medium, high, xhigh, max) (2013)"
+       bogus_zzz  400  "invalid reasoning_effort: "bogus_zzz" (allowed: low, medium, high, xhigh, max) (2013)"
+       model MiniMax-M4-zzz  400  "unknown model 'MiniMax-M4-zzz' (2013)"
+   An announced rejection naming the accept-list: max is the top tier on this path.
+
+3. MAGNITUDE (the CLI's request shape: thinking adaptive + output_config.effort, streamed, max_tokens 32,000; one reasoning
+   prompt - a two-part arithmetic and proof puzzle; all 9 answers correct: 62 animals, n=40), output tokens:
+       low   4,909  5,191  4,734    (4,734-5,191)
+       high  7,062  6,538  7,396    (6,538-7,396)
+       max   7,260  9,302  9,206    (7,260-9,302)
+   low and max do not overlap (max mean 1.75x low): the dial binds. high and max overlap (7,260 < 7,396): max above high
+   is not shown at n=3. Status for the row: max asserted on the wire, top of a validated enum, documented default;
+   verified_ceiling is NOT claimed because max does not separate from high.

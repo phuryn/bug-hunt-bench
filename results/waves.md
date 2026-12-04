@@ -4812,3 +4812,23 @@ OpenCode 2 runs: 44, 38 and 41 of 105 (repo 1: 21, 17 and 17 - repo 2: 23, 21 an
 What it shows. Ergo 1.0 averages 41.0 of 105 in OpenCode 2, just under Opus 5.5 at max (41.7) and DeepSeek V4.1 Flash 1017 at max (42.7), which costs about a fifth as much a run. The harness moves it by about six points: OpenCode 2's weakest run (38) equals Claude Code's best. Pi's single run (40) sits inside OpenCode 2's range, so the order of those two is not settled.
 
 Cost is a list estimate at Amazon Bedrock's price as OpenRouter shows it ($1 input, $1.25 cache write, $0.03 cache read, $3 output per million); OpenRouter's own charges for the same calls were within about 1%. Judged by grok-4.7, blinded to the arm's identity.
+
+## MiniMax M4 — max effort in Claude Code on MiniMax's API (Dec 4)
+
+MiniMax's M4 at max effort through Claude Code, pointed straight at MiniMax's own Anthropic-compatible API with a MiniMax M Plan key, three identical runs on Linux cloud machines.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| MiniMax M4 (max effort, MiniMax API) - mean of 3 | Claude Code / MiniMax API | **31.3** / 105 | 15 / 45 | 16.3 / 60 | 60.2 min | $8.19 |
+| Kimi K3.1 Pro (max effort, Moonshot API) - mean of 3 | Claude Code / Moonshot API | 36 / 105 | 17 / 45 | 19 / 60 | 64.8 min | $13.76 |
+| DeepSeek V4.1 Flash 1017 (max effort) - mean of 7 | Claude Code / DeepSeek API | 39.1 / 105 | 18.1 / 45 | 21 / 60 | 57.7 min | $1.01 |
+| GLM-5.4 (max effort, Z.ai API) | Claude Code / Z.ai API | 28 / 105 | 13 / 45 | 15 / 60 | 70.4 min | — |
+| Qwen3.8-Max (max effort, Alibaba API) - mean of 3 | Claude Code / Alibaba API | 25.7 / 105 | 12.3 / 45 | 13.3 / 60 | 117.1 min | $26.76 |
+
+Runs: 34, 29 and 31 of 105 (repo 1: 18, 14 and 13 - repo 2: 16, 15 and 18).
+
+What it shows. M4 at max averages 31.3 of 105 at about $8.19 a run. In the same harness on each vendor's own API: Kimi K3.1 Pro at max (Moonshot API), mean of 3: 36.0, $13.76 a run; DeepSeek V4.1 Flash 1017 at max, mean of 7: 39.1, $1.01 a run; GLM-5.4 at max (Z.ai API), one run: 28.0; Qwen3.8-Max at max (Alibaba API), mean of 3: 25.7, $26.76 a run.
+
+Effort: MiniMax's endpoint rejects tiers it does not know with HTTP 400 and lists low, medium, high, xhigh and max, so max is its top tier, and it is M4's default. A probe shows the dial binds (low and max separate); max above high was not shown. MiniMax answered 17 requests with 529 overloaded, all in run 1; Claude Code retried them and no call failed.
+
+Cost is a list estimate at MiniMax's pay-as-you-go price ($0.80 input, $0.05 cache read, $3.10 output per million); the runs used a subscription quota and account credit, not a per-run bill. Judged by Grok (grok-4.7), blinded to the arm's identity.
