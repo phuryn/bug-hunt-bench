@@ -36,7 +36,9 @@ The README leaderboard block (between the `leaderboard:start/end` markers), `ass
   the only non-Google entries in the CSP, bar one: `frame-src` allows the subscribe form at the
   foot of both pages, which is Substack's own document (`www.productcompass.pm/embed`) on its
   own origin, with its own scripts and cookies. None of that reaches this site's pages.
-- One dependency-free exception: `stamp-assets.py`, which runs at deploy (see below).
+- Two dependency-free exceptions, both run at deploy: `bake-seo.py` writes the title, description,
+  schema date and the Featured runs into `index.html` from `data/benchmark.json` (what a crawler
+  without JavaScript reads; added 2026-12-06), then `stamp-assets.py` (see below).
 
 ## Layout
 
@@ -62,6 +64,7 @@ assets/js/
   selector.js       run picker and text search
   export-png.js     canvas renderer for "Export this view"
 stamp-assets.py     content-hashes CSS/JS URLs; runs on every Netlify deploy
+bake-seo.py         writes title, description and Featured rows into index.html from the JSON; runs first at deploy
 netlify.toml  _headers  robots.txt  sitemap.xml  og-image.png
 ```
 
