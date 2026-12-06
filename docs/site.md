@@ -389,7 +389,7 @@ read it from the report JSON. File names follow `{report-slug}-{view}-{theme}-{d
 
 1. Push this repo to GitHub (`phuryn/bug-hunt-bench`).
 2. In Netlify: **Add new site → Import an existing project** → pick the repo.
-3. Netlify reads `netlify.toml`: **build command `python3 stamp-assets.py`, publish directory `.`**
+3. Netlify reads `netlify.toml`: **build command `python3 bake-seo.py && python3 stamp-assets.py`, publish directory `.`**
    (the repository root — there is nothing to compile, so there is no `/public`),
    plus the `/method` and report rewrites and the `/data` shortcut.
 4. Deploy. `_headers` is picked up automatically for security headers and caching.
@@ -407,6 +407,17 @@ later, drop both Google hosts; if you remove Clarity, drop its two hosts and
 
 Asset URLs carry the content hash written by `stamp-assets.py`. The cache
 revalidates assets after 300 seconds and data after 60 seconds.
+
+### What a search engine reads (`bake-seo.py`, since 2026-12-06)
+
+The board is drawn in the browser, so until 2026-12-06 the served HTML named no model and no score,
+and Google found the site only by its own name. `bake-seo.py` runs first in the build and writes,
+from `data/benchmark.json`: the `<title>` and meta description (the leaderboard and its current top
+three models), their og/twitter copies, the Dataset schema's `dateModified`, the hero lede and date,
+and the Featured runs as plain rows inside `#board-head` / `#board-body`. `main.js` clears and redraws
+those rows on load and the table stays hidden while `is-loading` is set, so a JavaScript reader sees
+the same board as before; a crawler or a reader without JavaScript gets the ranking. It is
+idempotent, types no number, and exits non-zero if one of its target elements disappears.
 
 ## Open Graph image
 
