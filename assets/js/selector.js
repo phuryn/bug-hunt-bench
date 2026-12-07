@@ -138,7 +138,7 @@ function comparisonLink(report) {
   return report ? el('a', {
     class: 'picker__out',
     href: `/harness/${report.slug}`,
-    text: `Same model in ${report.other_harness_count} other harnesses →`,
+    text: `Same model in ${report.other_harness_count} other harness${report.other_harness_count === 1 ? '' : 'es'} →`,
   }) : null;
 }
 

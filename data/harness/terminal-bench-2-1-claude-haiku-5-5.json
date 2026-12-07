@@ -119,7 +119,7 @@
       "label": "Kilo Code",
       "harness": "Kilo Code",
       "harness_version": "7.8.18",
-      "color": "#8f621b",
+      "color": "#ECA893",
       "n_runs": 3,
       "samples": [
         {
@@ -558,7 +558,7 @@
       "label": "Claude Code",
       "harness": "Claude Code",
       "harness_version": "2.1.317",
-      "color": "#ad4c35",
+      "color": "#ECA893",
       "n_runs": 3,
       "samples": [
         {
@@ -991,7 +991,7 @@
       "label": "Mini Harness",
       "harness": "Mini Harness",
       "harness_version": "1.0.3",
-      "color": "#007878",
+      "color": "#ECA893",
       "n_runs": 3,
       "samples": [
         {
@@ -1432,7 +1432,7 @@
       "label": "Hermes Agent",
       "harness": "Hermes Agent",
       "harness_version": "0.23.0",
-      "color": "#a54983",
+      "color": "#ECA893",
       "n_runs": 3,
       "samples": [
         {
@@ -1862,7 +1862,7 @@
       "label": "Pi",
       "harness": "Pi",
       "harness_version": "1.5.0",
-      "color": "#487230",
+      "color": "#ECA893",
       "n_runs": 3,
       "samples": [
         {
@@ -2286,7 +2286,7 @@
       "label": "mini-swe-agent",
       "harness": "mini-swe-agent",
       "harness_version": "2.4.6",
-      "color": "#936324",
+      "color": "#ECA893",
       "n_runs": 3,
       "samples": [
         {
@@ -2708,7 +2708,7 @@
       "label": "Freehand",
       "harness": "Freehand",
       "harness_version": "0.1.3",
-      "color": "#1187ee",
+      "color": "#ECA893",
       "n_runs": 3,
       "samples": [
         {
@@ -3127,7 +3127,7 @@
       "label": "OpenCode 2",
       "harness": "OpenCode 2",
       "harness_version": "2.2.5",
-      "color": "#855c88",
+      "color": "#ECA893",
       "n_runs": 3,
       "samples": [
         {
@@ -3545,7 +3545,7 @@
       "label": "Terminus 2",
       "harness": "Terminus 2",
       "harness_version": "2.0.0",
-      "color": "#3e708d",
+      "color": "#ECA893",
       "n_runs": 3,
       "samples": [
         {
@@ -3953,7 +3953,7 @@
       "label": "OpenCode",
       "harness": "OpenCode",
       "harness_version": "1.19.5",
-      "color": "#7957b9",
+      "color": "#ECA893",
       "n_runs": 3,
       "samples": [
         {

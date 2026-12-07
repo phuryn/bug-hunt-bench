@@ -29,7 +29,7 @@
       "label": "Pi",
       "harness": "Pi",
       "harness_version": "1.3.0",
-      "color": "#487230",
+      "color": "#5A3EC8",
       "n_runs": 5,
       "samples": [
         {
@@ -463,7 +463,7 @@
       "label": "Grok Build CLI",
       "harness": "Grok Build CLI",
       "harness_version": "1.0.62",
-      "color": "#6e657d",
+      "color": "#5A3EC8",
       "n_runs": 5,
       "samples": [
         {
@@ -901,7 +901,7 @@
       "label": "DeepSeek Harness",
       "harness": "DeepSeek Harness",
       "harness_version": "0.2.1-rc.2",
-      "color": "#3763d0",
+      "color": "#5A3EC8",
       "n_runs": 5,
       "samples": [
         {
@@ -1331,7 +1331,7 @@
       "label": "OpenCode 2",
       "harness": "OpenCode 2",
       "harness_version": "2.0.32",
-      "color": "#855c88",
+      "color": "#5A3EC8",
       "n_runs": 5,
       "samples": [
         {
@@ -1750,7 +1750,7 @@
       "label": "OpenCode",
       "harness": "OpenCode",
       "harness_version": "1.19.3",
-      "color": "#7957b9",
+      "color": "#5A3EC8",
       "n_runs": 5,
       "samples": [
         {
@@ -2165,7 +2165,7 @@
       "label": "Claude Code",
       "harness": "Claude Code",
       "harness_version": "2.1.302",
-      "color": "#ad4c35",
+      "color": "#5A3EC8",
       "n_runs": 5,
       "samples": [
         {
@@ -2577,7 +2577,7 @@
       "label": "Mini Harness",
       "harness": "Mini Harness",
       "harness_version": "0.9.0",
-      "color": "#007878",
+      "color": "#5A3EC8",
       "n_runs": 5,
       "samples": [
         {
@@ -2974,7 +2974,7 @@
       "label": "Codex CLI",
       "harness": "Codex CLI",
       "harness_version": "0.159.0",
-      "color": "#267660",
+      "color": "#5A3EC8",
       "n_runs": 5,
       "samples": [
         {
@@ -3358,7 +3358,7 @@
       "label": "Hermes Agent",
       "harness": "Hermes Agent",
       "harness_version": "0.22.2",
-      "color": "#a54983",
+      "color": "#5A3EC8",
       "n_runs": 5,
       "samples": [
         {
@@ -3732,7 +3732,7 @@
       "label": "Kilo Code",
       "harness": "Kilo Code",
       "harness_version": "7.8.12",
-      "color": "#8f621b",
+      "color": "#5A3EC8",
       "n_runs": 5,
       "samples": [
         {

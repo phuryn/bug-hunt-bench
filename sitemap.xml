@@ -19,6 +19,12 @@
     <loc>https://bughunt.productcompass.pm/harness/bug-hunt-bench-amazon-ergo-1-0</loc>
   </url>
   <url>
+    <loc>https://bughunt.productcompass.pm/harness/bug-hunt-bench-gpt-6-2-astra</loc>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/harness/bug-hunt-bench-gpt-6-2-sol</loc>
+  </url>
+  <url>
     <loc>https://bughunt.productcompass.pm/harness/terminal-bench-2-1-claude-haiku-5-5</loc>
   </url>
   <url>

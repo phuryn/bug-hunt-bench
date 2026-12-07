@@ -29,7 +29,7 @@
       "label": "OpenCode 2",
       "harness": "OpenCode 2",
       "harness_version": "2.4.4",
-      "color": "#855c88",
+      "color": "#E8A020",
       "n_runs": 3,
       "samples": [
         {
@@ -341,7 +341,7 @@
       "label": "Pi",
       "harness": "Pi",
       "harness_version": "1.5.2",
-      "color": "#487230",
+      "color": "#E8A020",
       "n_runs": 3,
       "samples": [
         {
@@ -645,7 +645,7 @@
       "label": "Mini Harness",
       "harness": "Mini Harness",
       "harness_version": "1.2.1",
-      "color": "#007878",
+      "color": "#E8A020",
       "n_runs": 3,
       "samples": [
         {
@@ -927,7 +927,7 @@
       "label": "Claude Code",
       "harness": "Claude Code",
       "harness_version": "2.1.321",
-      "color": "#ad4c35",
+      "color": "#E8A020",
       "n_runs": 3,
       "samples": [
         {

@@ -416,7 +416,11 @@ export function harnessTwinIds(runs) {
 
 /** Build a display label for a run inside a chart, disambiguating shared model names. */
 export function pointLabels(runs) {
-  if (runs.every((r) => r.label)) return new Map(runs.map((r) => [r.id, r.label]));
+  if (runs.every((r) => r.label)) {
+    // A harness report with several efforts names each point by its harness and effort.
+    const shared = new Set(runs.map((r) => r.label)).size < runs.length;
+    return new Map(runs.map((r) => [r.id, shared && r.effort ? `${r.label} · ${r.effort}` : r.label]));
+  }
   const byModel = new Map();
   runs.forEach((r) => {
     if (!byModel.has(r.model)) byModel.set(r.model, []);

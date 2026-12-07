@@ -15,9 +15,14 @@ function renderIntro(meta, runs) {
   const setup = meta.task_names
     ? `the same ${meta.score_total} Terminal-Bench tasks`
     : 'the same planted bugs across both repositories';
-  $('report-lede').textContent =
-    `Every run uses ${meta.model} at ${meta.effort} effort on ${setup}. `
-    + `Only the harness varies, with ${runsPhrase(meta)}.`;
+  /* A report with several efforts (GPT-6.2 Sol and Astra, 2026-12-07) has one row per harness and effort; the charts
+     join each harness's efforts into one line. */
+  const efforts = meta.efforts || [];
+  $('report-lede').textContent = efforts.length > 1
+    ? `Every run uses ${meta.model} on ${setup}, at ${efforts.length} effort levels from ${efforts[0]} to `
+      + `${efforts[efforts.length - 1]}. Only the harness and the effort vary, with ${runsPhrase(meta)}.`
+    : `Every run uses ${meta.model} at ${meta.effort} effort on ${setup}. `
+      + `Only the harness varies, with ${runsPhrase(meta)}.`;
   if (meta.task_names) {
     const counted = runs.filter((run) => Number.isFinite(run.turns));
     if (meta.has_turns) {
@@ -57,12 +62,13 @@ function renderKeys(meta, runs) {
       ' are tracked separately from the score. The row’s title and JSON give the per-run scores, partial fixes and claimed-only fixes.',
     ]) : null,
   ]));
-  keys.appendChild(el('div', {}, [
+  const authors = runs.some((r) => r.authors_harness);
+  if (authors || runs.some((r) => r.native)) keys.appendChild(el('div', {}, [
     el('h3', { text: 'Who built the harness' }),
-    el('p', {}, [
+    authors ? el('p', {}, [
       el('a', { href: 'https://github.com/phuryn/mini-harness' }, ['Mini Harness']),
       ' is built by Pawel Huryn, the author of this site.',
-    ]),
+    ]) : null,
     runs.some((r) => r.native) ? el('p', { text: 'A native harness is built by the lab that made the model.' }) : null,
   ]));
 }

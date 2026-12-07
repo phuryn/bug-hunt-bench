@@ -200,7 +200,7 @@ export function coverageOrderNote(L) {
   if (L.report) {
     const item = L.tasks ? 'tasks' : 'planted bugs';
     const verb = L.tasks ? 'passed' : 'fixed';
-    return `Columns show all ${L.bugCount} ${item}, ordered by how many harnesses ${verb} each at least once.`;
+    return `Columns show all ${L.bugCount} ${item}, ordered by how many ${byEffort(L) ? `of the ${L.rows.length} rows (a harness at one effort)` : 'harnesses'} ${verb} each at least once.`;
   }
   if (L.pivot) {
     const {
@@ -219,10 +219,13 @@ export function coverageOrderNote(L) {
     Never hard-coded — it reads straight off the current selection, and it
     does not change with the pivot: it is a fact about the whole selection,
     not about one run's place in it. */
+/* A harness report with several efforts (GPT-6.2 Sol and Astra) has a row per harness and effort. */
+const byEffort = (L) => L.rows.some(({ run }) => run.effort);
+
 export function coverageSummaryNote(L) {
   if (L.report) {
     const item = L.tasks ? 'tasks' : 'bugs';
-    return `A solid tick means every run ${L.tasks ? 'passed the task' : 'fixed the bug'}. A lighter fill means some runs did, and an open tick means none did. Across harnesses, ${L.fixedByAll} ${item} were covered by all, ${L.uniqueWins} by one, and ${L.fixedByNone} by none.`;
+    return `A solid tick means every run ${L.tasks ? 'passed the task' : 'fixed the bug'}. A lighter fill means some runs did, and an open tick means none did. Across ${byEffort(L) ? 'rows' : 'harnesses'}, ${L.fixedByAll} ${item} were covered by all, ${L.uniqueWins} by one, and ${L.fixedByNone} by none.`;
   }
   if (L.withDataCount === 0) {
     return L.withoutDataCount > 0 ? 'None of the selected runs carry per-bug data yet.' : '';
@@ -316,7 +319,7 @@ export function renderCoverage(host, runs, meta, glossary, pivotSlug, onPivotTog
 
     const label = el('div', { class: 'coverage__label' }, [
       el('span', { class: 'swatch', style: { 'background-color': coverageColor(run) } }),
-      el('span', { class: 'coverage__name' }, L.report ? [runName(run)] :
+      el('span', { class: 'coverage__name' }, L.report ? [runName(run), ...(run.effort ? [' ', effortBadge(run, glossary)] : [])] :
         [run.model, ' ', effortBadge(run, glossary), TWINS.has(run.id) ? ` (${harnessShort(run)})` : null]),
       isPivot ? el('span', { class: 'coverage__chip', text: 'Sorted by' }) : null,
       rel ? el('span', {

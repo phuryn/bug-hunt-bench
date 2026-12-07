@@ -164,6 +164,7 @@ function modelCell(run, glossary) {
     [run.vendor, run.harness, nRuns(run) > 1 ? `n=${nRuns(run)}` : null])
     .filter(Boolean).join(' · ');
   const badges = report ? [
+    run.effort ? effortBadge(run, glossary) : null,
     run.native ? el('span', { class: 'tag tag--native', text: 'native' }) : null,
     run.authors_harness ? el('span', { class: 'tag tag--author', text: 'author’s harness' }) : null,
   ] : [effortBadge(run, glossary)];

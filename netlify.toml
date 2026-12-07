@@ -57,6 +57,26 @@
   status = 301
 
 [[redirects]]
+  from = "/harness/bug-hunt-bench-gpt-6-2-astra"
+  to = "/harness/bug-hunt-bench-gpt-6-2-astra.html"
+  status = 200
+
+[[redirects]]
+  from = "/harness/bug-hunt-bench-gpt-6-2-astra.html"
+  to = "/harness/bug-hunt-bench-gpt-6-2-astra"
+  status = 301
+
+[[redirects]]
+  from = "/harness/bug-hunt-bench-gpt-6-2-sol"
+  to = "/harness/bug-hunt-bench-gpt-6-2-sol.html"
+  status = 200
+
+[[redirects]]
+  from = "/harness/bug-hunt-bench-gpt-6-2-sol.html"
+  to = "/harness/bug-hunt-bench-gpt-6-2-sol"
+  status = 301
+
+[[redirects]]
   from = "/harness/terminal-bench-2-1-claude-haiku-5-5"
   to = "/harness/terminal-bench-2-1-claude-haiku-5-5.html"
   status = 200
