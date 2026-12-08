@@ -298,7 +298,7 @@ function drawTable(ctx, T, runs, state, w, report) {
   const markFor = (run, key) => rowDetails?.get(run).marks.has(key) ? ` ${NOTE_MARK}` : '';
   const wallValue = report ? fmtInt : fmtWall;
   const wallUnit = (r) => 'min' + markFor(r, 'wall_min');
-  const costValue = (r) => (report && r.cost_estimated ? '≈' : '') + fmtCost(r.cost_usd) + markFor(r, 'cost_usd');
+  const costValue = (r) => (report && r.cost_estimated ? '≈' : '') + fmtCost(r.cost_usd, r.cost_decimals) + markFor(r, 'cost_usd');
   const denominator = `/${scoreTotal}`;
   const reserve = {
     fixed: Math.max(report ? 78 : 58, 12 + widest(runs.map((r) => fmtInt(r.fixed)), `600 15px ${SANS}`)
@@ -843,7 +843,10 @@ export async function exportView({
     ? 'Which of the 105 planted bugs each run fixed, and where models overlap.'
     : 'Planted bugs only — unplanted fixes are never added to the score.';
   const runsLine = report
-    ? `${meta.harness_count} harnesses × ${meta.runs_label || `${meta.runs_per_harness} runs each`}` : null;
+    ? meta.configuration_count
+      ? `${meta.configuration_count} configurations · ${meta.runs_label}`
+      : `${meta.harness_count} harnesses × ${meta.runs_label || `${meta.runs_per_harness} runs each`}`
+    : null;
   ctx.__y = drawHeader(ctx, T, w, title, subtitle, { updatedLong: fmtDate(meta.updated) }, siteUrl, runsLine);
 
   if (isChart) drawScatter(ctx, T, runs, allRuns, w, axis, defLines, reportChart);

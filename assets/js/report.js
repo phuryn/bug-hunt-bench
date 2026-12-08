@@ -20,7 +20,7 @@ function renderIntro(meta, runs) {
   const efforts = meta.efforts || [];
   $('report-lede').textContent = efforts.length > 1
     ? `Every run uses ${meta.model} on ${setup}, at ${efforts.length} effort levels from ${efforts[0]} to `
-      + `${efforts[efforts.length - 1]}. Only the harness and the effort vary, with ${runsPhrase(meta)}.`
+      + `${efforts[efforts.length - 1]}. Only the ${meta.configuration_count ? 'configuration' : 'harness'} and the effort vary, with ${runsPhrase(meta)}.`
     : `Every run uses ${meta.model} at ${meta.effort} effort on ${setup}. `
       + `Only the harness varies, with ${runsPhrase(meta)}.`;
   if (meta.task_names) {
@@ -63,6 +63,10 @@ function renderKeys(meta, runs) {
     ]) : null,
   ]));
   const authors = runs.some((r) => r.authors_harness);
+  if (meta.configuration_note) keys.appendChild(el('div', {}, [
+    el('h3', { text: 'Mini context settings' }),
+    el('p', { text: meta.configuration_note }),
+  ]));
   if (authors || runs.some((r) => r.native)) keys.appendChild(el('div', {}, [
     el('h3', { text: 'Who built the harness' }),
     authors ? el('p', {}, [

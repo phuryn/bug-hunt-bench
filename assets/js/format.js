@@ -228,9 +228,9 @@ export function fmtDateLong(iso) {
   return `${Number(m[3])} ${MONTHS[Number(m[2]) - 1]} ${m[1]}`;
 }
 
-export function fmtCost(v) {
+export function fmtCost(v, decimals = 2) {
   if (v === null || v === undefined) return '—';
-  return '$' + v.toFixed(2);
+  return '$' + v.toFixed(decimals);
 }
 
 export function fmtWall(v) {
@@ -309,7 +309,7 @@ export function sampleCost(sample) {
   const tasks = `${missing} ${missing === 1 ? 'task' : 'tasks'} without a cost`;
   if (!isNum(sample.cost_usd)) return missing ? `— (${tasks})` : fmtCost(sample.cost_usd);
   const estimated = sample.cost_estimated === true;
-  return (estimated ? '≈' : '') + fmtCost(sample.cost_usd)
+  return (estimated ? '≈' : '') + fmtCost(sample.cost_usd, sample.cost_decimals)
     + (missing ? ` (${estimated ? 'estimated' : 'recorded'} subtotal, ${tasks})` : '');
 }
 

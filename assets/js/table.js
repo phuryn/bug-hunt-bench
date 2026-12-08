@@ -260,7 +260,7 @@ function wallCell(run, wallMax, timeLabel) {
 function costCell(run, costMax) {
   return el('td', { class: 'col--bar', role: 'cell', 'data-label': MOBILE_LABEL.cost_usd }, [
     barRow('cost', barRatio(run.cost_usd, costMax), null,
-      el('span', { class: 'cost__val', text: (run.cost_estimated ? '≈' : '') + fmtCost(run.cost_usd) })),
+      el('span', { class: 'cost__val', text: (run.cost_estimated ? '≈' : '') + fmtCost(run.cost_usd, run.cost_decimals) })),
   ]);
 }
 

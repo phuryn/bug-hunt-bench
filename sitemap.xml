@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bughunt.productcompass.pm/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/method</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -23,6 +23,9 @@
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/harness/bug-hunt-bench-gpt-6-2-sol</loc>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/harness/bug-hunt-bench-gpt-6-luna</loc>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/harness/terminal-bench-2-1-claude-haiku-5-5</loc>

@@ -246,3 +246,8 @@ GPT-6.2 Astra (low effort) - mean of 3,Codex CLI,27.7,2.3,0.0,27.0,0,8.7,3.25
 "Gemini 4 Neon (low effort, Antigravity CLI 1.5.20) - mean of 3",Antigravity CLI,16.7,1.7,2.0,3.0,0,7.6,3.18
 Ergo 1.0 - mean of 3,OpenCode 2 / OpenRouter,22.7,2.0,0.0,15.7,0,40.1,5.67
 "MiniMax M4 (max effort, MiniMax API) - mean of 3",Claude Code / MiniMax API,16.3,1.7,1.0,4.3,0,30.6,4.84
+GPT-6 Luna (low effort) - mean of 3,Codex CLI,3.7,0.3,0.0,3.3,0,6.8,0.18
+GPT-6 Luna (medium effort) - mean of 3,Codex CLI,2.3,0.0,0.0,0.7,0,2.5,0.02
+GPT-6 Luna (high effort) - mean of 5,Codex CLI,6.0,0.0,0.0,1.8,0,4.8,0.05
+GPT-6 Luna (xhigh effort) - mean of 5,Codex CLI,10.6,0.2,0.0,13.0,0,29.0,0.24
+GPT-6 Luna (max effort) - mean of 5,Codex CLI,11.4,1.0,0.0,19.8,0,30.7,0.25

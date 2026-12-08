@@ -95,3 +95,13 @@
   from = "/harness/terminal-bench-2-1-deepseek-v4-1-flash-1017.html"
   to = "/harness/terminal-bench-2-1-deepseek-v4-1-flash-1017"
   status = 301
+
+[[redirects]]
+  from = "/harness/bug-hunt-bench-gpt-6-luna"
+  to = "/harness/bug-hunt-bench-gpt-6-luna.html"
+  status = 200
+
+[[redirects]]
+  from = "/harness/bug-hunt-bench-gpt-6-luna.html"
+  to = "/harness/bug-hunt-bench-gpt-6-luna"
+  status = 301

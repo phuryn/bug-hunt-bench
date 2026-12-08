@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-08",
+  "cli_version": "0.174.0",
+  "sign_in": "ChatGPT plan",
+  "code_mode": false,
+  "basis": "Main Codex session turn_context and deduplicated per-request token_count events.",
+  "tiers": [
+    {
+      "effort": "low",
+      "legs": 6,
+      "model": "gpt-6-luna",
+      "model_reroutes": 0,
+      "requests": 475,
+      "peak_input_tokens": 243961,
+      "reasoning_tokens_per_leg": [
+        0,
+        625
+      ]
+    },
+    {
+      "effort": "medium",
+      "legs": 6,
+      "model": "gpt-6-luna",
+      "model_reroutes": 0,
+      "requests": 187,
+      "peak_input_tokens": 131082,
+      "reasoning_tokens_per_leg": [
+        995,
+        7494
+      ]
+    },
+    {
+      "effort": "high",
+      "legs": 10,
+      "model": "gpt-6-luna",
+      "model_reroutes": 0,
+      "requests": 423,
+      "peak_input_tokens": 181563,
+      "reasoning_tokens_per_leg": [
+        2882,
+        12472
+      ]
+    },
+    {
+      "effort": "xhigh",
+      "legs": 10,
+      "model": "gpt-6-luna",
+      "model_reroutes": 0,
+      "requests": 1181,
+      "peak_input_tokens": 244742,
+      "reasoning_tokens_per_leg": [
+        40804,
+        72183
+      ]
+    },
+    {
+      "effort": "max",
+      "legs": 10,
+      "model": "gpt-6-luna",
+      "model_reroutes": 0,
+      "requests": 1087,
+      "peak_input_tokens": 247714,
+      "reasoning_tokens_per_leg": [
+        28581,
+        70279
+      ]
+    }
+  ]
+}

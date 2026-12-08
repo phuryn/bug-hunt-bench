@@ -4832,3 +4832,18 @@ What it shows. M4 at max averages 31.3 of 105 at about $8.19 a run. In the same 
 Effort: MiniMax's endpoint rejects tiers it does not know with HTTP 400 and lists low, medium, high, xhigh and max, so max is its top tier, and it is M4's default. A probe shows the dial binds (low and max separate); max above high was not shown. MiniMax answered 17 requests with 529 overloaded, all in run 1; Claude Code retried them and no call failed.
 
 Cost is a list estimate at MiniMax's pay-as-you-go price ($0.80 input, $0.05 cache read, $3.10 output per million); the runs used a subscription quota and account credit, not a per-run bill. Judged by Grok (grok-4.7), blinded to the arm's identity.
+
+
+## GPT-6 Luna — Codex CLI 0.174.0 across five efforts (Dec 8)
+
+GPT-6 Luna ran on a ChatGPT plan sign-in with code mode off. The board now uses the means from Codex CLI 0.174.0. The September 0.155.1 measurements remain in the historical receipts. The [Luna harness comparison](https://bughunt.productcompass.pm/harness/bug-hunt-bench-gpt-6-luna) includes Freehand and both Mini configurations.
+
+| Effort | Runs | Mean fixed | Wall per run | List cost per run |
+|---|---|---:|---:|---:|
+| Low | 2, 8, 4 | 4.7 | 10.9 min | $0.22 |
+| Medium | 5, 3, 3 | 3.7 | 7.4 min | $0.07 |
+| High | 10, 7, 8, 5, 13 | 8.6 | 13.0 min | $0.12 |
+| Xhigh | 15, 20, 20, 18, 22 | 19.0 | 53.8 min | $0.45 |
+| Max | 15, 23, 16, 17, 22 | 18.6 | 52.8 min | $0.44 |
+
+Low averaged a point above medium and xhigh averaged 0.4 above max. Both pairs' score ranges overlap. The [Codex session readback](effort-dial-probes/20261208-gpt6-luna-codex-0.174.0-readback.json) confirms the model and effort on all 42 legs. The largest recorded request used 247,714 input tokens. Costs use the standard Luna list rates, and wall time sums the two repository legs. Grok 4.7 judged the fixes blind.

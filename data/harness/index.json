@@ -64,6 +64,27 @@
     "runs_label": "5 effort levels"
   },
   {
+    "slug": "bug-hunt-bench-gpt-6-luna",
+    "bench": "Bug Hunt Bench",
+    "model": "GPT-6 Luna",
+    "harness_count": 3,
+    "runs_per_harness": null,
+    "title": "Bug Hunt Bench · GPT-6 Luna",
+    "board_model": "GPT-6 Luna",
+    "score_total": 105,
+    "other_harness_count": 2,
+    "updated": "2026-12-08",
+    "configuration_count": 4,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "runs_label": "5 effort levels"
+  },
+  {
     "slug": "terminal-bench-2-1-claude-haiku-5-5",
     "bench": "Terminal-Bench 2.1",
     "model": "Claude Haiku 5.5",
