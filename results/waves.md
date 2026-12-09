@@ -4868,3 +4868,17 @@ What it shows. Steps up the dial: minimal to low +1.3; low to medium +3.0; mediu
 On 34 of the 36 counted legs Muse Code handed work to sub-agents (a background workflow or spawned sub-agents); their tokens are in the cost, turns count the main loop only, and the effort label describes the main loop. One xhigh leg crashed in the host's x86 emulation before writing a report and was repeated with the identical configuration; the repeat is counted and the failed leg stays in the receipts. Max and xhigh legs met the key's rate limit while several legs ran at once and retried, which lengthened their walls.
 
 Cost is a list estimate at Meta's muse-ember-1.1 rates ($0.07 input, $0.002 cached input, $0.35 output per million); Meta lists the model as free on its API until Dec 15, when these runs fell. Judged by grok-4.7, blinded to the arm's identity. Not featured.
+
+## Meta Muse Ember 1.1 — max, xhigh and high to five runs (Dec 9)
+
+Runs 4 and 5 of Muse Ember 1.1 at its three highest effort tiers, with the identical configuration as runs 1 to 3 (same model, Muse Code 1.4.28, timeout, price table and blind judge), on the same Mac mini containers a few hours later, up to 4 legs at once. Each tier is now a mean of 5 and replaces its mean-of-3 row, which stays in the history; medium, low and minimal stay at 3 runs.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Muse Ember 1.1 (max effort, Muse Code, Meta API) - mean of 5 | Muse Code | **34.8** / 105 | 15.8 / 45 | 19 / 60 | 36.9 min | $0.54 |
+| Muse Ember 1.1 (xhigh effort, Muse Code, Meta API) - mean of 5 | Muse Code | **34** / 105 | 15.2 / 45 | 18.8 / 60 | 48.8 min | $0.55 |
+| Muse Ember 1.1 (high effort, Muse Code, Meta API) - mean of 5 | Muse Code | **34.2** / 105 | 15.4 / 45 | 18.8 / 60 | 37.4 min | $0.42 |
+
+Runs (1 to 5): max 35, 35, 36, 35 and 33; xhigh 31, 38, 35, 31 and 35; high 38, 29, 39, 32 and 33.
+
+What it shows. Means of 3 to means of 5: max 35.3 to 34.8; xhigh 34.7 to 34; high 35.3 to 34.2. With five runs the three tiers sit within a point of each other (max 34.8, high 34.2, xhigh 34), inside the run-to-run spread: above high, more effort buys nothing measurable on this board. Published as measured. Every new leg exited 0 with a report written; none was repeated. Cost is a list estimate at Meta's muse-ember-1.1 rates; Meta lists the model as free on its API until Dec 15, when these runs fell. Judged by grok-4.7, blinded to the arm's identity. Not featured.

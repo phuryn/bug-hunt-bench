@@ -9,7 +9,7 @@ If the numbers save you a benchmark run of your own, **star this repo** — that
 <!-- leaderboard:start -->
 ![Bug Hunt Bench leaderboard, the featured runs, updated Dec 9, 2026](assets/leaderboard.png?v=2026-12-09-b0fb1cbb)
 
-**Updated Dec 9, 2026 · 243 rows from 414 scored runs · 59 models · 19 of 105 bugs have never been fixed by any model.**
+**Updated Dec 9, 2026 · 246 rows from 420 scored runs · 59 models · 19 of 105 bugs have never been fixed by any model.**
 
 **Current leader:** GPT-6.2 Astra at `max` effort — **62.7 / 105** (25.7/45 on repo 1, 37/60 on repo 2).
 
@@ -59,13 +59,13 @@ If the numbers save you a benchmark run of your own, **star this repo** — that
 | 40 | Kimi K3.1 Pro | Claude Code / Moonshot API | max | 3 | **36** | 17 | 19 | 29.3 | 65 min | $13.76 bill | 2026-10-23 |
 | 41 | Opus 5.5 | Claude Code | xhigh | 3 | **36** | 17 | 19 | 13.3 | 42 min | $34.98 | 2026-09-23 |
 | 42 | Sonnet 5.5 | Claude Code | xhigh | 3 | **36** | 16 | 20 | 14 | 73 min | $42.86 | 2026-09-29 |
-| 43 | Muse Ember 1.1 | Muse Code / Meta API | high | 3 | **35.3** | 15 | 20.3 | 52 | 40 min | $0.39 | 2026-12-09 |
-| 44 | Muse Ember 1.1 | Muse Code / Meta API | max | 3 | **35.3** | 17 | 18.3 | 78 | 40 min | $0.62 | 2026-12-09 |
-| 45 | Gemini 4 Argon | Antigravity CLI | low | 3 | **35.3** | 12.7 | 22.7 | 5.7 | 60 min | $6.47 | 2026-10-14 |
-| 46 | GPT-6 Astra | Codex CLI | high | 1 | **35** | 19 | 16 | 40 | 40 min | $20.60 | 2026-09-04 |
-| 47 | DeepSeek V4.1 Flash 1017 | DeepSeek Harness / DeepSeek API | low | 5 | **34.8** | 16.4 | 18.4 | 34.4 | 34 min | $1.06 bill | 2026-10-18 |
-| 48 | Muse Ember 1.1 | Muse Code / Meta API | xhigh | 3 | **34.7** | 15.3 | 19.3 | 76 | 54 min | $0.61 | 2026-12-09 |
-| 49 | Sonnet 5.5 | Claude Code | high | 3 | **34.3** | 15.7 | 18.7 | 10.7 | 28 min | $19.85 | 2026-09-29 |
+| 43 | Gemini 4 Argon | Antigravity CLI | low | 3 | **35.3** | 12.7 | 22.7 | 5.7 | 60 min | $6.47 | 2026-10-14 |
+| 44 | GPT-6 Astra | Codex CLI | high | 1 | **35** | 19 | 16 | 40 | 40 min | $20.60 | 2026-09-04 |
+| 45 | Muse Ember 1.1 | Muse Code / Meta API | max | 5 | **34.8** | 15.8 | 19 | 71.2 | 37 min | $0.54 | 2026-12-09 |
+| 46 | DeepSeek V4.1 Flash 1017 | DeepSeek Harness / DeepSeek API | low | 5 | **34.8** | 16.4 | 18.4 | 34.4 | 34 min | $1.06 bill | 2026-10-18 |
+| 47 | Sonnet 5.5 | Claude Code | high | 3 | **34.3** | 15.7 | 18.7 | 10.7 | 28 min | $19.85 | 2026-09-29 |
+| 48 | Muse Ember 1.1 | Muse Code / Meta API | high | 5 | **34.2** | 15.4 | 18.8 | 53.8 | 37 min | $0.42 | 2026-12-09 |
+| 49 | Muse Ember 1.1 | Muse Code / Meta API | xhigh | 5 | **34** | 15.2 | 18.8 | 74.4 | 49 min | $0.55 | 2026-12-09 |
 | 50 | GPT-6 Astra | Codex CLI | medium | 1 | **34** | 19 | 15 | 33 | 28 min | $15.78 | 2026-09-05 |
 | 51 | GPT-5.6 Sol | Codex CLI | high | 1 | **34** | 13 | 21 | 28 | 67 min | $33.92 | 2026-07-31 |
 | 52 | Fable 5.1 | Claude Code | high | 1 | **33** | 15 | 18 | 7 | 36 min | $48.58 | 2026-09-01 |
@@ -182,7 +182,7 @@ If the numbers save you a benchmark run of your own, **star this repo** — that
 Extras are real, unplanted defects a model fixed on the way; they are counted and never added to the score. Costs are token estimates at published list rates unless tagged **bill** (an actual invoice or credits delta) or **floor** (a reconstructed lower bound). `default` effort means the serving path had no working effort dial; *ran lower* marks a run whose CLI quietly replaced the requested tier. Wall clock is repo 1 plus repo 2 agent time, dependency install excluded.
 Every row's full note, caveat and supersession history is in [results/run-notes.md](https://github.com/phuryn/bug-hunt-bench/blob/main/results/run-notes.md); the runs behind each one are in the metrics CSVs.
 
-84 superseded re-runs stay in the CSVs and on the [live board](https://bughunt.productcompass.pm/?preset=all) but are left off this table.
+87 superseded re-runs stay in the CSVs and on the [live board](https://bughunt.productcompass.pm/?preset=all) but are left off this table.
 <!-- leaderboard:end -->
 
 ## What Bug Hunt Bench is
