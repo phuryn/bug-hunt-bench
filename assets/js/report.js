@@ -63,9 +63,9 @@ function renderKeys(meta, runs) {
     ]) : null,
   ]));
   const authors = runs.some((r) => r.authors_harness);
-  if (meta.configuration_note) keys.appendChild(el('div', {}, [
-    el('h3', { text: 'Mini context settings' }),
-    el('p', { text: meta.configuration_note }),
+  if (meta.configuration_notes?.length) keys.appendChild(el('div', {}, [
+    el('h3', { text: 'Context settings' }),
+    ...meta.configuration_notes.map((text) => el('p', { text })),
   ]));
   if (authors || runs.some((r) => r.native)) keys.appendChild(el('div', {}, [
     el('h3', { text: 'Who built the harness' }),
