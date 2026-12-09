@@ -251,3 +251,9 @@ GPT-6 Luna (medium effort) - mean of 3,Codex CLI,3.7,1.3,2.3,2.3,7.4,0.07
 GPT-6 Luna (high effort) - mean of 5,Codex CLI,8.6,2.6,6.0,3.2,13.0,0.12
 GPT-6 Luna (xhigh effort) - mean of 5,Codex CLI,19.0,8.4,10.6,16.8,53.8,0.45
 GPT-6 Luna (max effort) - mean of 5,Codex CLI,18.6,7.2,11.4,25.2,52.8,0.44
+"Muse Ember 1.1 (max effort, Muse Code, Meta API) - mean of 3",Muse Code / Meta API,35.3,17.0,18.3,78.0,40.3,0.62
+"Muse Ember 1.1 (xhigh effort, Muse Code, Meta API) - mean of 3",Muse Code / Meta API,34.7,15.3,19.3,76.0,54.2,0.61
+"Muse Ember 1.1 (high effort, Muse Code, Meta API) - mean of 3",Muse Code / Meta API,35.3,15.0,20.3,52.0,39.6,0.39
+"Muse Ember 1.1 (medium effort, Muse Code, Meta API) - mean of 3",Muse Code / Meta API,26.3,12.3,14.0,52.3,27.6,0.31
+"Muse Ember 1.1 (low effort, Muse Code, Meta API) - mean of 3",Muse Code / Meta API,23.3,11.0,12.3,29.7,18.1,0.23
+"Muse Ember 1.1 (minimal effort, Muse Code, Meta API) - mean of 3",Muse Code / Meta API,22.0,11.7,10.3,24.3,18.2,0.16

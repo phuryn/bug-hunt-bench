@@ -1,0 +1,25 @@
+Muse Ember 1.1 (and 1.0) - Meta first-party endpoint, effort enum and echo
+Date: 2026-12-09 (Warsaw morning). Endpoint: https://api.meta.ai/v1/responses (Responses API, `reasoning.effort`).
+Auth: the Muse Code subscription credential (plan "Muse Code Everyday Usage"). One call per tier, prompt
+"Reply with the single word OK.", no output cap. Model list (Muse Code 1.4.28 `muse exec --list-models`):
+muse-wonder-1.0, muse-ember-1.1, muse-ember-1.0, muse-spark-1.3, muse-spark-1.2.
+
+muse-ember-1.1
+  none     400  reasoning_effort 'none' is not supported for model 'muse-ember-1.1'. Supported values: [minimal, low, medium, high, xhigh, max]
+  minimal  200  echo=minimal  out=34   reasoning=24
+  low      200  echo=low      out=120  reasoning=110
+  medium   200  echo=medium   out=142  reasoning=132
+  high     200  echo=high     out=237  reasoning=227
+  xhigh    200  echo=xhigh    out=144  reasoning=134
+  max      200  echo=max      out=73   reasoning=63
+  ultra    400  `reasoning.effort`: unknown variant `ultra`, expected one of none, minimal, low, medium, high, xhigh, max
+  bogus    400  (same message)
+
+muse-ember-1.0
+  none 400 (same accept-list as 1.1); minimal..max 200 with the tier echoed back (out 19/59/27/119/63/114);
+  ultra and bogus 400.
+
+Reading: the enum is VALIDATED (an announced 400 naming the accept-list) and the applied tier is echoed in the
+response object. Top tier = max (ultra rejected). This is the enum and the echo only: one call per tier on a
+one-word prompt says nothing about magnitude (the token counts above do not order). Not yet a wire tap of Muse Code
+itself; Muse Code runs side-agents at fixed tiers the dial does not reach (docs/bench-pipeline.md section 8 step 2).

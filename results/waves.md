@@ -4847,3 +4847,24 @@ GPT-6 Luna ran on a ChatGPT plan sign-in with code mode off. The board now uses 
 | Max | 15, 23, 16, 17, 22 | 18.6 | 52.8 min | $0.44 |
 
 Low averaged a point above medium and xhigh averaged 0.4 above max. Both pairs' score ranges overlap. The [Codex session readback](effort-dial-probes/20261208-gpt6-luna-codex-0.174.0-readback.json) confirms the model and effort on all 42 legs. The largest recorded request used 247,714 input tokens. Costs use the standard Luna list rates, and wall time sums the two repository legs. Grok 4.7 judged the fixes blind.
+
+## Meta Muse Ember 1.1 — six effort levels, means of 3 (Dec 9)
+
+Meta's Muse Ember 1.1 (`muse-ember-1.1`, released Dec 8) through Muse Code 1.4.28, Meta's own agent CLI, on Meta's first-party API: every effort tier the API accepts for this model, minimal to max, three runs each. Meta's API serves no model to the cloud machines the board's recent rows run on, so these legs ran in x86_64 Linux containers under emulation in one virtual machine on a Mac mini, one leg per container and up to 5 at once on one API key. Walls are therefore not comparable with cloud-machine rows; scores, tokens and cost are not affected.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Muse Ember 1.1 (max effort, Muse Code, Meta API) - mean of 3 | Muse Code | **35.3** / 105 | 17 / 45 | 18.3 / 60 | 40.3 min | $0.62 |
+| Muse Ember 1.1 (xhigh effort, Muse Code, Meta API) - mean of 3 | Muse Code | **34.7** / 105 | 15.3 / 45 | 19.3 / 60 | 54.2 min | $0.61 |
+| Muse Ember 1.1 (high effort, Muse Code, Meta API) - mean of 3 | Muse Code | **35.3** / 105 | 15 / 45 | 20.3 / 60 | 39.6 min | $0.39 |
+| Muse Ember 1.1 (medium effort, Muse Code, Meta API) - mean of 3 | Muse Code | **26.3** / 105 | 12.3 / 45 | 14 / 60 | 27.6 min | $0.31 |
+| Muse Ember 1.1 (low effort, Muse Code, Meta API) - mean of 3 | Muse Code | **23.3** / 105 | 11 / 45 | 12.3 / 60 | 18.1 min | $0.23 |
+| Muse Ember 1.1 (minimal effort, Muse Code, Meta API) - mean of 3 | Muse Code | **22** / 105 | 11.7 / 45 | 10.3 / 60 | 18.2 min | $0.16 |
+
+Runs: max 35, 35 and 36 (repo 1: 19, 15 and 17 - repo 2: 16, 20 and 19); xhigh 31, 38 and 35 (repo 1: 14, 16 and 16 - repo 2: 17, 22 and 19); high 38, 29 and 39 (repo 1: 15, 12 and 18 - repo 2: 23, 17 and 21); medium 25, 26 and 28 (repo 1: 10, 11 and 16 - repo 2: 15, 15 and 12); low 21, 25 and 24 (repo 1: 11, 12 and 10 - repo 2: 10, 13 and 14); minimal 24, 23 and 19 (repo 1: 15, 10 and 10 - repo 2: 9, 13 and 9).
+
+What it shows. Steps up the dial: minimal to low +1.3; low to medium +3.0; medium to high +9.0; high to xhigh -0.6; xhigh to max +0.6. Out of order: high (35.3) at or above max (35.3) and xhigh (34.7), all inside the run-to-run spread. Published as measured. Against Muse Spark 1.3 at the same tier: max 35.3 against 32.2; xhigh 34.7 against 20.3; high 35.3 against 18.7; medium 26.3 against 13; low 23.3 against 9.7.
+
+On 34 of the 36 counted legs Muse Code handed work to sub-agents (a background workflow or spawned sub-agents); their tokens are in the cost, turns count the main loop only, and the effort label describes the main loop. One xhigh leg crashed in the host's x86 emulation before writing a report and was repeated with the identical configuration; the repeat is counted and the failed leg stays in the receipts. Max and xhigh legs met the key's rate limit while several legs ran at once and retried, which lengthened their walls.
+
+Cost is a list estimate at Meta's muse-ember-1.1 rates ($0.07 input, $0.002 cached input, $0.35 output per million); Meta lists the model as free on its API until Dec 15, when these runs fell. Judged by grok-4.7, blinded to the arm's identity. Not featured.
