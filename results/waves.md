@@ -4935,3 +4935,22 @@ Runs: 53, 50 and 53 of 105 (repo 1: 22, 20 and 22 - repo 2: 31, 30 and 31).
 What it shows. At medium GPT-6.3 Astra averages 52 of 105, 7.7 below its high tier (59.7) and +1.7 against GPT-6.2 Astra at medium (50.3). A run takes 21.0 minutes at a list cost of $11.10 (GPT-6.2 Astra at medium: 30.2 minutes, $12.34).
 
 Judged by gemini-4-neon-high (Gemini 4 Neon at high effort, through Google's Antigravity CLI), never by an OpenAI model. This model's max and xhigh rows and the GPT-6.2 Astra rows were judged by grok-4.7, so a step between those rows and this one includes a judge change. Not featured.
+
+## GPT-6.3 Astra — low, mean of 3 (Dec 11)
+
+GPT-6.3 Astra at low effort, three runs, the same setup as its max and xhigh rows (Codex 0.177.1 on a ChatGPT account, one Linux cloud machine per leg, a fresh Codex home, file timestamps flattened). Every leg's Codex session record shows `gpt-6.3-astra` at low.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| GPT-6.3 Astra (low effort) - mean of 3 | Codex CLI | **50.3** / 105 | 23 / 45 | 27.3 / 60 | 17.2 min | $8.23 |
+| GPT-6.3 Astra (max effort) - mean of 3 | Codex CLI | 64.7 / 105 | 26 / 45 | 38.7 / 60 | 54.3 min | $27.16 |
+| GPT-6.3 Astra (xhigh effort) - mean of 3 | Codex CLI | 63.3 / 105 | 26.3 / 45 | 37 / 60 | 45.5 min | $23.27 |
+| GPT-6.3 Astra (high effort) - mean of 3 | Codex CLI | 59.7 / 105 | 26.3 / 45 | 33.3 / 60 | 38.9 min | $19.32 |
+| GPT-6.3 Astra (medium effort) - mean of 3 | Codex CLI | 52 / 105 | 21.3 / 45 | 30.7 / 60 | 21.0 min | $11.10 |
+| GPT-6.2 Astra (low effort) - mean of 3 | Codex CLI | 46.3 / 105 | 18.7 / 45 | 27.7 / 60 | 17.7 min | $7.28 |
+
+Runs: 51, 50 and 50 of 105 (repo 1: 24, 23 and 22 - repo 2: 27, 27 and 28).
+
+What it shows. At low GPT-6.3 Astra averages 50.3 of 105, 1.7 below its medium tier (52) and +4.0 against GPT-6.2 Astra at low (46.3). A run takes 17.2 minutes at a list cost of $8.23 (GPT-6.2 Astra at low: 17.7 minutes, $7.28).
+
+Judged by gemini-4-neon-high (Gemini 4 Neon at high effort, through Google's Antigravity CLI), never by an OpenAI model. This model's max and xhigh rows and the GPT-6.2 Astra rows were judged by grok-4.7, so a step between those rows and this one includes a judge change. Not featured.
