@@ -4917,3 +4917,21 @@ Runs: 62, 62 and 55 of 105 (repo 1: 26, 27 and 26 - repo 2: 36, 35 and 29).
 What it shows. At high GPT-6.3 Astra averages 59.7 of 105, 3.6 below its xhigh tier (63.3) and +0.1 against GPT-6.2 Astra at high (59.6). A run takes 38.9 minutes at a list cost of $19.32 (GPT-6.2 Astra at high: 48.5 minutes, $19.84).
 
 Judged by gemini-4-neon-high (Gemini 4 Neon at high effort, through Google's Antigravity CLI), never by an OpenAI model. This model's max and xhigh rows and the GPT-6.2 Astra rows were judged by grok-4.7, so a step between those rows and this one includes a judge change. Not featured.
+
+## GPT-6.3 Astra — medium, mean of 3 (Dec 11)
+
+GPT-6.3 Astra at medium effort, three runs, the same setup as its max and xhigh rows (Codex 0.177.1 on a ChatGPT account, one Linux cloud machine per leg, a fresh Codex home, file timestamps flattened). Every leg's Codex session record shows `gpt-6.3-astra` at medium.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| GPT-6.3 Astra (medium effort) - mean of 3 | Codex CLI | **52** / 105 | 21.3 / 45 | 30.7 / 60 | 21.0 min | $11.10 |
+| GPT-6.3 Astra (max effort) - mean of 3 | Codex CLI | 64.7 / 105 | 26 / 45 | 38.7 / 60 | 54.3 min | $27.16 |
+| GPT-6.3 Astra (xhigh effort) - mean of 3 | Codex CLI | 63.3 / 105 | 26.3 / 45 | 37 / 60 | 45.5 min | $23.27 |
+| GPT-6.3 Astra (high effort) - mean of 3 | Codex CLI | 59.7 / 105 | 26.3 / 45 | 33.3 / 60 | 38.9 min | $19.32 |
+| GPT-6.2 Astra (medium effort) - mean of 3 | Codex CLI | 50.3 / 105 | 21 / 45 | 29.3 / 60 | 30.2 min | $12.34 |
+
+Runs: 53, 50 and 53 of 105 (repo 1: 22, 20 and 22 - repo 2: 31, 30 and 31).
+
+What it shows. At medium GPT-6.3 Astra averages 52 of 105, 7.7 below its high tier (59.7) and +1.7 against GPT-6.2 Astra at medium (50.3). A run takes 21.0 minutes at a list cost of $11.10 (GPT-6.2 Astra at medium: 30.2 minutes, $12.34).
+
+Judged by gemini-4-neon-high (Gemini 4 Neon at high effort, through Google's Antigravity CLI), never by an OpenAI model. This model's max and xhigh rows and the GPT-6.2 Astra rows were judged by grok-4.7, so a step between those rows and this one includes a judge change. Not featured.
