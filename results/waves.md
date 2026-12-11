@@ -4900,3 +4900,20 @@ Runs: max 64, 66 and 64 of 105 (repo 1: 26, 29 and 23 - repo 2: 38, 37 and 41); 
 What it shows. At max GPT-6.3 Astra averages 64.7 of 105, 2.0 above the previous top row, GPT-6.2 Astra at max (62.7), and 4.3 above Gemini 4 Neon at xhigh (60.4, mean of 5). At xhigh it averages 63.3, 3.1 above GPT-6.2 Astra at xhigh (60.2, mean of 5). The step from xhigh to max is 1.4. Max's three runs sit within 2 points of each other (64, 66 and 64); xhigh's within 7 (63, 60 and 67). A run takes 54.3 minutes at max and 45.5 at xhigh, against GPT-6.2 Astra's 121.8 and 84.0, at a list cost of $27.16 and $23.27 (GPT-6.2 Astra: $28.35 and $22.82).
 
 Cost is a list estimate at OpenAI's GPT-6.3 Astra rates ($8 input, $0.40 cached, $40 output per million, the same as GPT-6.2 Astra); Codex caps the working window at 258,400 tokens, so no request reached the 272K long-context rates. Judged by Grok (grok-4.7), never by an OpenAI model. Both featured.
+
+## GPT-6.3 Astra — high, mean of 3 (Dec 11)
+
+GPT-6.3 Astra at high effort, three runs, the same setup as its max and xhigh rows (Codex 0.177.1 on a ChatGPT account, one Linux cloud machine per leg, a fresh Codex home, file timestamps flattened). Every leg's Codex session record shows `gpt-6.3-astra` at high.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| GPT-6.3 Astra (high effort) - mean of 3 | Codex CLI | **59.7** / 105 | 26.3 / 45 | 33.3 / 60 | 38.9 min | $19.32 |
+| GPT-6.3 Astra (max effort) - mean of 3 | Codex CLI | 64.7 / 105 | 26 / 45 | 38.7 / 60 | 54.3 min | $27.16 |
+| GPT-6.3 Astra (xhigh effort) - mean of 3 | Codex CLI | 63.3 / 105 | 26.3 / 45 | 37 / 60 | 45.5 min | $23.27 |
+| GPT-6.2 Astra (high effort) - mean of 5 | Codex CLI | 59.6 / 105 | 24.8 / 45 | 34.8 / 60 | 48.5 min | $19.84 |
+
+Runs: 62, 62 and 55 of 105 (repo 1: 26, 27 and 26 - repo 2: 36, 35 and 29).
+
+What it shows. At high GPT-6.3 Astra averages 59.7 of 105, 3.6 below its xhigh tier (63.3) and +0.1 against GPT-6.2 Astra at high (59.6). A run takes 38.9 minutes at a list cost of $19.32 (GPT-6.2 Astra at high: 48.5 minutes, $19.84).
+
+Judged by gemini-4-neon-high (Gemini 4 Neon at high effort, through Google's Antigravity CLI), never by an OpenAI model. This model's max and xhigh rows and the GPT-6.2 Astra rows were judged by grok-4.7, so a step between those rows and this one includes a judge change. Not featured.
