@@ -4882,3 +4882,21 @@ Runs 4 and 5 of Muse Ember 1.1 at its three highest effort tiers, with the ident
 Runs (1 to 5): max 35, 35, 36, 35 and 33; xhigh 31, 38, 35, 31 and 35; high 38, 29, 39, 32 and 33.
 
 What it shows. Means of 3 to means of 5: max 35.3 to 34.8; xhigh 34.7 to 34; high 35.3 to 34.2. With five runs the three tiers sit within a point of each other (max 34.8, high 34.2, xhigh 34), inside the run-to-run spread: above high, more effort buys nothing measurable on this board. Published as measured. Every new leg exited 0 with a report written; none was repeated. Cost is a list estimate at Meta's muse-ember-1.1 rates; Meta lists the model as free on its API until Dec 15, when these runs fell. Judged by grok-4.7, blinded to the arm's identity. Not featured.
+
+## GPT-6.3 Astra — max and xhigh, means of 3 (Dec 11)
+
+OpenAI's GPT-6.3 Astra (`gpt-6.3-astra`) through OpenAI's own Codex CLI on a ChatGPT account, run the day it came out. Two tiers, three runs each. Codex 0.177.1, the newest build that day; the GPT-6.2 Astra rows ran 0.166.0 on the same kind of Linux cloud machine (one leg per machine, bash as the shell, a fresh Codex home with no plugins or connectors), so a gap against them is model plus client. Every leg's Codex session record shows `gpt-6.3-astra` at the tier it asked for. The account's model list offers low, medium, high, xhigh, max, ultra, persistent: ultra sits above max, and persistent is described as "keep working on long-running tasks". File timestamps flattened, as on the GPT-6.2 rows.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| GPT-6.3 Astra (max effort) - mean of 3 | Codex CLI | **64.7** / 105 | 26 / 45 | 38.7 / 60 | 54.3 min | $27.16 |
+| GPT-6.3 Astra (xhigh effort) - mean of 3 | Codex CLI | **63.3** / 105 | 26.3 / 45 | 37 / 60 | 45.5 min | $23.27 |
+| GPT-6.2 Astra (max effort) - mean of 3 | Codex CLI | 62.7 / 105 | 25.7 / 45 | 37 / 60 | 121.8 min | $28.35 |
+| GPT-6.2 Astra (xhigh effort) - mean of 5 | Codex CLI | 60.2 / 105 | 25.6 / 45 | 34.6 / 60 | 84.0 min | $22.82 |
+| Gemini 4 Neon (xhigh effort, Antigravity CLI 1.5.20) - mean of 5 | Antigravity CLI | 60.4 / 105 | 22.8 / 45 | 37.6 / 60 | 69.1 min | $34.13 |
+
+Runs: max 64, 66 and 64 of 105 (repo 1: 26, 29 and 23 - repo 2: 38, 37 and 41); xhigh 63, 60 and 67 of 105 (repo 1: 26, 26 and 27 - repo 2: 37, 34 and 40).
+
+What it shows. At max GPT-6.3 Astra averages 64.7 of 105, 2.0 above the previous top row, GPT-6.2 Astra at max (62.7), and 4.3 above Gemini 4 Neon at xhigh (60.4, mean of 5). At xhigh it averages 63.3, 3.1 above GPT-6.2 Astra at xhigh (60.2, mean of 5). The step from xhigh to max is 1.4. Max's three runs sit within 2 points of each other (64, 66 and 64); xhigh's within 7 (63, 60 and 67). A run takes 54.3 minutes at max and 45.5 at xhigh, against GPT-6.2 Astra's 121.8 and 84.0, at a list cost of $27.16 and $23.27 (GPT-6.2 Astra: $28.35 and $22.82).
+
+Cost is a list estimate at OpenAI's GPT-6.3 Astra rates ($8 input, $0.40 cached, $40 output per million, the same as GPT-6.2 Astra); Codex caps the working window at 258,400 tokens, so no request reached the 272K long-context rates. Judged by Grok (grok-4.7), never by an OpenAI model. Both featured.

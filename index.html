@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bug Hunt Bench: AI coding model leaderboard on 105 real bugs, graded blind</title>
-<meta name="description" content="Which AI model finds and fixes the most real bugs? Updated December 9, 2026: GPT-6.2 Astra (max) 62.7, Gemini 4 Neon (xhigh) 60.4, Fable 5.2 (max) 58.0 of 105. 59 models, 420 runs, graded blind against a withheld answer key.">
+<meta name="description" content="Which AI model finds and fixes the most real bugs? Updated December 11, 2026: GPT-6.3 Astra (max) 64.7, GPT-6.2 Astra (max) 62.7, Gemini 4 Neon (xhigh) 60.4 of 105. 60 models, 426 runs, graded blind against a withheld answer key.">
 <link rel="canonical" href="https://bughunt.productcompass.pm/">
 <meta name="color-scheme" content="light dark">
 <!-- theme-boot.js rewrites this to the dark surface when the dark theme is on -->
@@ -20,16 +20,16 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bug Hunt Bench">
 <meta property="og:title" content="Bug Hunt Bench: AI coding model leaderboard on 105 real bugs, graded blind">
-<meta property="og:description" content="Which AI model finds and fixes the most real bugs? Updated December 9, 2026: GPT-6.2 Astra (max) 62.7, Gemini 4 Neon (xhigh) 60.4, Fable 5.2 (max) 58.0 of 105. 59 models, 420 runs, graded blind against a withheld answer key.">
+<meta property="og:description" content="Which AI model finds and fixes the most real bugs? Updated December 11, 2026: GPT-6.3 Astra (max) 64.7, GPT-6.2 Astra (max) 62.7, Gemini 4 Neon (xhigh) 60.4 of 105. 60 models, 426 runs, graded blind against a withheld answer key.">
 <meta property="og:url" content="https://bughunt.productcompass.pm/">
-<meta property="og:image" content="https://bughunt.productcompass.pm/og-image.png?v=2026-12-09-2dc9db23">
+<meta property="og:image" content="https://bughunt.productcompass.pm/og-image.png?v=2026-12-11-070d1e25">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Bug Hunt Bench leaderboard">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Bug Hunt Bench: AI coding model leaderboard on 105 real bugs, graded blind">
-<meta name="twitter:description" content="Which AI model finds and fixes the most real bugs? Updated December 9, 2026: GPT-6.2 Astra (max) 62.7, Gemini 4 Neon (xhigh) 60.4, Fable 5.2 (max) 58.0 of 105. 59 models, 420 runs, graded blind against a withheld answer key.">
-<meta name="twitter:image" content="https://bughunt.productcompass.pm/og-image.png?v=2026-12-09-2dc9db23">
+<meta name="twitter:description" content="Which AI model finds and fixes the most real bugs? Updated December 11, 2026: GPT-6.3 Astra (max) 64.7, GPT-6.2 Astra (max) 62.7, Gemini 4 Neon (xhigh) 60.4 of 105. 60 models, 426 runs, graded blind against a withheld answer key.">
+<meta name="twitter:image" content="https://bughunt.productcompass.pm/og-image.png?v=2026-12-11-070d1e25">
 <meta name="twitter:creator" content="@PawelHuryn">
 
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -52,7 +52,7 @@
   "sameAs": "https://github.com/phuryn/bug-hunt-bench",
   "license": "https://opensource.org/licenses/MIT",
   "isAccessibleForFree": true,
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-11",
   "keywords": ["coding models", "AI benchmark", "bug fixing", "software engineering agents", "blind grading"],
   "creator": {
     "@type": "Person",
@@ -146,7 +146,7 @@
 <main id="main">
 
   <section class="hero wrap" aria-labelledby="page-title">
-    <p class="kicker">Blind-graded &middot; One prompt per repo<span id="hero-updated-wrap" hidden> &middot; Updated <time id="hero-updated" datetime="2026-12-09">December 9, 2026</time></span></p>
+    <p class="kicker">Blind-graded &middot; One prompt per repo<span id="hero-updated-wrap" hidden> &middot; Updated <time id="hero-updated" datetime="2026-12-11">December 11, 2026</time></span></p>
     <!-- replaced at runtime with the headline built from data/benchmark.json. Without
          JavaScript a reader or crawler gets this name, the lede and the Featured runs in the
          table below, all written from the same JSON by bake-seo.py at deploy, never typed -->
@@ -246,7 +246,7 @@
             Every row's full note and caveat is on GitHub in <a href="https://github.com/phuryn/bug-hunt-bench/blob/main/results/run-notes.md">results/run-notes.md</a>.
           </caption>
           <thead id="board-head"><tr><th scope="col">#</th><th scope="col">Model</th><th scope="col">Effort</th><th scope="col">Harness</th><th scope="col">Planted bugs fixed, of 105</th><th scope="col">Run date</th></tr></thead>
-          <tbody id="board-body"><tr><td>1</td><th scope="row">GPT-6.2 Astra</th><td>max</td><td>Codex CLI</td><td>62.7</td><td>2026-11-18</td></tr><tr><td>2</td><th scope="row">Gemini 4 Neon</th><td>xhigh</td><td>Antigravity CLI</td><td>60.4</td><td>2026-12-02</td></tr><tr><td>3</td><th scope="row">GPT-6.2 Astra</th><td>xhigh</td><td>Codex CLI</td><td>60.2</td><td>2026-11-18</td></tr><tr><td>4</td><th scope="row">Fable 5.2</th><td>max</td><td>Claude Code</td><td>58.0</td><td>2026-11-09</td></tr><tr><td>5</td><th scope="row">Gemini 4 Neon</th><td>high</td><td>Antigravity CLI</td><td>57.6</td><td>2026-12-02</td></tr><tr><td>6</td><th scope="row">Gemini 4 Carbon</th><td>high</td><td>Antigravity CLI</td><td>57.3</td><td>2026-11-10</td></tr><tr><td>7</td><th scope="row">Gemini 4 Carbon</th><td>medium</td><td>Antigravity CLI</td><td>56.0</td><td>2026-11-10</td></tr><tr><td>8</td><th scope="row">GPT-6.2 Sol</th><td>max</td><td>Codex CLI</td><td>54.7</td><td>2026-11-18</td></tr><tr><td>9</td><th scope="row">Sonnet 5.5</th><td>max</td><td>Claude Code</td><td>51.3</td><td>2026-09-29</td></tr><tr><td>10</td><th scope="row">Fable 5.2</th><td>xhigh</td><td>Claude Code</td><td>49.0</td><td>2026-11-10</td></tr><tr><td>11</td><th scope="row">GPT-6.2 Sol</th><td>xhigh</td><td>Codex CLI</td><td>49.0</td><td>2026-11-18</td></tr><tr><td>12</td><th scope="row">DeepSeek V4.1 Flash 1017</th><td>max</td><td>DeepSeek Harness / DeepSeek API</td><td>42.7</td><td>2026-10-18</td></tr><tr><td>13</td><th scope="row">Muse Wonder Full 1.0</th><td>max</td><td>Muse Code / Meta API</td><td>42.0</td><td>2026-10-14</td></tr><tr><td>14</td><th scope="row">Opus 5.5</th><td>max</td><td>Claude Code</td><td>41.7</td><td>2026-09-23</td></tr><tr><td>15</td><th scope="row">Muse Wonder Full 1.0</th><td>xhigh</td><td>Muse Code / Meta API</td><td>41.5</td><td>2026-10-14</td></tr><tr><td>16</td><th scope="row">Ergo 1.0</th><td>default</td><td>OpenCode 2 / OpenRouter</td><td>41.0</td><td>2026-12-03</td></tr><tr><td>17</td><th scope="row">DeepSeek V4.1 Flash 1017</th><td>high</td><td>DeepSeek Harness / DeepSeek API</td><td>39.2</td><td>2026-10-18</td></tr><tr><td>18</td><th scope="row">Kimi K3.1 Pro</th><td>max</td><td>Claude Code / Moonshot API</td><td>36.0</td><td>2026-10-23</td></tr><tr><td>19</td><th scope="row">Opus 5.5</th><td>xhigh</td><td>Claude Code</td><td>36.0</td><td>2026-09-23</td></tr><tr><td>20</td><th scope="row">Sonnet 5.5</th><td>xhigh</td><td>Claude Code</td><td>36.0</td><td>2026-09-29</td></tr><tr><td>21</td><th scope="row">Gemini 4 Hydrogen</th><td>xhigh</td><td>Antigravity CLI</td><td>32.7</td><td>2026-11-13</td></tr><tr><td>22</td><th scope="row">MiniMax M4</th><td>max</td><td>Claude Code / MiniMax API</td><td>31.3</td><td>2026-12-04</td></tr></tbody>
+          <tbody id="board-body"><tr><td>1</td><th scope="row">GPT-6.3 Astra</th><td>max</td><td>Codex CLI</td><td>64.7</td><td>2026-12-11</td></tr><tr><td>2</td><th scope="row">GPT-6.3 Astra</th><td>xhigh</td><td>Codex CLI</td><td>63.3</td><td>2026-12-11</td></tr><tr><td>3</td><th scope="row">GPT-6.2 Astra</th><td>max</td><td>Codex CLI</td><td>62.7</td><td>2026-11-18</td></tr><tr><td>4</td><th scope="row">Gemini 4 Neon</th><td>xhigh</td><td>Antigravity CLI</td><td>60.4</td><td>2026-12-02</td></tr><tr><td>5</td><th scope="row">GPT-6.2 Astra</th><td>xhigh</td><td>Codex CLI</td><td>60.2</td><td>2026-11-18</td></tr><tr><td>6</td><th scope="row">Fable 5.2</th><td>max</td><td>Claude Code</td><td>58.0</td><td>2026-11-09</td></tr><tr><td>7</td><th scope="row">Gemini 4 Neon</th><td>high</td><td>Antigravity CLI</td><td>57.6</td><td>2026-12-02</td></tr><tr><td>8</td><th scope="row">Gemini 4 Carbon</th><td>high</td><td>Antigravity CLI</td><td>57.3</td><td>2026-11-10</td></tr><tr><td>9</td><th scope="row">Gemini 4 Carbon</th><td>medium</td><td>Antigravity CLI</td><td>56.0</td><td>2026-11-10</td></tr><tr><td>10</td><th scope="row">GPT-6.2 Sol</th><td>max</td><td>Codex CLI</td><td>54.7</td><td>2026-11-18</td></tr><tr><td>11</td><th scope="row">Sonnet 5.5</th><td>max</td><td>Claude Code</td><td>51.3</td><td>2026-09-29</td></tr><tr><td>12</td><th scope="row">Fable 5.2</th><td>xhigh</td><td>Claude Code</td><td>49.0</td><td>2026-11-10</td></tr><tr><td>13</td><th scope="row">GPT-6.2 Sol</th><td>xhigh</td><td>Codex CLI</td><td>49.0</td><td>2026-11-18</td></tr><tr><td>14</td><th scope="row">DeepSeek V4.1 Flash 1017</th><td>max</td><td>DeepSeek Harness / DeepSeek API</td><td>42.7</td><td>2026-10-18</td></tr><tr><td>15</td><th scope="row">Muse Wonder Full 1.0</th><td>max</td><td>Muse Code / Meta API</td><td>42.0</td><td>2026-10-14</td></tr><tr><td>16</td><th scope="row">Opus 5.5</th><td>max</td><td>Claude Code</td><td>41.7</td><td>2026-09-23</td></tr><tr><td>17</td><th scope="row">Muse Wonder Full 1.0</th><td>xhigh</td><td>Muse Code / Meta API</td><td>41.5</td><td>2026-10-14</td></tr><tr><td>18</td><th scope="row">Ergo 1.0</th><td>default</td><td>OpenCode 2 / OpenRouter</td><td>41.0</td><td>2026-12-03</td></tr><tr><td>19</td><th scope="row">DeepSeek V4.1 Flash 1017</th><td>high</td><td>DeepSeek Harness / DeepSeek API</td><td>39.2</td><td>2026-10-18</td></tr><tr><td>20</td><th scope="row">Kimi K3.1 Pro</th><td>max</td><td>Claude Code / Moonshot API</td><td>36.0</td><td>2026-10-23</td></tr><tr><td>21</td><th scope="row">Opus 5.5</th><td>xhigh</td><td>Claude Code</td><td>36.0</td><td>2026-09-23</td></tr><tr><td>22</td><th scope="row">Sonnet 5.5</th><td>xhigh</td><td>Claude Code</td><td>36.0</td><td>2026-09-29</td></tr><tr><td>23</td><th scope="row">Gemini 4 Hydrogen</th><td>xhigh</td><td>Antigravity CLI</td><td>32.7</td><td>2026-11-13</td></tr><tr><td>24</td><th scope="row">MiniMax M4</th><td>max</td><td>Claude Code / MiniMax API</td><td>31.3</td><td>2026-12-04</td></tr></tbody>
         </table>
       </div>
       <p class="empty" id="table-empty" hidden>No runs selected. Pick some above, or hit <strong>Featured</strong>.</p>
