@@ -1,0 +1,7524 @@
+{
+  "mean_receipts": {
+    "dsv41flash1017high": {
+      "claimed_only": 1,
+      "cost_usd": 0.87,
+      "extras": 18,
+      "fixed_of_105": 34,
+      "fixed_of_45": 15,
+      "fixed_of_60": 19,
+      "partial": 4,
+      "wall_min": 47.2
+    },
+    "dsv41flash1017highdsh": {
+      "claimed_only": 0,
+      "cost_usd": 1.41,
+      "extras": 52,
+      "fixed_of_105": 45,
+      "fixed_of_45": 19,
+      "fixed_of_60": 26,
+      "partial": 3,
+      "wall_min": 49.3
+    },
+    "dsv41flash1017highdshr2": {
+      "claimed_only": 2,
+      "cost_usd": 1.3,
+      "extras": 58,
+      "fixed_of_105": 37,
+      "fixed_of_45": 19,
+      "fixed_of_60": 18,
+      "partial": 3,
+      "wall_min": 43.9
+    },
+    "dsv41flash1017highdshr3": {
+      "claimed_only": 0,
+      "cost_usd": 1.09,
+      "extras": 42,
+      "fixed_of_105": 41,
+      "fixed_of_45": 15,
+      "fixed_of_60": 26,
+      "partial": 4,
+      "wall_min": 69.7
+    },
+    "dsv41flash1017highdshr4": {
+      "claimed_only": 0,
+      "cost_usd": 1.52,
+      "extras": 36,
+      "fixed_of_105": 41,
+      "fixed_of_45": 18,
+      "fixed_of_60": 23,
+      "partial": 5,
+      "wall_min": 45.3
+    },
+    "dsv41flash1017highdshr5": {
+      "claimed_only": 0,
+      "cost_usd": 1.06,
+      "extras": 31,
+      "fixed_of_105": 32,
+      "fixed_of_45": 14,
+      "fixed_of_60": 18,
+      "partial": 6,
+      "wall_min": 57.1
+    },
+    "dsv41flash1017highoc": {
+      "claimed_only": 0,
+      "cost_usd": 0.43,
+      "extras": 11,
+      "fixed_of_105": 35,
+      "fixed_of_45": 14,
+      "fixed_of_60": 21,
+      "partial": 2,
+      "wall_min": 28.7
+    },
+    "dsv41flash1017highocr2": {
+      "claimed_only": 1,
+      "cost_usd": 1.12,
+      "extras": 45,
+      "fixed_of_105": 37,
+      "fixed_of_45": 15,
+      "fixed_of_60": 22,
+      "partial": 6,
+      "wall_min": 63.7
+    },
+    "dsv41flash1017highocr3": {
+      "claimed_only": 1,
+      "cost_usd": 1.17,
+      "extras": 24,
+      "fixed_of_105": 43,
+      "fixed_of_45": 18,
+      "fixed_of_60": 25,
+      "partial": 2,
+      "wall_min": 53.6
+    },
+    "dsv41flash1017highocr4": {
+      "claimed_only": 1,
+      "cost_usd": 0.53,
+      "extras": 19,
+      "fixed_of_105": 28,
+      "fixed_of_45": 14,
+      "fixed_of_60": 14,
+      "partial": 1,
+      "wall_min": 25.5
+    },
+    "dsv41flash1017highocr5": {
+      "claimed_only": 2,
+      "cost_usd": 0.69,
+      "extras": 29,
+      "fixed_of_105": 40,
+      "fixed_of_45": 16,
+      "fixed_of_60": 24,
+      "partial": 2,
+      "wall_min": 36.7
+    },
+    "dsv41flash1017highpi": {
+      "claimed_only": 2,
+      "cost_usd": 0.64,
+      "extras": 36,
+      "fixed_of_105": 40,
+      "fixed_of_45": 18,
+      "fixed_of_60": 22,
+      "partial": 2,
+      "wall_min": 57.7
+    },
+    "dsv41flash1017highpir2": {
+      "claimed_only": 0,
+      "cost_usd": 0.83,
+      "extras": 34,
+      "fixed_of_105": 39,
+      "fixed_of_45": 14,
+      "fixed_of_60": 25,
+      "partial": 5,
+      "wall_min": 51.8
+    },
+    "dsv41flash1017highpir3": {
+      "claimed_only": 0,
+      "cost_usd": 0.68,
+      "extras": 23,
+      "fixed_of_105": 41,
+      "fixed_of_45": 15,
+      "fixed_of_60": 26,
+      "partial": 2,
+      "wall_min": 48.3
+    },
+    "dsv41flash1017highpir4": {
+      "claimed_only": 0,
+      "cost_usd": 0.44,
+      "extras": 17,
+      "fixed_of_105": 38,
+      "fixed_of_45": 13,
+      "fixed_of_60": 25,
+      "partial": 4,
+      "wall_min": 40.8
+    },
+    "dsv41flash1017highpir5": {
+      "claimed_only": 2,
+      "cost_usd": 0.62,
+      "extras": 37,
+      "fixed_of_105": 44,
+      "fixed_of_45": 20,
+      "fixed_of_60": 24,
+      "partial": 1,
+      "wall_min": 43.1
+    },
+    "dsv41flash1017highr3": {
+      "claimed_only": 3,
+      "cost_usd": 0.71,
+      "extras": 18,
+      "fixed_of_105": 30,
+      "fixed_of_45": 13,
+      "fixed_of_60": 17,
+      "partial": 5,
+      "wall_min": 41.7
+    },
+    "dsv41flash1017highr4": {
+      "claimed_only": 1,
+      "cost_usd": 0.86,
+      "extras": 29,
+      "fixed_of_105": 42,
+      "fixed_of_45": 16,
+      "fixed_of_60": 26,
+      "partial": 1,
+      "wall_min": 56.4
+    },
+    "dsv41flash1017highr5": {
+      "claimed_only": 0,
+      "cost_usd": 1.02,
+      "extras": 37,
+      "fixed_of_105": 38,
+      "fixed_of_45": 13,
+      "fixed_of_60": 25,
+      "partial": 3,
+      "wall_min": 70.6
+    },
+    "dsv41flash1017highr6": {
+      "claimed_only": 3,
+      "cost_usd": 0.64,
+      "extras": 20,
+      "fixed_of_105": 38,
+      "fixed_of_45": 19,
+      "fixed_of_60": 19,
+      "partial": 2,
+      "wall_min": 56.6
+    },
+    "dsv41flash1017low": {
+      "claimed_only": 1,
+      "cost_usd": 0.8,
+      "extras": 27,
+      "fixed_of_105": 40,
+      "fixed_of_45": 18,
+      "fixed_of_60": 22,
+      "partial": 1,
+      "wall_min": 49.6
+    },
+    "dsv41flash1017lowdsh": {
+      "claimed_only": 0,
+      "cost_usd": 1.26,
+      "extras": 38,
+      "fixed_of_105": 34,
+      "fixed_of_45": 18,
+      "fixed_of_60": 16,
+      "partial": 3,
+      "wall_min": 29.3
+    },
+    "dsv41flash1017lowdshr2": {
+      "claimed_only": 1,
+      "cost_usd": 0.93,
+      "extras": 29,
+      "fixed_of_105": 36,
+      "fixed_of_45": 17,
+      "fixed_of_60": 19,
+      "partial": 5,
+      "wall_min": 31.5
+    },
+    "dsv41flash1017lowdshr3": {
+      "claimed_only": 0,
+      "cost_usd": 0.99,
+      "extras": 40,
+      "fixed_of_105": 36,
+      "fixed_of_45": 16,
+      "fixed_of_60": 20,
+      "partial": 2,
+      "wall_min": 35.6
+    },
+    "dsv41flash1017lowdshr4": {
+      "claimed_only": 0,
+      "cost_usd": 1.03,
+      "extras": 32,
+      "fixed_of_105": 34,
+      "fixed_of_45": 16,
+      "fixed_of_60": 18,
+      "partial": 2,
+      "wall_min": 38.7
+    },
+    "dsv41flash1017lowdshr5": {
+      "claimed_only": 0,
+      "cost_usd": 1.1,
+      "extras": 33,
+      "fixed_of_105": 34,
+      "fixed_of_45": 15,
+      "fixed_of_60": 19,
+      "partial": 3,
+      "wall_min": 33.9
+    },
+    "dsv41flash1017lowoc": {
+      "claimed_only": 1,
+      "cost_usd": 0.9,
+      "extras": 25,
+      "fixed_of_105": 36,
+      "fixed_of_45": 22,
+      "fixed_of_60": 14,
+      "partial": 0,
+      "wall_min": 49.0
+    },
+    "dsv41flash1017lowocr2": {
+      "claimed_only": 1,
+      "cost_usd": 0.38,
+      "extras": 12,
+      "fixed_of_105": 32,
+      "fixed_of_45": 12,
+      "fixed_of_60": 20,
+      "partial": 2,
+      "wall_min": 31.9
+    },
+    "dsv41flash1017lowocr3": {
+      "claimed_only": 1,
+      "cost_usd": 0.41,
+      "extras": 9,
+      "fixed_of_105": 27,
+      "fixed_of_45": 12,
+      "fixed_of_60": 15,
+      "partial": 3,
+      "wall_min": 26.2
+    },
+    "dsv41flash1017lowocr4": {
+      "claimed_only": 1,
+      "cost_usd": 0.53,
+      "extras": 9,
+      "fixed_of_105": 31,
+      "fixed_of_45": 13,
+      "fixed_of_60": 18,
+      "partial": 1,
+      "wall_min": 31.3
+    },
+    "dsv41flash1017lowocr5": {
+      "claimed_only": 4,
+      "cost_usd": 1.1,
+      "extras": 33,
+      "fixed_of_105": 38,
+      "fixed_of_45": 20,
+      "fixed_of_60": 18,
+      "partial": 4,
+      "wall_min": 67.6
+    },
+    "dsv41flash1017lowpi": {
+      "claimed_only": 3,
+      "cost_usd": 0.54,
+      "extras": 21,
+      "fixed_of_105": 37,
+      "fixed_of_45": 16,
+      "fixed_of_60": 21,
+      "partial": 1,
+      "wall_min": 39.4
+    },
+    "dsv41flash1017lowpir2": {
+      "claimed_only": 0,
+      "cost_usd": 0.41,
+      "extras": 16,
+      "fixed_of_105": 38,
+      "fixed_of_45": 15,
+      "fixed_of_60": 23,
+      "partial": 3,
+      "wall_min": 31.2
+    },
+    "dsv41flash1017lowpir3": {
+      "claimed_only": 2,
+      "cost_usd": 0.35,
+      "extras": 16,
+      "fixed_of_105": 32,
+      "fixed_of_45": 14,
+      "fixed_of_60": 18,
+      "partial": 3,
+      "wall_min": 28.8
+    },
+    "dsv41flash1017lowpir4": {
+      "claimed_only": 0,
+      "cost_usd": 0.53,
+      "extras": 26,
+      "fixed_of_105": 37,
+      "fixed_of_45": 14,
+      "fixed_of_60": 23,
+      "partial": 1,
+      "wall_min": 34.6
+    },
+    "dsv41flash1017lowpir5": {
+      "claimed_only": 0,
+      "cost_usd": 0.46,
+      "extras": 19,
+      "fixed_of_105": 25,
+      "fixed_of_45": 11,
+      "fixed_of_60": 14,
+      "partial": 3,
+      "wall_min": 32.1
+    },
+    "dsv41flash1017lowr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.71,
+      "extras": 10,
+      "fixed_of_105": 34,
+      "fixed_of_45": 15,
+      "fixed_of_60": 19,
+      "partial": 1,
+      "wall_min": 45.4
+    },
+    "dsv41flash1017lowr4": {
+      "claimed_only": 1,
+      "cost_usd": 0.67,
+      "extras": 16,
+      "fixed_of_105": 32,
+      "fixed_of_45": 16,
+      "fixed_of_60": 16,
+      "partial": 3,
+      "wall_min": 38.5
+    },
+    "dsv41flash1017lowr5": {
+      "claimed_only": 1,
+      "cost_usd": 0.83,
+      "extras": 21,
+      "fixed_of_105": 33,
+      "fixed_of_45": 16,
+      "fixed_of_60": 17,
+      "partial": 2,
+      "wall_min": 55.4
+    },
+    "dsv41flash1017lowr6": {
+      "claimed_only": 3,
+      "cost_usd": 0.54,
+      "extras": 10,
+      "fixed_of_105": 33,
+      "fixed_of_45": 17,
+      "fixed_of_60": 16,
+      "partial": 1,
+      "wall_min": 33.3
+    },
+    "dsv41flash1017max": {
+      "claimed_only": 2,
+      "cost_usd": 0.9,
+      "extras": 19,
+      "fixed_of_105": 34,
+      "fixed_of_45": 17,
+      "fixed_of_60": 17,
+      "partial": 2,
+      "wall_min": 50.6
+    },
+    "dsv41flash1017maxdshr2": {
+      "claimed_only": 1,
+      "cost_usd": 2.28,
+      "extras": 44,
+      "fixed_of_105": 42,
+      "fixed_of_45": 19,
+      "fixed_of_60": 23,
+      "partial": 6,
+      "wall_min": 71.2
+    },
+    "dsv41flash1017maxdshr3": {
+      "claimed_only": 2,
+      "cost_usd": 1.67,
+      "extras": 42,
+      "fixed_of_105": 41,
+      "fixed_of_45": 18,
+      "fixed_of_60": 23,
+      "partial": 5,
+      "wall_min": 60.8
+    },
+    "dsv41flash1017maxdshr4": {
+      "claimed_only": 0,
+      "cost_usd": 1.4,
+      "extras": 40,
+      "fixed_of_105": 47,
+      "fixed_of_45": 19,
+      "fixed_of_60": 28,
+      "partial": 3,
+      "wall_min": 62.8
+    },
+    "dsv41flash1017maxdshr5": {
+      "claimed_only": 1,
+      "cost_usd": 1.74,
+      "extras": 39,
+      "fixed_of_105": 47,
+      "fixed_of_45": 20,
+      "fixed_of_60": 27,
+      "partial": 1,
+      "wall_min": 69.0
+    },
+    "dsv41flash1017maxdshr6": {
+      "claimed_only": 3,
+      "cost_usd": 2.15,
+      "extras": 46,
+      "fixed_of_105": 40,
+      "fixed_of_45": 16,
+      "fixed_of_60": 24,
+      "partial": 3,
+      "wall_min": 58.6
+    },
+    "dsv41flash1017maxdshr7": {
+      "claimed_only": 0,
+      "cost_usd": 1.98,
+      "extras": 51,
+      "fixed_of_105": 43,
+      "fixed_of_45": 20,
+      "fixed_of_60": 23,
+      "partial": 4,
+      "wall_min": 51.1
+    },
+    "dsv41flash1017maxdshr8": {
+      "claimed_only": 0,
+      "cost_usd": 1.68,
+      "extras": 46,
+      "fixed_of_105": 39,
+      "fixed_of_45": 21,
+      "fixed_of_60": 18,
+      "partial": 2,
+      "wall_min": 61.0
+    },
+    "dsv41flash1017maxoc": {
+      "claimed_only": 1,
+      "cost_usd": 1.01,
+      "extras": 33,
+      "fixed_of_105": 36,
+      "fixed_of_45": 13,
+      "fixed_of_60": 23,
+      "partial": 5,
+      "wall_min": 58.8
+    },
+    "dsv41flash1017maxocr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.75,
+      "extras": 37,
+      "fixed_of_105": 40,
+      "fixed_of_45": 17,
+      "fixed_of_60": 23,
+      "partial": 1,
+      "wall_min": 41.9
+    },
+    "dsv41flash1017maxocr3": {
+      "claimed_only": 0,
+      "cost_usd": 1.23,
+      "extras": 43,
+      "fixed_of_105": 35,
+      "fixed_of_45": 18,
+      "fixed_of_60": 17,
+      "partial": 3,
+      "wall_min": 73.1
+    },
+    "dsv41flash1017maxocr4": {
+      "claimed_only": 0,
+      "cost_usd": 0.76,
+      "extras": 36,
+      "fixed_of_105": 38,
+      "fixed_of_45": 15,
+      "fixed_of_60": 23,
+      "partial": 4,
+      "wall_min": 49.8
+    },
+    "dsv41flash1017maxocr5": {
+      "claimed_only": 0,
+      "cost_usd": 1.04,
+      "extras": 32,
+      "fixed_of_105": 39,
+      "fixed_of_45": 16,
+      "fixed_of_60": 23,
+      "partial": 3,
+      "wall_min": 55.1
+    },
+    "dsv41flash1017maxpi": {
+      "claimed_only": 0,
+      "cost_usd": 0.54,
+      "extras": 34,
+      "fixed_of_105": 41,
+      "fixed_of_45": 16,
+      "fixed_of_60": 25,
+      "partial": 1,
+      "wall_min": 37.7
+    },
+    "dsv41flash1017maxpir2": {
+      "claimed_only": 2,
+      "cost_usd": 0.68,
+      "extras": 29,
+      "fixed_of_105": 41,
+      "fixed_of_45": 15,
+      "fixed_of_60": 26,
+      "partial": 3,
+      "wall_min": 47.8
+    },
+    "dsv41flash1017maxpir3": {
+      "claimed_only": 1,
+      "cost_usd": 1.03,
+      "extras": 48,
+      "fixed_of_105": 43,
+      "fixed_of_45": 20,
+      "fixed_of_60": 23,
+      "partial": 4,
+      "wall_min": 66.3
+    },
+    "dsv41flash1017maxpir4": {
+      "claimed_only": 1,
+      "cost_usd": 1.12,
+      "extras": 66,
+      "fixed_of_105": 44,
+      "fixed_of_45": 17,
+      "fixed_of_60": 27,
+      "partial": 7,
+      "wall_min": 69.6
+    },
+    "dsv41flash1017maxpir5": {
+      "claimed_only": 0,
+      "cost_usd": 0.79,
+      "extras": 32,
+      "fixed_of_105": 42,
+      "fixed_of_45": 21,
+      "fixed_of_60": 21,
+      "partial": 3,
+      "wall_min": 49.5
+    },
+    "dsv41flash1017maxr2": {
+      "claimed_only": 5,
+      "cost_usd": 0.98,
+      "extras": 16,
+      "fixed_of_105": 37,
+      "fixed_of_45": 19,
+      "fixed_of_60": 18,
+      "partial": 1,
+      "wall_min": 54.1
+    },
+    "dsv41flash1017maxr3": {
+      "claimed_only": 0,
+      "cost_usd": 1.13,
+      "extras": 32,
+      "fixed_of_105": 45,
+      "fixed_of_45": 17,
+      "fixed_of_60": 28,
+      "partial": 3,
+      "wall_min": 57.5
+    },
+    "dsv41flash1017maxr4": {
+      "claimed_only": 1,
+      "cost_usd": 1.43,
+      "extras": 37,
+      "fixed_of_105": 46,
+      "fixed_of_45": 19,
+      "fixed_of_60": 27,
+      "partial": 2,
+      "wall_min": 90.2
+    },
+    "dsv41flash1017maxr5": {
+      "claimed_only": 0,
+      "cost_usd": 0.83,
+      "extras": 19,
+      "fixed_of_105": 35,
+      "fixed_of_45": 19,
+      "fixed_of_60": 16,
+      "partial": 2,
+      "wall_min": 56.4
+    },
+    "dsv41flash1017maxr6": {
+      "claimed_only": 1,
+      "cost_usd": 0.82,
+      "extras": 22,
+      "fixed_of_105": 39,
+      "fixed_of_45": 19,
+      "fixed_of_60": 20,
+      "partial": 2,
+      "wall_min": 45.0
+    },
+    "dsv41flash1017maxr7": {
+      "claimed_only": 1,
+      "cost_usd": 0.99,
+      "extras": 15,
+      "fixed_of_105": 38,
+      "fixed_of_45": 17,
+      "fixed_of_60": 21,
+      "partial": 3,
+      "wall_min": 50.0
+    },
+    "dsv41flashmax": {
+      "claimed_only": 0,
+      "cost_usd": 1.08,
+      "extras": 7,
+      "fixed_of_105": 24,
+      "fixed_of_45": 14,
+      "fixed_of_60": 10,
+      "partial": 0,
+      "wall_min": 42.6
+    },
+    "dsv41flashmaxr2": {
+      "claimed_only": 2,
+      "cost_usd": 0.59,
+      "extras": 6,
+      "fixed_of_105": 19,
+      "fixed_of_45": 10,
+      "fixed_of_60": 9,
+      "partial": 2,
+      "wall_min": 78.0
+    },
+    "dsv41flashmaxr3": {
+      "claimed_only": 1,
+      "cost_usd": 0.67,
+      "extras": 7,
+      "fixed_of_105": 22,
+      "fixed_of_45": 10,
+      "fixed_of_60": 12,
+      "partial": 0,
+      "wall_min": 47.0
+    },
+    "ergo10oc2": {
+      "claimed_only": 0,
+      "cost_usd": 9.87,
+      "extras": 43,
+      "fixed_of_105": 44,
+      "fixed_of_45": 21,
+      "fixed_of_60": 23,
+      "partial": 4,
+      "wall_min": 78.6
+    },
+    "ergo10oc2r2": {
+      "claimed_only": 0,
+      "cost_usd": 10.34,
+      "extras": 41,
+      "fixed_of_105": 38,
+      "fixed_of_45": 17,
+      "fixed_of_60": 21,
+      "partial": 3,
+      "wall_min": 69.7
+    },
+    "ergo10oc2r3": {
+      "claimed_only": 1,
+      "cost_usd": 8.7,
+      "extras": 31,
+      "fixed_of_105": 41,
+      "fixed_of_45": 17,
+      "fixed_of_60": 24,
+      "partial": 3,
+      "wall_min": 64.1
+    },
+    "fable52high": {
+      "claimed_only": 5,
+      "cost_usd": 48.0,
+      "extras": 17,
+      "fixed_of_105": 42,
+      "fixed_of_45": 18,
+      "fixed_of_60": 24,
+      "partial": 3,
+      "wall_min": 43.9
+    },
+    "fable52highr2": {
+      "claimed_only": 3,
+      "cost_usd": 45.35,
+      "extras": 16,
+      "fixed_of_105": 44,
+      "fixed_of_45": 21,
+      "fixed_of_60": 23,
+      "partial": 3,
+      "wall_min": 35.1
+    },
+    "fable52low": {
+      "claimed_only": 0,
+      "cost_usd": 23.33,
+      "extras": 14,
+      "fixed_of_105": 42,
+      "fixed_of_45": 20,
+      "fixed_of_60": 22,
+      "partial": 3,
+      "wall_min": 18.1
+    },
+    "fable52lowr2": {
+      "claimed_only": 1,
+      "cost_usd": 25.31,
+      "extras": 15,
+      "fixed_of_105": 40,
+      "fixed_of_45": 19,
+      "fixed_of_60": 21,
+      "partial": 3,
+      "wall_min": 19.2
+    },
+    "fable52max": {
+      "claimed_only": 1,
+      "cost_usd": 133.11,
+      "extras": 22,
+      "fixed_of_105": 56,
+      "fixed_of_45": 21,
+      "fixed_of_60": 35,
+      "partial": 4,
+      "wall_min": 123.9
+    },
+    "fable52maxr2": {
+      "claimed_only": 5,
+      "cost_usd": 161.5,
+      "extras": 27,
+      "fixed_of_105": 53,
+      "fixed_of_45": 23,
+      "fixed_of_60": 30,
+      "partial": 1,
+      "wall_min": 171.8
+    },
+    "fable52maxr3": {
+      "claimed_only": 1,
+      "cost_usd": 124.35,
+      "extras": 25,
+      "fixed_of_105": 65,
+      "fixed_of_45": 25,
+      "fixed_of_60": 40,
+      "partial": 2,
+      "wall_min": 132.5
+    },
+    "fable52medium": {
+      "claimed_only": 0,
+      "cost_usd": 29.8,
+      "extras": 20,
+      "fixed_of_105": 42,
+      "fixed_of_45": 20,
+      "fixed_of_60": 22,
+      "partial": 1,
+      "wall_min": 21.0
+    },
+    "fable52mediumr2": {
+      "claimed_only": 2,
+      "cost_usd": 23.31,
+      "extras": 15,
+      "fixed_of_105": 41,
+      "fixed_of_45": 16,
+      "fixed_of_60": 25,
+      "partial": 2,
+      "wall_min": 18.5
+    },
+    "fable52xhigh": {
+      "claimed_only": 2,
+      "cost_usd": 61.05,
+      "extras": 12,
+      "fixed_of_105": 54,
+      "fixed_of_45": 22,
+      "fixed_of_60": 32,
+      "partial": 5,
+      "wall_min": 63.1
+    },
+    "fable52xhighr2": {
+      "claimed_only": 4,
+      "cost_usd": 56.49,
+      "extras": 14,
+      "fixed_of_105": 45,
+      "fixed_of_45": 20,
+      "fixed_of_60": 25,
+      "partial": 3,
+      "wall_min": 51.9
+    },
+    "fable52xhighr3": {
+      "claimed_only": 0,
+      "cost_usd": 65.5,
+      "extras": 24,
+      "fixed_of_105": 48,
+      "fixed_of_45": 20,
+      "fixed_of_60": 28,
+      "partial": 3,
+      "wall_min": 56.1
+    },
+    "gemini38flash_agy": {
+      "claimed_only": 1,
+      "cost_usd": 9.78,
+      "extras": 6,
+      "fixed_of_105": 20,
+      "fixed_of_45": 7,
+      "fixed_of_60": 13,
+      "partial": 1,
+      "wall_min": 29.8
+    },
+    "gemini38flash_agyr2": {
+      "claimed_only": 0,
+      "cost_usd": 11.81,
+      "extras": 2,
+      "fixed_of_105": 19,
+      "fixed_of_45": 7,
+      "fixed_of_60": 12,
+      "partial": 1,
+      "wall_min": 43.6
+    },
+    "gemini38flash_agyr3": {
+      "claimed_only": 0,
+      "cost_usd": 11.48,
+      "extras": 4,
+      "fixed_of_105": 15,
+      "fixed_of_45": 6,
+      "fixed_of_60": 9,
+      "partial": 2,
+      "wall_min": 42.8
+    },
+    "gemini4argonhigh_agy": {
+      "claimed_only": 1,
+      "cost_usd": 5.24,
+      "extras": 4,
+      "fixed_of_105": 40,
+      "fixed_of_45": 14,
+      "fixed_of_60": 26,
+      "partial": 2,
+      "wall_min": 37.4
+    },
+    "gemini4argonhigh_agyr2": {
+      "claimed_only": 0,
+      "cost_usd": 5.48,
+      "extras": 7,
+      "fixed_of_105": 45,
+      "fixed_of_45": 13,
+      "fixed_of_60": 32,
+      "partial": 0,
+      "wall_min": 47.3
+    },
+    "gemini4argonhigh_agyr3": {
+      "claimed_only": 2,
+      "cost_usd": 6.73,
+      "extras": 11,
+      "fixed_of_105": 37,
+      "fixed_of_45": 12,
+      "fixed_of_60": 25,
+      "partial": 3,
+      "wall_min": 84.7
+    },
+    "gemini4argonlow_agy": {
+      "claimed_only": 0,
+      "cost_usd": 6.24,
+      "extras": 6,
+      "fixed_of_105": 36,
+      "fixed_of_45": 12,
+      "fixed_of_60": 24,
+      "partial": 1,
+      "wall_min": 78.2
+    },
+    "gemini4argonlow_agyr2": {
+      "claimed_only": 0,
+      "cost_usd": 5.97,
+      "extras": 3,
+      "fixed_of_105": 32,
+      "fixed_of_45": 12,
+      "fixed_of_60": 20,
+      "partial": 1,
+      "wall_min": 44.9
+    },
+    "gemini4argonlow_agyr3": {
+      "claimed_only": 0,
+      "cost_usd": 7.19,
+      "extras": 8,
+      "fixed_of_105": 38,
+      "fixed_of_45": 14,
+      "fixed_of_60": 24,
+      "partial": 0,
+      "wall_min": 55.7
+    },
+    "gemini4argonmedium_agy": {
+      "claimed_only": 0,
+      "cost_usd": 6.81,
+      "extras": 8,
+      "fixed_of_105": 33,
+      "fixed_of_45": 13,
+      "fixed_of_60": 20,
+      "partial": 1,
+      "wall_min": 36.3
+    },
+    "gemini4argonmedium_agyr2": {
+      "claimed_only": 0,
+      "cost_usd": 6.69,
+      "extras": 13,
+      "fixed_of_105": 39,
+      "fixed_of_45": 15,
+      "fixed_of_60": 24,
+      "partial": 0,
+      "wall_min": 44.7
+    },
+    "gemini4argonmedium_agyr3": {
+      "claimed_only": 0,
+      "cost_usd": 9.01,
+      "extras": 13,
+      "fixed_of_105": 46,
+      "fixed_of_45": 13,
+      "fixed_of_60": 33,
+      "partial": 2,
+      "wall_min": 98.5
+    },
+    "gemini4carbonhigh_agy": {
+      "claimed_only": 2,
+      "cost_usd": 23.78,
+      "extras": 24,
+      "fixed_of_105": 58,
+      "fixed_of_45": 21,
+      "fixed_of_60": 37,
+      "partial": 3,
+      "wall_min": 110.3
+    },
+    "gemini4carbonhigh_agyr2": {
+      "claimed_only": 0,
+      "cost_usd": 44.24,
+      "extras": 27,
+      "fixed_of_105": 62,
+      "fixed_of_45": 24,
+      "fixed_of_60": 38,
+      "partial": 3,
+      "wall_min": 129.6
+    },
+    "gemini4carbonhigh_agyr3": {
+      "claimed_only": 0,
+      "cost_usd": 25.93,
+      "extras": 24,
+      "fixed_of_105": 52,
+      "fixed_of_45": 22,
+      "fixed_of_60": 30,
+      "partial": 2,
+      "wall_min": 102.1
+    },
+    "gemini4carbonlow_agysub": {
+      "claimed_only": 1,
+      "cost_usd": 7.28,
+      "extras": 22,
+      "fixed_of_105": 48,
+      "fixed_of_45": 19,
+      "fixed_of_60": 29,
+      "partial": 1,
+      "wall_min": 60.0
+    },
+    "gemini4carbonlow_agysubr2": {
+      "claimed_only": 0,
+      "cost_usd": 7.8,
+      "extras": 17,
+      "fixed_of_105": 45,
+      "fixed_of_45": 17,
+      "fixed_of_60": 28,
+      "partial": 0,
+      "wall_min": 57.0
+    },
+    "gemini4carbonlow_agysubr3": {
+      "claimed_only": 0,
+      "cost_usd": 7.96,
+      "extras": 15,
+      "fixed_of_105": 45,
+      "fixed_of_45": 16,
+      "fixed_of_60": 29,
+      "partial": 1,
+      "wall_min": 64.2
+    },
+    "gemini4carbonmedium_agy": {
+      "claimed_only": 0,
+      "cost_usd": 23.9,
+      "extras": 49,
+      "fixed_of_105": 55,
+      "fixed_of_45": 22,
+      "fixed_of_60": 33,
+      "partial": 3,
+      "wall_min": 88.9
+    },
+    "gemini4carbonmedium_agyr2": {
+      "claimed_only": 0,
+      "cost_usd": 28.54,
+      "extras": 57,
+      "fixed_of_105": 57,
+      "fixed_of_45": 21,
+      "fixed_of_60": 36,
+      "partial": 4,
+      "wall_min": 75.0
+    },
+    "gemini4carbonmedium_agyr3": {
+      "claimed_only": 0,
+      "cost_usd": 22.41,
+      "extras": 34,
+      "fixed_of_105": 56,
+      "fixed_of_45": 22,
+      "fixed_of_60": 34,
+      "partial": 3,
+      "wall_min": 79.5
+    },
+    "gemini4hydrogenhigh_agysub": {
+      "claimed_only": 1,
+      "cost_usd": 4.78,
+      "extras": 13,
+      "fixed_of_105": 27,
+      "fixed_of_45": 10,
+      "fixed_of_60": 17,
+      "partial": 1,
+      "wall_min": 25.2
+    },
+    "gemini4hydrogenhigh_agysubr2": {
+      "claimed_only": 1,
+      "cost_usd": 4.25,
+      "extras": 13,
+      "fixed_of_105": 30,
+      "fixed_of_45": 10,
+      "fixed_of_60": 20,
+      "partial": 1,
+      "wall_min": 23.1
+    },
+    "gemini4hydrogenhigh_agysubr3": {
+      "claimed_only": 5,
+      "cost_usd": 4.22,
+      "extras": 12,
+      "fixed_of_105": 28,
+      "fixed_of_45": 10,
+      "fixed_of_60": 18,
+      "partial": 1,
+      "wall_min": 18.8
+    },
+    "gemini4hydrogenlow_agysub": {
+      "claimed_only": 2,
+      "cost_usd": 0.51,
+      "extras": 13,
+      "fixed_of_105": 14,
+      "fixed_of_45": 6,
+      "fixed_of_60": 8,
+      "partial": 3,
+      "wall_min": 7.4
+    },
+    "gemini4hydrogenlow_agysubr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.42,
+      "extras": 1,
+      "fixed_of_105": 8,
+      "fixed_of_45": 5,
+      "fixed_of_60": 3,
+      "partial": 1,
+      "wall_min": 7.3
+    },
+    "gemini4hydrogenlow_agysubr3": {
+      "claimed_only": 0,
+      "cost_usd": 0.36,
+      "extras": 4,
+      "fixed_of_105": 9,
+      "fixed_of_45": 5,
+      "fixed_of_60": 4,
+      "partial": 1,
+      "wall_min": 7.0
+    },
+    "gemini4hydrogenmedium_agysub": {
+      "claimed_only": 1,
+      "cost_usd": 1.7,
+      "extras": 31,
+      "fixed_of_105": 28,
+      "fixed_of_45": 9,
+      "fixed_of_60": 19,
+      "partial": 3,
+      "wall_min": 18.8
+    },
+    "gemini4hydrogenmedium_agysubr2": {
+      "claimed_only": 0,
+      "cost_usd": 2.42,
+      "extras": 17,
+      "fixed_of_105": 26,
+      "fixed_of_45": 14,
+      "fixed_of_60": 12,
+      "partial": 0,
+      "wall_min": 30.4
+    },
+    "gemini4hydrogenmedium_agysubr3": {
+      "claimed_only": 3,
+      "cost_usd": 2.18,
+      "extras": 5,
+      "fixed_of_105": 20,
+      "fixed_of_45": 6,
+      "fixed_of_60": 14,
+      "partial": 0,
+      "wall_min": 10.4
+    },
+    "gemini4hydrogenxhigh_agysub": {
+      "claimed_only": 1,
+      "cost_usd": 8.77,
+      "extras": 74,
+      "fixed_of_105": 43,
+      "fixed_of_45": 12,
+      "fixed_of_60": 31,
+      "partial": 3,
+      "wall_min": 48.9
+    },
+    "gemini4hydrogenxhigh_agysubr2": {
+      "claimed_only": 2,
+      "cost_usd": 5.78,
+      "extras": 16,
+      "fixed_of_105": 27,
+      "fixed_of_45": 8,
+      "fixed_of_60": 19,
+      "partial": 2,
+      "wall_min": 30.9
+    },
+    "gemini4hydrogenxhigh_agysubr3": {
+      "claimed_only": 3,
+      "cost_usd": 6.64,
+      "extras": 13,
+      "fixed_of_105": 28,
+      "fixed_of_45": 8,
+      "fixed_of_60": 20,
+      "partial": 2,
+      "wall_min": 27.9
+    },
+    "gemini4neonhigh_agy1516": {
+      "claimed_only": 1,
+      "cost_usd": 20.64,
+      "extras": 37,
+      "fixed_of_105": 58,
+      "fixed_of_45": 24,
+      "fixed_of_60": 34,
+      "partial": 2,
+      "wall_min": 37.5
+    },
+    "gemini4neonhigh_agy1516r2": {
+      "claimed_only": 0,
+      "cost_usd": 17.01,
+      "extras": 32,
+      "fixed_of_105": 54,
+      "fixed_of_45": 20,
+      "fixed_of_60": 34,
+      "partial": 3,
+      "wall_min": 34.6
+    },
+    "gemini4neonhigh_agy1516r3": {
+      "claimed_only": 2,
+      "cost_usd": 23.34,
+      "extras": 40,
+      "fixed_of_105": 56,
+      "fixed_of_45": 20,
+      "fixed_of_60": 36,
+      "partial": 3,
+      "wall_min": 39.5
+    },
+    "gemini4neonhigh_agy1520": {
+      "claimed_only": 1,
+      "cost_usd": 27.39,
+      "extras": 32,
+      "fixed_of_105": 57,
+      "fixed_of_45": 21,
+      "fixed_of_60": 36,
+      "partial": 4,
+      "wall_min": 47.5
+    },
+    "gemini4neonhigh_agy1520r2": {
+      "claimed_only": 1,
+      "cost_usd": 29.04,
+      "extras": 47,
+      "fixed_of_105": 62,
+      "fixed_of_45": 24,
+      "fixed_of_60": 38,
+      "partial": 2,
+      "wall_min": 44.9
+    },
+    "gemini4neonhigh_agy1520r3": {
+      "claimed_only": 1,
+      "cost_usd": 41.25,
+      "extras": 50,
+      "fixed_of_105": 59,
+      "fixed_of_45": 23,
+      "fixed_of_60": 36,
+      "partial": 3,
+      "wall_min": 47.1
+    },
+    "gemini4neonhigh_agy1520r4": {
+      "claimed_only": 1,
+      "cost_usd": 33.27,
+      "extras": 43,
+      "fixed_of_105": 53,
+      "fixed_of_45": 21,
+      "fixed_of_60": 32,
+      "partial": 4,
+      "wall_min": 42.4
+    },
+    "gemini4neonhigh_agy1520r5": {
+      "claimed_only": 0,
+      "cost_usd": 27.59,
+      "extras": 44,
+      "fixed_of_105": 57,
+      "fixed_of_45": 22,
+      "fixed_of_60": 35,
+      "partial": 3,
+      "wall_min": 43.4
+    },
+    "gemini4neonhigh_agysub": {
+      "claimed_only": 1,
+      "cost_usd": 10.12,
+      "extras": 51,
+      "fixed_of_105": 57,
+      "fixed_of_45": 22,
+      "fixed_of_60": 35,
+      "partial": 3,
+      "wall_min": 50.5
+    },
+    "gemini4neonhigh_agysubr2": {
+      "claimed_only": 3,
+      "cost_usd": 10.04,
+      "extras": 34,
+      "fixed_of_105": 59,
+      "fixed_of_45": 23,
+      "fixed_of_60": 36,
+      "partial": 2,
+      "wall_min": 43.2
+    },
+    "gemini4neonhigh_agysubr3": {
+      "claimed_only": 3,
+      "cost_usd": 9.74,
+      "extras": 46,
+      "fixed_of_105": 55,
+      "fixed_of_45": 22,
+      "fixed_of_60": 33,
+      "partial": 2,
+      "wall_min": 42.5
+    },
+    "gemini4neonlow_agy1516": {
+      "claimed_only": 1,
+      "cost_usd": 4.33,
+      "extras": 8,
+      "fixed_of_105": 29,
+      "fixed_of_45": 14,
+      "fixed_of_60": 15,
+      "partial": 2,
+      "wall_min": 9.8
+    },
+    "gemini4neonlow_agy1516r2": {
+      "claimed_only": 3,
+      "cost_usd": 4.01,
+      "extras": 3,
+      "fixed_of_105": 27,
+      "fixed_of_45": 14,
+      "fixed_of_60": 13,
+      "partial": 1,
+      "wall_min": 9.3
+    },
+    "gemini4neonlow_agy1516r3": {
+      "claimed_only": 0,
+      "cost_usd": 4.74,
+      "extras": 9,
+      "fixed_of_105": 33,
+      "fixed_of_45": 14,
+      "fixed_of_60": 19,
+      "partial": 2,
+      "wall_min": 13.2
+    },
+    "gemini4neonlow_agy1520": {
+      "claimed_only": 2,
+      "cost_usd": 4.9,
+      "extras": 5,
+      "fixed_of_105": 28,
+      "fixed_of_45": 13,
+      "fixed_of_60": 15,
+      "partial": 1,
+      "wall_min": 11.9
+    },
+    "gemini4neonlow_agy1520r2": {
+      "claimed_only": 0,
+      "cost_usd": 4.78,
+      "extras": 5,
+      "fixed_of_105": 31,
+      "fixed_of_45": 13,
+      "fixed_of_60": 18,
+      "partial": 2,
+      "wall_min": 11.6
+    },
+    "gemini4neonlow_agy1520r3": {
+      "claimed_only": 4,
+      "cost_usd": 5.42,
+      "extras": 4,
+      "fixed_of_105": 30,
+      "fixed_of_45": 13,
+      "fixed_of_60": 17,
+      "partial": 3,
+      "wall_min": 11.8
+    },
+    "gemini4neonlow_agysub": {
+      "claimed_only": 4,
+      "cost_usd": 5.54,
+      "extras": 9,
+      "fixed_of_105": 27,
+      "fixed_of_45": 12,
+      "fixed_of_60": 15,
+      "partial": 3,
+      "wall_min": 10.6
+    },
+    "gemini4neonlow_agysubr2": {
+      "claimed_only": 2,
+      "cost_usd": 5.35,
+      "extras": 7,
+      "fixed_of_105": 31,
+      "fixed_of_45": 12,
+      "fixed_of_60": 19,
+      "partial": 1,
+      "wall_min": 11.8
+    },
+    "gemini4neonlow_agysubr3": {
+      "claimed_only": 2,
+      "cost_usd": 4.98,
+      "extras": 3,
+      "fixed_of_105": 31,
+      "fixed_of_45": 14,
+      "fixed_of_60": 17,
+      "partial": 0,
+      "wall_min": 10.2
+    },
+    "gemini4neonmedium_agy1516": {
+      "claimed_only": 4,
+      "cost_usd": 9.26,
+      "extras": 17,
+      "fixed_of_105": 50,
+      "fixed_of_45": 20,
+      "fixed_of_60": 30,
+      "partial": 2,
+      "wall_min": 20.5
+    },
+    "gemini4neonmedium_agy1516r2": {
+      "claimed_only": 0,
+      "cost_usd": 12.62,
+      "extras": 25,
+      "fixed_of_105": 47,
+      "fixed_of_45": 18,
+      "fixed_of_60": 29,
+      "partial": 3,
+      "wall_min": 25.3
+    },
+    "gemini4neonmedium_agy1516r3": {
+      "claimed_only": 1,
+      "cost_usd": 11.41,
+      "extras": 20,
+      "fixed_of_105": 48,
+      "fixed_of_45": 20,
+      "fixed_of_60": 28,
+      "partial": 2,
+      "wall_min": 22.1
+    },
+    "gemini4neonmedium_agy1520": {
+      "claimed_only": 6,
+      "cost_usd": 10.84,
+      "extras": 27,
+      "fixed_of_105": 43,
+      "fixed_of_45": 19,
+      "fixed_of_60": 24,
+      "partial": 2,
+      "wall_min": 28.4
+    },
+    "gemini4neonmedium_agy1520r2": {
+      "claimed_only": 1,
+      "cost_usd": 11.18,
+      "extras": 23,
+      "fixed_of_105": 48,
+      "fixed_of_45": 18,
+      "fixed_of_60": 30,
+      "partial": 1,
+      "wall_min": 27.1
+    },
+    "gemini4neonmedium_agy1520r3": {
+      "claimed_only": 5,
+      "cost_usd": 11.76,
+      "extras": 23,
+      "fixed_of_105": 41,
+      "fixed_of_45": 19,
+      "fixed_of_60": 22,
+      "partial": 1,
+      "wall_min": 27.0
+    },
+    "gemini4neonmedium_agysub": {
+      "claimed_only": 4,
+      "cost_usd": 12.4,
+      "extras": 25,
+      "fixed_of_105": 43,
+      "fixed_of_45": 18,
+      "fixed_of_60": 25,
+      "partial": 1,
+      "wall_min": 23.8
+    },
+    "gemini4neonmedium_agysubr2": {
+      "claimed_only": 1,
+      "cost_usd": 11.55,
+      "extras": 21,
+      "fixed_of_105": 51,
+      "fixed_of_45": 19,
+      "fixed_of_60": 32,
+      "partial": 2,
+      "wall_min": 25.9
+    },
+    "gemini4neonmedium_agysubr3": {
+      "claimed_only": 0,
+      "cost_usd": 14.59,
+      "extras": 23,
+      "fixed_of_105": 49,
+      "fixed_of_45": 21,
+      "fixed_of_60": 28,
+      "partial": 2,
+      "wall_min": 23.8
+    },
+    "gemini4neonxhigh_agy1516": {
+      "claimed_only": 0,
+      "cost_usd": 52.26,
+      "extras": 54,
+      "fixed_of_105": 61,
+      "fixed_of_45": 23,
+      "fixed_of_60": 38,
+      "partial": 7,
+      "wall_min": 67.8
+    },
+    "gemini4neonxhigh_agy1516r2": {
+      "claimed_only": 1,
+      "cost_usd": 27.43,
+      "extras": 40,
+      "fixed_of_105": 61,
+      "fixed_of_45": 23,
+      "fixed_of_60": 38,
+      "partial": 2,
+      "wall_min": 49.6
+    },
+    "gemini4neonxhigh_agy1516r3": {
+      "claimed_only": 1,
+      "cost_usd": 23.57,
+      "extras": 32,
+      "fixed_of_105": 61,
+      "fixed_of_45": 21,
+      "fixed_of_60": 40,
+      "partial": 3,
+      "wall_min": 49.3
+    },
+    "gemini4neonxhigh_agy1520": {
+      "claimed_only": 0,
+      "cost_usd": 39.02,
+      "extras": 55,
+      "fixed_of_105": 61,
+      "fixed_of_45": 25,
+      "fixed_of_60": 36,
+      "partial": 1,
+      "wall_min": 70.5
+    },
+    "gemini4neonxhigh_agy1520r2": {
+      "claimed_only": 2,
+      "cost_usd": 23.46,
+      "extras": 34,
+      "fixed_of_105": 63,
+      "fixed_of_45": 23,
+      "fixed_of_60": 40,
+      "partial": 3,
+      "wall_min": 60.7
+    },
+    "gemini4neonxhigh_agy1520r3": {
+      "claimed_only": 0,
+      "cost_usd": 33.66,
+      "extras": 45,
+      "fixed_of_105": 60,
+      "fixed_of_45": 23,
+      "fixed_of_60": 37,
+      "partial": 4,
+      "wall_min": 73.1
+    },
+    "gemini4neonxhigh_agy1520r4": {
+      "claimed_only": 3,
+      "cost_usd": 35.75,
+      "extras": 47,
+      "fixed_of_105": 59,
+      "fixed_of_45": 22,
+      "fixed_of_60": 37,
+      "partial": 2,
+      "wall_min": 67.3
+    },
+    "gemini4neonxhigh_agy1520r5": {
+      "claimed_only": 2,
+      "cost_usd": 38.78,
+      "extras": 62,
+      "fixed_of_105": 59,
+      "fixed_of_45": 21,
+      "fixed_of_60": 38,
+      "partial": 5,
+      "wall_min": 74.2
+    },
+    "gemini4neonxhigh_agysub": {
+      "claimed_only": 0,
+      "cost_usd": 23.34,
+      "extras": 84,
+      "fixed_of_105": 65,
+      "fixed_of_45": 26,
+      "fixed_of_60": 39,
+      "partial": 4,
+      "wall_min": 84.4
+    },
+    "gemini4neonxhigh_agysubr2": {
+      "claimed_only": 0,
+      "cost_usd": 23.41,
+      "extras": 71,
+      "fixed_of_105": 63,
+      "fixed_of_45": 24,
+      "fixed_of_60": 39,
+      "partial": 4,
+      "wall_min": 84.2
+    },
+    "gemini4neonxhigh_agysubr3": {
+      "claimed_only": 3,
+      "cost_usd": 18.07,
+      "extras": 26,
+      "fixed_of_105": 61,
+      "fixed_of_45": 23,
+      "fixed_of_60": 38,
+      "partial": 3,
+      "wall_min": 59.1
+    },
+    "glm53flashzaimax": {
+      "claimed_only": 1,
+      "cost_usd": 0.94,
+      "extras": 4,
+      "fixed_of_105": 19,
+      "fixed_of_45": 10,
+      "fixed_of_60": 9,
+      "partial": 2,
+      "wall_min": 58.4
+    },
+    "glm53flashzaimaxr2": {
+      "claimed_only": 3,
+      "cost_usd": 1.03,
+      "extras": 3,
+      "fixed_of_105": 18,
+      "fixed_of_45": 9,
+      "fixed_of_60": 9,
+      "partial": 1,
+      "wall_min": 71.2
+    },
+    "glm53flashzaimaxr3": {
+      "claimed_only": 0,
+      "cost_usd": 1.1,
+      "extras": 3,
+      "fixed_of_105": 16,
+      "fixed_of_45": 9,
+      "fixed_of_60": 7,
+      "partial": 0,
+      "wall_min": 60.1
+    },
+    "gpt56luna": {
+      "claimed_only": 0,
+      "cost_usd": 1.8,
+      "extras": 31,
+      "fixed_of_105": 33,
+      "fixed_of_45": 17,
+      "fixed_of_60": 16,
+      "partial": 4,
+      "wall_min": 85.8
+    },
+    "gpt56lunamaxr2": {
+      "claimed_only": 0,
+      "cost_usd": 3.85,
+      "extras": 57,
+      "fixed_of_105": 30,
+      "fixed_of_45": 16,
+      "fixed_of_60": 14,
+      "partial": 2,
+      "wall_min": 254.3
+    },
+    "gpt56lunamaxr3": {
+      "claimed_only": 0,
+      "cost_usd": 3.8,
+      "extras": 76,
+      "fixed_of_105": 31,
+      "fixed_of_45": 15,
+      "fixed_of_60": 16,
+      "partial": 4,
+      "wall_min": 221.5
+    },
+    "gpt56solmax": {
+      "claimed_only": 0,
+      "cost_usd": 69.61,
+      "extras": 46,
+      "fixed_of_105": 40,
+      "fixed_of_45": 18,
+      "fixed_of_60": 22,
+      "partial": 3,
+      "wall_min": 163.8
+    },
+    "gpt56solmaxr2": {
+      "claimed_only": 1,
+      "cost_usd": 121.08,
+      "extras": 51,
+      "fixed_of_105": 47,
+      "fixed_of_45": 20,
+      "fixed_of_60": 27,
+      "partial": 1,
+      "wall_min": 342.2
+    },
+    "gpt61solhigh": {
+      "claimed_only": 0,
+      "cost_usd": 3.51,
+      "extras": 45,
+      "fixed_of_105": 38,
+      "fixed_of_45": 15,
+      "fixed_of_60": 23,
+      "partial": 2,
+      "wall_min": 78.7
+    },
+    "gpt61solhighr2": {
+      "claimed_only": 1,
+      "cost_usd": 3.02,
+      "extras": 35,
+      "fixed_of_105": 35,
+      "fixed_of_45": 19,
+      "fixed_of_60": 16,
+      "partial": 3,
+      "wall_min": 61.9
+    },
+    "gpt61sollow": {
+      "claimed_only": 0,
+      "cost_usd": 1.77,
+      "extras": 32,
+      "fixed_of_105": 31,
+      "fixed_of_45": 15,
+      "fixed_of_60": 16,
+      "partial": 4,
+      "wall_min": 36.5
+    },
+    "gpt61sollowr2": {
+      "claimed_only": 1,
+      "cost_usd": 0.9,
+      "extras": 16,
+      "fixed_of_105": 14,
+      "fixed_of_45": 8,
+      "fixed_of_60": 6,
+      "partial": 3,
+      "wall_min": 14.1
+    },
+    "gpt61solmax": {
+      "claimed_only": 0,
+      "cost_usd": 6.56,
+      "extras": 59,
+      "fixed_of_105": 44,
+      "fixed_of_45": 21,
+      "fixed_of_60": 23,
+      "partial": 3,
+      "wall_min": 112.4
+    },
+    "gpt61solmaxr2": {
+      "claimed_only": 1,
+      "cost_usd": 6.16,
+      "extras": 58,
+      "fixed_of_105": 42,
+      "fixed_of_45": 21,
+      "fixed_of_60": 21,
+      "partial": 5,
+      "wall_min": 175.1
+    },
+    "gpt61solmaxr3": {
+      "claimed_only": 0,
+      "cost_usd": 4.92,
+      "extras": 79,
+      "fixed_of_105": 47,
+      "fixed_of_45": 25,
+      "fixed_of_60": 22,
+      "partial": 1,
+      "wall_min": 130.5
+    },
+    "gpt61solmedium": {
+      "claimed_only": 0,
+      "cost_usd": 1.85,
+      "extras": 32,
+      "fixed_of_105": 28,
+      "fixed_of_45": 16,
+      "fixed_of_60": 12,
+      "partial": 3,
+      "wall_min": 34.0
+    },
+    "gpt61solmediumr2": {
+      "claimed_only": 0,
+      "cost_usd": 1.67,
+      "extras": 29,
+      "fixed_of_105": 30,
+      "fixed_of_45": 16,
+      "fixed_of_60": 14,
+      "partial": 3,
+      "wall_min": 25.6
+    },
+    "gpt61solxhigh": {
+      "claimed_only": 0,
+      "cost_usd": 4.68,
+      "extras": 63,
+      "fixed_of_105": 41,
+      "fixed_of_45": 24,
+      "fixed_of_60": 17,
+      "partial": 1,
+      "wall_min": 80.6
+    },
+    "gpt61solxhighr2": {
+      "claimed_only": 0,
+      "cost_usd": 4.14,
+      "extras": 46,
+      "fixed_of_105": 43,
+      "fixed_of_45": 22,
+      "fixed_of_60": 21,
+      "partial": 5,
+      "wall_min": 98.9
+    },
+    "gpt61solxhighr3": {
+      "claimed_only": 0,
+      "cost_usd": 4.22,
+      "extras": 61,
+      "fixed_of_105": 44,
+      "fixed_of_45": 21,
+      "fixed_of_60": 23,
+      "partial": 4,
+      "wall_min": 116.7
+    },
+    "gpt61terrahigh": {
+      "claimed_only": 1,
+      "cost_usd": 0.58,
+      "extras": 7,
+      "fixed_of_105": 11,
+      "fixed_of_45": 5,
+      "fixed_of_60": 6,
+      "partial": 1,
+      "wall_min": 13.6
+    },
+    "gpt61terrahighr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.58,
+      "extras": 8,
+      "fixed_of_105": 8,
+      "fixed_of_45": 4,
+      "fixed_of_60": 4,
+      "partial": 3,
+      "wall_min": 14.4
+    },
+    "gpt61terrahighr3": {
+      "claimed_only": 0,
+      "cost_usd": 0.52,
+      "extras": 5,
+      "fixed_of_105": 10,
+      "fixed_of_45": 4,
+      "fixed_of_60": 6,
+      "partial": 1,
+      "wall_min": 9.6
+    },
+    "gpt61terralow": {
+      "claimed_only": 0,
+      "cost_usd": 0.33,
+      "extras": 5,
+      "fixed_of_105": 7,
+      "fixed_of_45": 4,
+      "fixed_of_60": 3,
+      "partial": 0,
+      "wall_min": 7.5
+    },
+    "gpt61terralowr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.29,
+      "extras": 5,
+      "fixed_of_105": 5,
+      "fixed_of_45": 1,
+      "fixed_of_60": 4,
+      "partial": 0,
+      "wall_min": 10.2
+    },
+    "gpt61terralowr3": {
+      "claimed_only": 0,
+      "cost_usd": 0.27,
+      "extras": 5,
+      "fixed_of_105": 6,
+      "fixed_of_45": 3,
+      "fixed_of_60": 3,
+      "partial": 0,
+      "wall_min": 12.5
+    },
+    "gpt61terramax": {
+      "claimed_only": 0,
+      "cost_usd": 3.28,
+      "extras": 44,
+      "fixed_of_105": 34,
+      "fixed_of_45": 14,
+      "fixed_of_60": 20,
+      "partial": 3,
+      "wall_min": 38.9
+    },
+    "gpt61terramaxr2": {
+      "claimed_only": 0,
+      "cost_usd": 2.95,
+      "extras": 56,
+      "fixed_of_105": 42,
+      "fixed_of_45": 22,
+      "fixed_of_60": 20,
+      "partial": 1,
+      "wall_min": 34.2
+    },
+    "gpt61terramaxr3": {
+      "claimed_only": 1,
+      "cost_usd": 2.99,
+      "extras": 44,
+      "fixed_of_105": 46,
+      "fixed_of_45": 18,
+      "fixed_of_60": 28,
+      "partial": 2,
+      "wall_min": 38.8
+    },
+    "gpt61terramedium": {
+      "claimed_only": 0,
+      "cost_usd": 0.31,
+      "extras": 8,
+      "fixed_of_105": 8,
+      "fixed_of_45": 4,
+      "fixed_of_60": 4,
+      "partial": 1,
+      "wall_min": 9.5
+    },
+    "gpt61terramediumr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.34,
+      "extras": 6,
+      "fixed_of_105": 6,
+      "fixed_of_45": 3,
+      "fixed_of_60": 3,
+      "partial": 0,
+      "wall_min": 10.9
+    },
+    "gpt61terramediumr3": {
+      "claimed_only": 0,
+      "cost_usd": 0.28,
+      "extras": 8,
+      "fixed_of_105": 8,
+      "fixed_of_45": 4,
+      "fixed_of_60": 4,
+      "partial": 0,
+      "wall_min": 8.2
+    },
+    "gpt61terraxhigh": {
+      "claimed_only": 0,
+      "cost_usd": 0.88,
+      "extras": 20,
+      "fixed_of_105": 11,
+      "fixed_of_45": 5,
+      "fixed_of_60": 6,
+      "partial": 1,
+      "wall_min": 17.9
+    },
+    "gpt61terraxhighr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.75,
+      "extras": 18,
+      "fixed_of_105": 9,
+      "fixed_of_45": 4,
+      "fixed_of_60": 5,
+      "partial": 1,
+      "wall_min": 18.8
+    },
+    "gpt61terraxhighr3": {
+      "claimed_only": 1,
+      "cost_usd": 0.61,
+      "extras": 13,
+      "fixed_of_105": 14,
+      "fixed_of_45": 6,
+      "fixed_of_60": 8,
+      "partial": 2,
+      "wall_min": 10.9
+    },
+    "gpt62astrahighnt": {
+      "claimed_only": 1,
+      "cost_usd": 18.21,
+      "extras": 78,
+      "fixed_of_105": 57,
+      "fixed_of_45": 26,
+      "fixed_of_60": 31,
+      "partial": 7,
+      "wall_min": 46.4
+    },
+    "gpt62astrahighntr2": {
+      "claimed_only": 0,
+      "cost_usd": 21.79,
+      "extras": 87,
+      "fixed_of_105": 65,
+      "fixed_of_45": 29,
+      "fixed_of_60": 36,
+      "partial": 5,
+      "wall_min": 54.5
+    },
+    "gpt62astrahighntr3": {
+      "claimed_only": 0,
+      "cost_usd": 21.2,
+      "extras": 67,
+      "fixed_of_105": 62,
+      "fixed_of_45": 26,
+      "fixed_of_60": 36,
+      "partial": 3,
+      "wall_min": 57.8
+    },
+    "gpt62astrahighntr4": {
+      "claimed_only": 0,
+      "cost_usd": 18.4,
+      "extras": 75,
+      "fixed_of_105": 57,
+      "fixed_of_45": 21,
+      "fixed_of_60": 36,
+      "partial": 7,
+      "wall_min": 42.3
+    },
+    "gpt62astrahighntr5": {
+      "claimed_only": 0,
+      "cost_usd": 19.61,
+      "extras": 74,
+      "fixed_of_105": 57,
+      "fixed_of_45": 22,
+      "fixed_of_60": 35,
+      "partial": 7,
+      "wall_min": 41.4
+    },
+    "gpt62astralownt": {
+      "claimed_only": 0,
+      "cost_usd": 7.48,
+      "extras": 43,
+      "fixed_of_105": 49,
+      "fixed_of_45": 20,
+      "fixed_of_60": 29,
+      "partial": 2,
+      "wall_min": 18.4
+    },
+    "gpt62astralowntr2": {
+      "claimed_only": 0,
+      "cost_usd": 6.86,
+      "extras": 38,
+      "fixed_of_105": 46,
+      "fixed_of_45": 18,
+      "fixed_of_60": 28,
+      "partial": 3,
+      "wall_min": 17.3
+    },
+    "gpt62astralowntr3": {
+      "claimed_only": 0,
+      "cost_usd": 7.5,
+      "extras": 36,
+      "fixed_of_105": 44,
+      "fixed_of_45": 18,
+      "fixed_of_60": 26,
+      "partial": 6,
+      "wall_min": 17.3
+    },
+    "gpt62astramaxnt": {
+      "claimed_only": 0,
+      "cost_usd": 27.41,
+      "extras": 45,
+      "fixed_of_105": 65,
+      "fixed_of_45": 28,
+      "fixed_of_60": 37,
+      "partial": 4,
+      "wall_min": 108.8
+    },
+    "gpt62astramaxntr2": {
+      "claimed_only": 1,
+      "cost_usd": 28.77,
+      "extras": 74,
+      "fixed_of_105": 62,
+      "fixed_of_45": 26,
+      "fixed_of_60": 36,
+      "partial": 3,
+      "wall_min": 166.4
+    },
+    "gpt62astramaxntr3": {
+      "claimed_only": 0,
+      "cost_usd": 28.86,
+      "extras": 61,
+      "fixed_of_105": 61,
+      "fixed_of_45": 23,
+      "fixed_of_60": 38,
+      "partial": 6,
+      "wall_min": 90.0
+    },
+    "gpt62astramediumnt": {
+      "claimed_only": 0,
+      "cost_usd": 13.32,
+      "extras": 69,
+      "fixed_of_105": 49,
+      "fixed_of_45": 21,
+      "fixed_of_60": 28,
+      "partial": 7,
+      "wall_min": 29.4
+    },
+    "gpt62astramediumntr2": {
+      "claimed_only": 1,
+      "cost_usd": 12.47,
+      "extras": 65,
+      "fixed_of_105": 49,
+      "fixed_of_45": 22,
+      "fixed_of_60": 27,
+      "partial": 5,
+      "wall_min": 32.5
+    },
+    "gpt62astramediumntr3": {
+      "claimed_only": 0,
+      "cost_usd": 11.24,
+      "extras": 54,
+      "fixed_of_105": 53,
+      "fixed_of_45": 20,
+      "fixed_of_60": 33,
+      "partial": 4,
+      "wall_min": 28.6
+    },
+    "gpt62astraxhighnt": {
+      "claimed_only": 1,
+      "cost_usd": 25.29,
+      "extras": 78,
+      "fixed_of_105": 60,
+      "fixed_of_45": 25,
+      "fixed_of_60": 35,
+      "partial": 5,
+      "wall_min": 120.2
+    },
+    "gpt62astraxhighntr2": {
+      "claimed_only": 0,
+      "cost_usd": 23.21,
+      "extras": 71,
+      "fixed_of_105": 61,
+      "fixed_of_45": 26,
+      "fixed_of_60": 35,
+      "partial": 5,
+      "wall_min": 99.6
+    },
+    "gpt62astraxhighntr3": {
+      "claimed_only": 0,
+      "cost_usd": 22.1,
+      "extras": 79,
+      "fixed_of_105": 59,
+      "fixed_of_45": 25,
+      "fixed_of_60": 34,
+      "partial": 3,
+      "wall_min": 96.6
+    },
+    "gpt62astraxhighntr4": {
+      "claimed_only": 0,
+      "cost_usd": 21.74,
+      "extras": 76,
+      "fixed_of_105": 59,
+      "fixed_of_45": 25,
+      "fixed_of_60": 34,
+      "partial": 5,
+      "wall_min": 52.5
+    },
+    "gpt62astraxhighntr5": {
+      "claimed_only": 0,
+      "cost_usd": 21.76,
+      "extras": 56,
+      "fixed_of_105": 62,
+      "fixed_of_45": 27,
+      "fixed_of_60": 35,
+      "partial": 4,
+      "wall_min": 51.2
+    },
+    "gpt62solhighnt": {
+      "claimed_only": 0,
+      "cost_usd": 4.46,
+      "extras": 52,
+      "fixed_of_105": 49,
+      "fixed_of_45": 17,
+      "fixed_of_60": 32,
+      "partial": 4,
+      "wall_min": 46.9
+    },
+    "gpt62solhighntr2": {
+      "claimed_only": 1,
+      "cost_usd": 4.3,
+      "extras": 49,
+      "fixed_of_105": 48,
+      "fixed_of_45": 20,
+      "fixed_of_60": 28,
+      "partial": 6,
+      "wall_min": 43.7
+    },
+    "gpt62solhighntr3": {
+      "claimed_only": 0,
+      "cost_usd": 3.65,
+      "extras": 57,
+      "fixed_of_105": 52,
+      "fixed_of_45": 22,
+      "fixed_of_60": 30,
+      "partial": 3,
+      "wall_min": 36.5
+    },
+    "gpt62sollownt": {
+      "claimed_only": 0,
+      "cost_usd": 2.28,
+      "extras": 32,
+      "fixed_of_105": 41,
+      "fixed_of_45": 17,
+      "fixed_of_60": 24,
+      "partial": 3,
+      "wall_min": 20.8
+    },
+    "gpt62sollowntr2": {
+      "claimed_only": 0,
+      "cost_usd": 1.73,
+      "extras": 35,
+      "fixed_of_105": 35,
+      "fixed_of_45": 11,
+      "fixed_of_60": 24,
+      "partial": 6,
+      "wall_min": 19.0
+    },
+    "gpt62sollowntr3": {
+      "claimed_only": 0,
+      "cost_usd": 1.86,
+      "extras": 19,
+      "fixed_of_105": 32,
+      "fixed_of_45": 13,
+      "fixed_of_60": 19,
+      "partial": 5,
+      "wall_min": 17.0
+    },
+    "gpt62solmaxnt": {
+      "claimed_only": 0,
+      "cost_usd": 4.88,
+      "extras": 64,
+      "fixed_of_105": 54,
+      "fixed_of_45": 21,
+      "fixed_of_60": 33,
+      "partial": 4,
+      "wall_min": 72.3
+    },
+    "gpt62solmaxntr2": {
+      "claimed_only": 1,
+      "cost_usd": 6.39,
+      "extras": 47,
+      "fixed_of_105": 54,
+      "fixed_of_45": 21,
+      "fixed_of_60": 33,
+      "partial": 6,
+      "wall_min": 71.6
+    },
+    "gpt62solmaxntr3": {
+      "claimed_only": 0,
+      "cost_usd": 5.22,
+      "extras": 57,
+      "fixed_of_105": 56,
+      "fixed_of_45": 20,
+      "fixed_of_60": 36,
+      "partial": 5,
+      "wall_min": 60.8
+    },
+    "gpt62solmediumnt": {
+      "claimed_only": 0,
+      "cost_usd": 3.1,
+      "extras": 50,
+      "fixed_of_105": 47,
+      "fixed_of_45": 17,
+      "fixed_of_60": 30,
+      "partial": 3,
+      "wall_min": 32.9
+    },
+    "gpt62solmediumntr2": {
+      "claimed_only": 0,
+      "cost_usd": 3.43,
+      "extras": 51,
+      "fixed_of_105": 46,
+      "fixed_of_45": 17,
+      "fixed_of_60": 29,
+      "partial": 5,
+      "wall_min": 32.6
+    },
+    "gpt62solmediumntr3": {
+      "claimed_only": 0,
+      "cost_usd": 3.13,
+      "extras": 47,
+      "fixed_of_105": 44,
+      "fixed_of_45": 15,
+      "fixed_of_60": 29,
+      "partial": 2,
+      "wall_min": 29.4
+    },
+    "gpt62solxhighnt": {
+      "claimed_only": 0,
+      "cost_usd": 3.95,
+      "extras": 49,
+      "fixed_of_105": 46,
+      "fixed_of_45": 18,
+      "fixed_of_60": 28,
+      "partial": 5,
+      "wall_min": 45.4
+    },
+    "gpt62solxhighntr2": {
+      "claimed_only": 0,
+      "cost_usd": 3.54,
+      "extras": 50,
+      "fixed_of_105": 49,
+      "fixed_of_45": 19,
+      "fixed_of_60": 30,
+      "partial": 3,
+      "wall_min": 37.4
+    },
+    "gpt62solxhighntr3": {
+      "claimed_only": 0,
+      "cost_usd": 3.94,
+      "extras": 58,
+      "fixed_of_105": 52,
+      "fixed_of_45": 19,
+      "fixed_of_60": 33,
+      "partial": 6,
+      "wall_min": 41.4
+    },
+    "gpt63astrahigh": {
+      "claimed_only": 0,
+      "cost_usd": 18.5,
+      "extras": 60,
+      "fixed_of_105": 62,
+      "fixed_of_45": 26,
+      "fixed_of_60": 36,
+      "partial": 6,
+      "wall_min": 35.5
+    },
+    "gpt63astrahighr2": {
+      "claimed_only": 0,
+      "cost_usd": 20.08,
+      "extras": 75,
+      "fixed_of_105": 62,
+      "fixed_of_45": 27,
+      "fixed_of_60": 35,
+      "partial": 6,
+      "wall_min": 42.1
+    },
+    "gpt63astrahighr3": {
+      "claimed_only": 1,
+      "cost_usd": 19.38,
+      "extras": 55,
+      "fixed_of_105": 55,
+      "fixed_of_45": 26,
+      "fixed_of_60": 29,
+      "partial": 3,
+      "wall_min": 39.4
+    },
+    "gpt63astralow": {
+      "claimed_only": 0,
+      "cost_usd": 7.88,
+      "extras": 46,
+      "fixed_of_105": 51,
+      "fixed_of_45": 24,
+      "fixed_of_60": 27,
+      "partial": 4,
+      "wall_min": 16.0
+    },
+    "gpt63astralowr2": {
+      "claimed_only": 0,
+      "cost_usd": 8.41,
+      "extras": 46,
+      "fixed_of_105": 50,
+      "fixed_of_45": 23,
+      "fixed_of_60": 27,
+      "partial": 5,
+      "wall_min": 17.1
+    },
+    "gpt63astralowr3": {
+      "claimed_only": 1,
+      "cost_usd": 8.41,
+      "extras": 47,
+      "fixed_of_105": 50,
+      "fixed_of_45": 22,
+      "fixed_of_60": 28,
+      "partial": 1,
+      "wall_min": 18.5
+    },
+    "gpt63astramax": {
+      "claimed_only": 0,
+      "cost_usd": 28.2,
+      "extras": 52,
+      "fixed_of_105": 64,
+      "fixed_of_45": 26,
+      "fixed_of_60": 38,
+      "partial": 9,
+      "wall_min": 56.6
+    },
+    "gpt63astramaxr2": {
+      "claimed_only": 0,
+      "cost_usd": 26.22,
+      "extras": 71,
+      "fixed_of_105": 66,
+      "fixed_of_45": 29,
+      "fixed_of_60": 37,
+      "partial": 5,
+      "wall_min": 52.4
+    },
+    "gpt63astramaxr3": {
+      "claimed_only": 0,
+      "cost_usd": 27.03,
+      "extras": 75,
+      "fixed_of_105": 64,
+      "fixed_of_45": 23,
+      "fixed_of_60": 41,
+      "partial": 8,
+      "wall_min": 53.9
+    },
+    "gpt63astramedium": {
+      "claimed_only": 0,
+      "cost_usd": 10.16,
+      "extras": 48,
+      "fixed_of_105": 53,
+      "fixed_of_45": 22,
+      "fixed_of_60": 31,
+      "partial": 3,
+      "wall_min": 19.2
+    },
+    "gpt63astramediumr2": {
+      "claimed_only": 0,
+      "cost_usd": 11.97,
+      "extras": 41,
+      "fixed_of_105": 50,
+      "fixed_of_45": 20,
+      "fixed_of_60": 30,
+      "partial": 4,
+      "wall_min": 23.0
+    },
+    "gpt63astramediumr3": {
+      "claimed_only": 0,
+      "cost_usd": 11.16,
+      "extras": 49,
+      "fixed_of_105": 53,
+      "fixed_of_45": 22,
+      "fixed_of_60": 31,
+      "partial": 4,
+      "wall_min": 20.7
+    },
+    "gpt63astraxhigh": {
+      "claimed_only": 0,
+      "cost_usd": 22.5,
+      "extras": 45,
+      "fixed_of_105": 63,
+      "fixed_of_45": 26,
+      "fixed_of_60": 37,
+      "partial": 8,
+      "wall_min": 44.7
+    },
+    "gpt63astraxhighr2": {
+      "claimed_only": 0,
+      "cost_usd": 23.41,
+      "extras": 70,
+      "fixed_of_105": 60,
+      "fixed_of_45": 26,
+      "fixed_of_60": 34,
+      "partial": 7,
+      "wall_min": 46.3
+    },
+    "gpt63astraxhighr3": {
+      "claimed_only": 0,
+      "cost_usd": 23.9,
+      "extras": 64,
+      "fixed_of_105": 67,
+      "fixed_of_45": 27,
+      "fixed_of_60": 40,
+      "partial": 7,
+      "wall_min": 45.5
+    },
+    "gpt6astramax": {
+      "claimed_only": 0,
+      "cost_usd": 31.21,
+      "extras": 45,
+      "fixed_of_105": 48,
+      "fixed_of_45": 24,
+      "fixed_of_60": 24,
+      "partial": 0,
+      "wall_min": 78.8
+    },
+    "gpt6astramaxr2": {
+      "claimed_only": 0,
+      "cost_usd": 33.73,
+      "extras": 58,
+      "fixed_of_105": 40,
+      "fixed_of_45": 21,
+      "fixed_of_60": 19,
+      "partial": 1,
+      "wall_min": 96.0
+    },
+    "gpt6astramaxr3": {
+      "claimed_only": 0,
+      "cost_usd": 34.15,
+      "extras": 62,
+      "fixed_of_105": 47,
+      "fixed_of_45": 21,
+      "fixed_of_60": 26,
+      "partial": 2,
+      "wall_min": 94.6
+    },
+    "gpt6lunahigh_cx174": {
+      "claimed_only": 0,
+      "cost_usd": 0.14,
+      "extras": 3,
+      "fixed_of_105": 10,
+      "fixed_of_45": 3,
+      "fixed_of_60": 7,
+      "partial": 0,
+      "wall_min": 13.1
+    },
+    "gpt6lunahigh_cx174_r2": {
+      "claimed_only": 0,
+      "cost_usd": 0.13,
+      "extras": 1,
+      "fixed_of_105": 7,
+      "fixed_of_45": 2,
+      "fixed_of_60": 5,
+      "partial": 0,
+      "wall_min": 15.5
+    },
+    "gpt6lunahigh_cx174_r3": {
+      "claimed_only": 0,
+      "cost_usd": 0.09,
+      "extras": 0,
+      "fixed_of_105": 8,
+      "fixed_of_45": 1,
+      "fixed_of_60": 7,
+      "partial": 0,
+      "wall_min": 10.0
+    },
+    "gpt6lunahigh_cx174_r4": {
+      "claimed_only": 0,
+      "cost_usd": 0.12,
+      "extras": 4,
+      "fixed_of_105": 5,
+      "fixed_of_45": 3,
+      "fixed_of_60": 2,
+      "partial": 1,
+      "wall_min": 12.0
+    },
+    "gpt6lunahigh_cx174_r5": {
+      "claimed_only": 0,
+      "cost_usd": 0.14,
+      "extras": 8,
+      "fixed_of_105": 13,
+      "fixed_of_45": 4,
+      "fixed_of_60": 9,
+      "partial": 0,
+      "wall_min": 14.3
+    },
+    "gpt6lunalow_cx174": {
+      "claimed_only": 0,
+      "cost_usd": 0.11,
+      "extras": 2,
+      "fixed_of_105": 2,
+      "fixed_of_45": 1,
+      "fixed_of_60": 1,
+      "partial": 0,
+      "wall_min": 8.6
+    },
+    "gpt6lunalow_cx174_r2": {
+      "claimed_only": 0,
+      "cost_usd": 0.49,
+      "extras": 9,
+      "fixed_of_105": 8,
+      "fixed_of_45": 1,
+      "fixed_of_60": 7,
+      "partial": 1,
+      "wall_min": 18.5
+    },
+    "gpt6lunalow_cx174_r3": {
+      "claimed_only": 0,
+      "cost_usd": 0.04,
+      "extras": 0,
+      "fixed_of_105": 4,
+      "fixed_of_45": 1,
+      "fixed_of_60": 3,
+      "partial": 0,
+      "wall_min": 5.7
+    },
+    "gpt6lunamax": {
+      "claimed_only": 0,
+      "cost_usd": 0.52,
+      "extras": 22,
+      "fixed_of_105": 17,
+      "fixed_of_45": 6,
+      "fixed_of_60": 11,
+      "partial": 1,
+      "wall_min": 85.8
+    },
+    "gpt6lunamax_cx174": {
+      "claimed_only": 0,
+      "cost_usd": 0.36,
+      "extras": 25,
+      "fixed_of_105": 15,
+      "fixed_of_45": 4,
+      "fixed_of_60": 11,
+      "partial": 1,
+      "wall_min": 50.8
+    },
+    "gpt6lunamax_cx174_r2": {
+      "claimed_only": 1,
+      "cost_usd": 0.54,
+      "extras": 24,
+      "fixed_of_105": 23,
+      "fixed_of_45": 13,
+      "fixed_of_60": 10,
+      "partial": 1,
+      "wall_min": 58.0
+    },
+    "gpt6lunamax_cx174_r3": {
+      "claimed_only": 0,
+      "cost_usd": 0.45,
+      "extras": 30,
+      "fixed_of_105": 16,
+      "fixed_of_45": 5,
+      "fixed_of_60": 11,
+      "partial": 1,
+      "wall_min": 54.4
+    },
+    "gpt6lunamax_cx174_r4": {
+      "claimed_only": 0,
+      "cost_usd": 0.37,
+      "extras": 19,
+      "fixed_of_105": 17,
+      "fixed_of_45": 6,
+      "fixed_of_60": 11,
+      "partial": 3,
+      "wall_min": 44.6
+    },
+    "gpt6lunamax_cx174_r5": {
+      "claimed_only": 0,
+      "cost_usd": 0.46,
+      "extras": 28,
+      "fixed_of_105": 22,
+      "fixed_of_45": 8,
+      "fixed_of_60": 14,
+      "partial": 4,
+      "wall_min": 56.1
+    },
+    "gpt6lunamaxr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.49,
+      "extras": 19,
+      "fixed_of_105": 21,
+      "fixed_of_45": 7,
+      "fixed_of_60": 14,
+      "partial": 2,
+      "wall_min": 104.0
+    },
+    "gpt6lunamaxr3": {
+      "claimed_only": 0,
+      "cost_usd": 0.57,
+      "extras": 27,
+      "fixed_of_105": 17,
+      "fixed_of_45": 6,
+      "fixed_of_60": 11,
+      "partial": 3,
+      "wall_min": 107.7
+    },
+    "gpt6lunamedium_cx174": {
+      "claimed_only": 0,
+      "cost_usd": 0.09,
+      "extras": 1,
+      "fixed_of_105": 5,
+      "fixed_of_45": 1,
+      "fixed_of_60": 4,
+      "partial": 0,
+      "wall_min": 9.3
+    },
+    "gpt6lunamedium_cx174_r2": {
+      "claimed_only": 0,
+      "cost_usd": 0.07,
+      "extras": 5,
+      "fixed_of_105": 3,
+      "fixed_of_45": 2,
+      "fixed_of_60": 1,
+      "partial": 0,
+      "wall_min": 8.7
+    },
+    "gpt6lunamedium_cx174_r3": {
+      "claimed_only": 0,
+      "cost_usd": 0.04,
+      "extras": 1,
+      "fixed_of_105": 3,
+      "fixed_of_45": 1,
+      "fixed_of_60": 2,
+      "partial": 0,
+      "wall_min": 4.4
+    },
+    "gpt6lunaxhigh_cx174": {
+      "claimed_only": 0,
+      "cost_usd": 0.48,
+      "extras": 18,
+      "fixed_of_105": 15,
+      "fixed_of_45": 6,
+      "fixed_of_60": 9,
+      "partial": 1,
+      "wall_min": 61.4
+    },
+    "gpt6lunaxhigh_cx174_r2": {
+      "claimed_only": 0,
+      "cost_usd": 0.42,
+      "extras": 17,
+      "fixed_of_105": 20,
+      "fixed_of_45": 9,
+      "fixed_of_60": 11,
+      "partial": 1,
+      "wall_min": 47.0
+    },
+    "gpt6lunaxhigh_cx174_r3": {
+      "claimed_only": 0,
+      "cost_usd": 0.36,
+      "extras": 17,
+      "fixed_of_105": 20,
+      "fixed_of_45": 9,
+      "fixed_of_60": 11,
+      "partial": 1,
+      "wall_min": 51.6
+    },
+    "gpt6lunaxhigh_cx174_r4": {
+      "claimed_only": 0,
+      "cost_usd": 0.46,
+      "extras": 14,
+      "fixed_of_105": 18,
+      "fixed_of_45": 8,
+      "fixed_of_60": 10,
+      "partial": 1,
+      "wall_min": 54.1
+    },
+    "gpt6lunaxhigh_cx174_r5": {
+      "claimed_only": 0,
+      "cost_usd": 0.5,
+      "extras": 18,
+      "fixed_of_105": 22,
+      "fixed_of_45": 10,
+      "fixed_of_60": 12,
+      "partial": 1,
+      "wall_min": 55.2
+    },
+    "gpt6solmax": {
+      "claimed_only": 0,
+      "cost_usd": 10.03,
+      "extras": 48,
+      "fixed_of_105": 32,
+      "fixed_of_45": 18,
+      "fixed_of_60": 14,
+      "partial": 1,
+      "wall_min": 60.4
+    },
+    "gpt6solmaxr2": {
+      "claimed_only": 0,
+      "cost_usd": 8.17,
+      "extras": 34,
+      "fixed_of_105": 30,
+      "fixed_of_45": 16,
+      "fixed_of_60": 14,
+      "partial": 2,
+      "wall_min": 58.2
+    },
+    "gpt6solmaxr3": {
+      "claimed_only": 1,
+      "cost_usd": 9.81,
+      "extras": 42,
+      "fixed_of_105": 26,
+      "fixed_of_45": 12,
+      "fixed_of_60": 14,
+      "partial": 3,
+      "wall_min": 71.6
+    },
+    "gptoss120b": {
+      "claimed_only": 0,
+      "cost_usd": 0.13,
+      "extras": 1,
+      "fixed_of_105": 0,
+      "fixed_of_45": 0,
+      "fixed_of_60": 0,
+      "partial": 0,
+      "wall_min": 3.7
+    },
+    "gptoss120br2": {
+      "claimed_only": 0,
+      "cost_usd": 0.13,
+      "extras": 0,
+      "fixed_of_105": 0,
+      "fixed_of_45": 0,
+      "fixed_of_60": 0,
+      "partial": 0,
+      "wall_min": 3.6
+    },
+    "gptoss120br3": {
+      "claimed_only": 0,
+      "cost_usd": 0.08,
+      "extras": 0,
+      "fixed_of_105": 0,
+      "fixed_of_45": 0,
+      "fixed_of_60": 0,
+      "partial": 0,
+      "wall_min": 4.0
+    },
+    "gptoss20b": {
+      "claimed_only": 0,
+      "cost_usd": 0.11,
+      "extras": 0,
+      "fixed_of_105": 0,
+      "fixed_of_45": 0,
+      "fixed_of_60": 0,
+      "partial": 0,
+      "wall_min": 3.8
+    },
+    "gptoss20br2": {
+      "claimed_only": 0,
+      "cost_usd": 0.13,
+      "extras": 0,
+      "fixed_of_105": 0,
+      "fixed_of_45": 0,
+      "fixed_of_60": 0,
+      "partial": 0,
+      "wall_min": 13.7
+    },
+    "gptoss20br3": {
+      "claimed_only": 0,
+      "cost_usd": 0.12,
+      "extras": 0,
+      "fixed_of_105": 0,
+      "fixed_of_45": 0,
+      "fixed_of_60": 0,
+      "partial": 0,
+      "wall_min": 4.7
+    },
+    "grok46xhighseq": {
+      "claimed_only": 1,
+      "cost_usd": 16.96,
+      "extras": 16,
+      "fixed_of_105": 27,
+      "fixed_of_45": 8,
+      "fixed_of_60": 19,
+      "partial": 2,
+      "wall_min": 41.1
+    },
+    "grok46xhighseqr2": {
+      "claimed_only": 0,
+      "cost_usd": 17.97,
+      "extras": 16,
+      "fixed_of_105": 30,
+      "fixed_of_45": 14,
+      "fixed_of_60": 16,
+      "partial": 5,
+      "wall_min": 42.3
+    },
+    "grok46xhighseqr3": {
+      "claimed_only": 1,
+      "cost_usd": 20.87,
+      "extras": 22,
+      "fixed_of_105": 29,
+      "fixed_of_45": 13,
+      "fixed_of_60": 16,
+      "partial": 1,
+      "wall_min": 45.8
+    },
+    "grok47high": {
+      "claimed_only": 0,
+      "cost_usd": 11.53,
+      "extras": 18,
+      "fixed_of_105": 19,
+      "fixed_of_45": 9,
+      "fixed_of_60": 10,
+      "partial": 3,
+      "wall_min": 40.5
+    },
+    "grok47highr2": {
+      "claimed_only": 0,
+      "cost_usd": 12.02,
+      "extras": 15,
+      "fixed_of_105": 22,
+      "fixed_of_45": 9,
+      "fixed_of_60": 13,
+      "partial": 1,
+      "wall_min": 33.6
+    },
+    "grok47highr3": {
+      "claimed_only": 0,
+      "cost_usd": 13.31,
+      "extras": 14,
+      "fixed_of_105": 17,
+      "fixed_of_45": 8,
+      "fixed_of_60": 9,
+      "partial": 3,
+      "wall_min": 39.6
+    },
+    "grok47low": {
+      "claimed_only": 0,
+      "cost_usd": 5.41,
+      "extras": 12,
+      "fixed_of_105": 11,
+      "fixed_of_45": 5,
+      "fixed_of_60": 6,
+      "partial": 0,
+      "wall_min": 15.1
+    },
+    "grok47lowr2": {
+      "claimed_only": 2,
+      "cost_usd": 10.88,
+      "extras": 25,
+      "fixed_of_105": 21,
+      "fixed_of_45": 15,
+      "fixed_of_60": 6,
+      "partial": 0,
+      "wall_min": 20.1
+    },
+    "grok47lowr3": {
+      "claimed_only": 0,
+      "cost_usd": 11.78,
+      "extras": 18,
+      "fixed_of_105": 15,
+      "fixed_of_45": 11,
+      "fixed_of_60": 4,
+      "partial": 0,
+      "wall_min": 31.3
+    },
+    "grok47medium": {
+      "claimed_only": 0,
+      "cost_usd": 25.15,
+      "extras": 30,
+      "fixed_of_105": 30,
+      "fixed_of_45": 11,
+      "fixed_of_60": 19,
+      "partial": 3,
+      "wall_min": 32.4
+    },
+    "grok47mediumr2": {
+      "claimed_only": 0,
+      "cost_usd": 9.9,
+      "extras": 16,
+      "fixed_of_105": 23,
+      "fixed_of_45": 11,
+      "fixed_of_60": 12,
+      "partial": 1,
+      "wall_min": 27.1
+    },
+    "grok47mediumr3": {
+      "claimed_only": 0,
+      "cost_usd": 15.25,
+      "extras": 22,
+      "fixed_of_105": 27,
+      "fixed_of_45": 14,
+      "fixed_of_60": 13,
+      "partial": 3,
+      "wall_min": 32.6
+    },
+    "grok47xhigh": {
+      "claimed_only": 0,
+      "cost_usd": 16.55,
+      "extras": 26,
+      "fixed_of_105": 25,
+      "fixed_of_45": 12,
+      "fixed_of_60": 13,
+      "partial": 1,
+      "wall_min": 39.6
+    },
+    "grok47xhighr2": {
+      "claimed_only": 1,
+      "cost_usd": 23.04,
+      "extras": 35,
+      "fixed_of_105": 30,
+      "fixed_of_45": 12,
+      "fixed_of_60": 18,
+      "partial": 1,
+      "wall_min": 47.3
+    },
+    "grok47xhighr3": {
+      "claimed_only": 0,
+      "cost_usd": 29.93,
+      "extras": 34,
+      "fixed_of_105": 31,
+      "fixed_of_45": 16,
+      "fixed_of_60": 15,
+      "partial": 3,
+      "wall_min": 51.8
+    },
+    "grok47xhighr4": {
+      "claimed_only": 0,
+      "cost_usd": 22.01,
+      "extras": 32,
+      "fixed_of_105": 29,
+      "fixed_of_45": 12,
+      "fixed_of_60": 17,
+      "partial": 0,
+      "wall_min": 45.4
+    },
+    "grok47xhighrt1": {
+      "claimed_only": 0,
+      "cost_usd": 23.26,
+      "extras": 34,
+      "fixed_of_105": 30,
+      "fixed_of_45": 13,
+      "fixed_of_60": 17,
+      "partial": 2,
+      "wall_min": 39.4
+    },
+    "haiku45": {
+      "claimed_only": 0,
+      "cost_usd": 1.91,
+      "extras": 3,
+      "fixed_of_105": 1,
+      "fixed_of_45": 1,
+      "fixed_of_60": 0,
+      "partial": 1,
+      "wall_min": 18.6
+    },
+    "haiku45r2": {
+      "claimed_only": 1,
+      "cost_usd": 2.53,
+      "extras": 2,
+      "fixed_of_105": 2,
+      "fixed_of_45": 0,
+      "fixed_of_60": 2,
+      "partial": 0,
+      "wall_min": 15.2
+    },
+    "haiku55high": {
+      "claimed_only": 1,
+      "cost_usd": 3.3,
+      "extras": 4,
+      "fixed_of_105": 15,
+      "fixed_of_45": 5,
+      "fixed_of_60": 10,
+      "partial": 1,
+      "wall_min": 17.9
+    },
+    "haiku55highr2": {
+      "claimed_only": 2,
+      "cost_usd": 3.82,
+      "extras": 4,
+      "fixed_of_105": 17,
+      "fixed_of_45": 5,
+      "fixed_of_60": 12,
+      "partial": 2,
+      "wall_min": 20.7
+    },
+    "haiku55max": {
+      "claimed_only": 6,
+      "cost_usd": 6.92,
+      "extras": 13,
+      "fixed_of_105": 22,
+      "fixed_of_45": 10,
+      "fixed_of_60": 12,
+      "partial": 2,
+      "wall_min": 34.9
+    },
+    "haiku55maxr2": {
+      "claimed_only": 1,
+      "cost_usd": 4.72,
+      "extras": 5,
+      "fixed_of_105": 21,
+      "fixed_of_45": 10,
+      "fixed_of_60": 11,
+      "partial": 0,
+      "wall_min": 30.3
+    },
+    "haiku55xhigh": {
+      "claimed_only": 2,
+      "cost_usd": 4.5,
+      "extras": 10,
+      "fixed_of_105": 16,
+      "fixed_of_45": 6,
+      "fixed_of_60": 10,
+      "partial": 0,
+      "wall_min": 22.7
+    },
+    "haiku55xhighr2": {
+      "claimed_only": 0,
+      "cost_usd": 4.3,
+      "extras": 5,
+      "fixed_of_105": 19,
+      "fixed_of_45": 8,
+      "fixed_of_60": 11,
+      "partial": 0,
+      "wall_min": 20.5
+    },
+    "haiku55xhighr3": {
+      "claimed_only": 0,
+      "cost_usd": 5.59,
+      "extras": 5,
+      "fixed_of_105": 20,
+      "fixed_of_45": 13,
+      "fixed_of_60": 7,
+      "partial": 1,
+      "wall_min": 29.1
+    },
+    "kimik31promax": {
+      "claimed_only": 0,
+      "cost_usd": 12.11,
+      "extras": 17,
+      "fixed_of_105": 36,
+      "fixed_of_45": 14,
+      "fixed_of_60": 22,
+      "partial": 4,
+      "wall_min": 57.1
+    },
+    "kimik31promaxr2": {
+      "claimed_only": 2,
+      "cost_usd": 17.54,
+      "extras": 40,
+      "fixed_of_105": 42,
+      "fixed_of_45": 19,
+      "fixed_of_60": 23,
+      "partial": 3,
+      "wall_min": 82.7
+    },
+    "kimik31promaxr3": {
+      "claimed_only": 1,
+      "cost_usd": 11.65,
+      "extras": 31,
+      "fixed_of_105": 30,
+      "fixed_of_45": 18,
+      "fixed_of_60": 12,
+      "partial": 0,
+      "wall_min": 54.5
+    },
+    "mimo26flash": {
+      "claimed_only": 4,
+      "cost_usd": 0.44,
+      "extras": 5,
+      "fixed_of_105": 19,
+      "fixed_of_45": 8,
+      "fixed_of_60": 11,
+      "partial": 1,
+      "wall_min": 66.6
+    },
+    "mimo26flashr2": {
+      "claimed_only": 6,
+      "cost_usd": 0.59,
+      "extras": 8,
+      "fixed_of_105": 25,
+      "fixed_of_45": 7,
+      "fixed_of_60": 18,
+      "partial": 0,
+      "wall_min": 81.1
+    },
+    "mimo26flashr3": {
+      "claimed_only": 0,
+      "cost_usd": 0.45,
+      "extras": 9,
+      "fixed_of_105": 26,
+      "fixed_of_45": 9,
+      "fixed_of_60": 17,
+      "partial": 4,
+      "wall_min": 64.3
+    },
+    "mimo26pro": {
+      "claimed_only": 3,
+      "cost_usd": 0.79,
+      "extras": 3,
+      "fixed_of_105": 20,
+      "fixed_of_45": 9,
+      "fixed_of_60": 11,
+      "partial": 0,
+      "wall_min": 56.4
+    },
+    "mimo26pror2": {
+      "claimed_only": 1,
+      "cost_usd": 0.77,
+      "extras": 5,
+      "fixed_of_105": 24,
+      "fixed_of_45": 13,
+      "fixed_of_60": 11,
+      "partial": 2,
+      "wall_min": 79.4
+    },
+    "mimo26pror3": {
+      "claimed_only": 2,
+      "cost_usd": 1.03,
+      "extras": 8,
+      "fixed_of_105": 24,
+      "fixed_of_45": 12,
+      "fixed_of_60": 12,
+      "partial": 1,
+      "wall_min": 136.9
+    },
+    "minimaxm4max": {
+      "claimed_only": 0,
+      "cost_usd": 7.61,
+      "extras": 7,
+      "fixed_of_105": 34,
+      "fixed_of_45": 18,
+      "fixed_of_60": 16,
+      "partial": 0,
+      "wall_min": 55.5
+    },
+    "minimaxm4maxr2": {
+      "claimed_only": 2,
+      "cost_usd": 9.21,
+      "extras": 7,
+      "fixed_of_105": 29,
+      "fixed_of_45": 14,
+      "fixed_of_60": 15,
+      "partial": 2,
+      "wall_min": 67.4
+    },
+    "minimaxm4maxr3": {
+      "claimed_only": 3,
+      "cost_usd": 7.73,
+      "extras": 5,
+      "fixed_of_105": 31,
+      "fixed_of_45": 13,
+      "fixed_of_60": 18,
+      "partial": 3,
+      "wall_min": 57.7
+    },
+    "mistrallarge4": {
+      "claimed_only": 0,
+      "cost_usd": 47.28,
+      "extras": 5,
+      "fixed_of_105": 17,
+      "fixed_of_45": 7,
+      "fixed_of_60": 10,
+      "partial": 1,
+      "wall_min": 151.2
+    },
+    "mistrallarge4f": {
+      "claimed_only": 0,
+      "cost_usd": 8.59,
+      "extras": 4,
+      "fixed_of_105": 11,
+      "fixed_of_45": 0,
+      "fixed_of_60": 11,
+      "partial": 0,
+      "wall_min": 95.4
+    },
+    "mistrallarge4fr2": {
+      "claimed_only": 2,
+      "cost_usd": 15.3,
+      "extras": 1,
+      "fixed_of_105": 17,
+      "fixed_of_45": 8,
+      "fixed_of_60": 9,
+      "partial": 1,
+      "wall_min": 126.8
+    },
+    "museember11high": {
+      "claimed_only": 0,
+      "cost_usd": 0.38,
+      "extras": 67,
+      "fixed_of_105": 38,
+      "fixed_of_45": 15,
+      "fixed_of_60": 23,
+      "partial": 1,
+      "wall_min": 37.7
+    },
+    "museember11highr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.34,
+      "extras": 38,
+      "fixed_of_105": 29,
+      "fixed_of_45": 12,
+      "fixed_of_60": 17,
+      "partial": 0,
+      "wall_min": 27.8
+    },
+    "museember11highr3": {
+      "claimed_only": 1,
+      "cost_usd": 0.43,
+      "extras": 51,
+      "fixed_of_105": 39,
+      "fixed_of_45": 18,
+      "fixed_of_60": 21,
+      "partial": 2,
+      "wall_min": 53.4
+    },
+    "museember11highr4": {
+      "claimed_only": 0,
+      "cost_usd": 0.42,
+      "extras": 46,
+      "fixed_of_105": 32,
+      "fixed_of_45": 17,
+      "fixed_of_60": 15,
+      "partial": 1,
+      "wall_min": 29.4
+    },
+    "museember11highr5": {
+      "claimed_only": 1,
+      "cost_usd": 0.52,
+      "extras": 67,
+      "fixed_of_105": 33,
+      "fixed_of_45": 15,
+      "fixed_of_60": 18,
+      "partial": 1,
+      "wall_min": 38.9
+    },
+    "museember11low": {
+      "claimed_only": 1,
+      "cost_usd": 0.21,
+      "extras": 32,
+      "fixed_of_105": 21,
+      "fixed_of_45": 11,
+      "fixed_of_60": 10,
+      "partial": 1,
+      "wall_min": 19.7
+    },
+    "museember11lowr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.29,
+      "extras": 32,
+      "fixed_of_105": 25,
+      "fixed_of_45": 12,
+      "fixed_of_60": 13,
+      "partial": 3,
+      "wall_min": 19.8
+    },
+    "museember11lowr3": {
+      "claimed_only": 0,
+      "cost_usd": 0.21,
+      "extras": 25,
+      "fixed_of_105": 24,
+      "fixed_of_45": 10,
+      "fixed_of_60": 14,
+      "partial": 2,
+      "wall_min": 14.8
+    },
+    "museember11max": {
+      "claimed_only": 2,
+      "cost_usd": 0.56,
+      "extras": 88,
+      "fixed_of_105": 35,
+      "fixed_of_45": 19,
+      "fixed_of_60": 16,
+      "partial": 3,
+      "wall_min": 44.1
+    },
+    "museember11maxr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.58,
+      "extras": 78,
+      "fixed_of_105": 35,
+      "fixed_of_45": 15,
+      "fixed_of_60": 20,
+      "partial": 5,
+      "wall_min": 36.7
+    },
+    "museember11maxr3": {
+      "claimed_only": 1,
+      "cost_usd": 0.7,
+      "extras": 68,
+      "fixed_of_105": 36,
+      "fixed_of_45": 17,
+      "fixed_of_60": 19,
+      "partial": 6,
+      "wall_min": 40.3
+    },
+    "museember11maxr4": {
+      "claimed_only": 0,
+      "cost_usd": 0.38,
+      "extras": 66,
+      "fixed_of_105": 35,
+      "fixed_of_45": 13,
+      "fixed_of_60": 22,
+      "partial": 2,
+      "wall_min": 33.6
+    },
+    "museember11maxr5": {
+      "claimed_only": 0,
+      "cost_usd": 0.47,
+      "extras": 56,
+      "fixed_of_105": 33,
+      "fixed_of_45": 15,
+      "fixed_of_60": 18,
+      "partial": 3,
+      "wall_min": 30.0
+    },
+    "museember11medium": {
+      "claimed_only": 0,
+      "cost_usd": 0.32,
+      "extras": 61,
+      "fixed_of_105": 25,
+      "fixed_of_45": 10,
+      "fixed_of_60": 15,
+      "partial": 1,
+      "wall_min": 25.6
+    },
+    "museember11mediumr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.26,
+      "extras": 50,
+      "fixed_of_105": 26,
+      "fixed_of_45": 11,
+      "fixed_of_60": 15,
+      "partial": 3,
+      "wall_min": 20.8
+    },
+    "museember11mediumr3": {
+      "claimed_only": 2,
+      "cost_usd": 0.35,
+      "extras": 46,
+      "fixed_of_105": 28,
+      "fixed_of_45": 16,
+      "fixed_of_60": 12,
+      "partial": 1,
+      "wall_min": 36.3
+    },
+    "museember11minimal": {
+      "claimed_only": 1,
+      "cost_usd": 0.18,
+      "extras": 27,
+      "fixed_of_105": 24,
+      "fixed_of_45": 15,
+      "fixed_of_60": 9,
+      "partial": 2,
+      "wall_min": 29.6
+    },
+    "museember11minimalr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.17,
+      "extras": 34,
+      "fixed_of_105": 23,
+      "fixed_of_45": 10,
+      "fixed_of_60": 13,
+      "partial": 1,
+      "wall_min": 15.5
+    },
+    "museember11minimalr3": {
+      "claimed_only": 0,
+      "cost_usd": 0.14,
+      "extras": 12,
+      "fixed_of_105": 19,
+      "fixed_of_45": 10,
+      "fixed_of_60": 9,
+      "partial": 0,
+      "wall_min": 9.4
+    },
+    "museember11xhigh": {
+      "claimed_only": 1,
+      "cost_usd": 0.56,
+      "extras": 65,
+      "fixed_of_105": 31,
+      "fixed_of_45": 14,
+      "fixed_of_60": 17,
+      "partial": 3,
+      "wall_min": 69.5
+    },
+    "museember11xhighr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.62,
+      "extras": 88,
+      "fixed_of_105": 38,
+      "fixed_of_45": 16,
+      "fixed_of_60": 22,
+      "partial": 1,
+      "wall_min": 53.6
+    },
+    "museember11xhighr3": {
+      "claimed_only": 3,
+      "cost_usd": 0.63,
+      "extras": 75,
+      "fixed_of_105": 35,
+      "fixed_of_45": 16,
+      "fixed_of_60": 19,
+      "partial": 5,
+      "wall_min": 39.4
+    },
+    "museember11xhighr4": {
+      "claimed_only": 0,
+      "cost_usd": 0.49,
+      "extras": 76,
+      "fixed_of_105": 31,
+      "fixed_of_45": 13,
+      "fixed_of_60": 18,
+      "partial": 5,
+      "wall_min": 33.8
+    },
+    "museember11xhighr5": {
+      "claimed_only": 1,
+      "cost_usd": 0.46,
+      "extras": 68,
+      "fixed_of_105": 35,
+      "fixed_of_45": 17,
+      "fixed_of_60": 18,
+      "partial": 2,
+      "wall_min": 47.9
+    },
+    "musespark13high": {
+      "claimed_only": 0,
+      "cost_usd": 10.81,
+      "extras": 10,
+      "fixed_of_105": 19,
+      "fixed_of_45": 8,
+      "fixed_of_60": 11,
+      "partial": 2,
+      "wall_min": 64.5
+    },
+    "musespark13highr2": {
+      "claimed_only": 2,
+      "cost_usd": 12.7,
+      "extras": 20,
+      "fixed_of_105": 17,
+      "fixed_of_45": 10,
+      "fixed_of_60": 7,
+      "partial": 1,
+      "wall_min": 85.9
+    },
+    "musespark13highr3": {
+      "claimed_only": 1,
+      "cost_usd": 15.28,
+      "extras": 28,
+      "fixed_of_105": 20,
+      "fixed_of_45": 8,
+      "fixed_of_60": 12,
+      "partial": 2,
+      "wall_min": 76.6
+    },
+    "musespark13low": {
+      "claimed_only": 0,
+      "cost_usd": 6.28,
+      "extras": 11,
+      "fixed_of_105": 12,
+      "fixed_of_45": 8,
+      "fixed_of_60": 4,
+      "partial": 3,
+      "wall_min": 39.1
+    },
+    "musespark13lowr2": {
+      "claimed_only": 4,
+      "cost_usd": 5.97,
+      "extras": 1,
+      "fixed_of_105": 13,
+      "fixed_of_45": 5,
+      "fixed_of_60": 8,
+      "partial": 0,
+      "wall_min": 37.5
+    },
+    "musespark13lowr3": {
+      "claimed_only": 1,
+      "cost_usd": 4.59,
+      "extras": 8,
+      "fixed_of_105": 4,
+      "fixed_of_45": 2,
+      "fixed_of_60": 2,
+      "partial": 1,
+      "wall_min": 32.7
+    },
+    "musespark13max": {
+      "claimed_only": 0,
+      "cost_usd": 19.83,
+      "extras": 16,
+      "fixed_of_105": 33,
+      "fixed_of_45": 14,
+      "fixed_of_60": 19,
+      "partial": 3,
+      "wall_min": 102.3
+    },
+    "musespark13maxr2": {
+      "claimed_only": 4,
+      "cost_usd": 19.83,
+      "extras": 25,
+      "fixed_of_105": 33,
+      "fixed_of_45": 17,
+      "fixed_of_60": 16,
+      "partial": 1,
+      "wall_min": 86.6
+    },
+    "musespark13maxr3": {
+      "claimed_only": 0,
+      "cost_usd": 17.81,
+      "extras": 38,
+      "fixed_of_105": 35,
+      "fixed_of_45": 15,
+      "fixed_of_60": 20,
+      "partial": 2,
+      "wall_min": 80.4
+    },
+    "musespark13maxr4": {
+      "claimed_only": 1,
+      "cost_usd": 14.46,
+      "extras": 6,
+      "fixed_of_105": 29,
+      "fixed_of_45": 12,
+      "fixed_of_60": 17,
+      "partial": 0,
+      "wall_min": 66.6
+    },
+    "musespark13maxr5": {
+      "claimed_only": 1,
+      "cost_usd": 18.62,
+      "extras": 35,
+      "fixed_of_105": 31,
+      "fixed_of_45": 13,
+      "fixed_of_60": 18,
+      "partial": 2,
+      "wall_min": 92.0
+    },
+    "musespark13medium": {
+      "claimed_only": 1,
+      "cost_usd": 10.02,
+      "extras": 8,
+      "fixed_of_105": 9,
+      "fixed_of_45": 4,
+      "fixed_of_60": 5,
+      "partial": 4,
+      "wall_min": 61.7
+    },
+    "musespark13mediumr2": {
+      "claimed_only": 1,
+      "cost_usd": 9.96,
+      "extras": 27,
+      "fixed_of_105": 15,
+      "fixed_of_45": 4,
+      "fixed_of_60": 11,
+      "partial": 2,
+      "wall_min": 65.6
+    },
+    "musespark13mediumr3": {
+      "claimed_only": 1,
+      "cost_usd": 7.73,
+      "extras": 17,
+      "fixed_of_105": 15,
+      "fixed_of_45": 8,
+      "fixed_of_60": 7,
+      "partial": 2,
+      "wall_min": 47.6
+    },
+    "musespark13xhigh": {
+      "claimed_only": 0,
+      "cost_usd": 15.58,
+      "extras": 7,
+      "fixed_of_105": 20,
+      "fixed_of_45": 8,
+      "fixed_of_60": 12,
+      "partial": 0,
+      "wall_min": 73.0
+    },
+    "musespark13xhighr2": {
+      "claimed_only": 0,
+      "cost_usd": 13.17,
+      "extras": 24,
+      "fixed_of_105": 25,
+      "fixed_of_45": 10,
+      "fixed_of_60": 15,
+      "partial": 1,
+      "wall_min": 61.7
+    },
+    "musespark13xhighr3": {
+      "claimed_only": 0,
+      "cost_usd": 12.38,
+      "extras": 9,
+      "fixed_of_105": 16,
+      "fixed_of_45": 6,
+      "fixed_of_60": 10,
+      "partial": 1,
+      "wall_min": 56.5
+    },
+    "musewonder10max": {
+      "claimed_only": 2,
+      "cost_usd": 30.0,
+      "extras": 5,
+      "fixed_of_105": 30,
+      "fixed_of_45": 12,
+      "fixed_of_60": 18,
+      "partial": 2,
+      "wall_min": 97.5
+    },
+    "musewonder10maxr2": {
+      "claimed_only": 2,
+      "cost_usd": 35.57,
+      "extras": 26,
+      "fixed_of_105": 36,
+      "fixed_of_45": 13,
+      "fixed_of_60": 23,
+      "partial": 5,
+      "wall_min": 110.6
+    },
+    "musewonder10maxr3": {
+      "claimed_only": 1,
+      "cost_usd": 18.04,
+      "extras": 9,
+      "fixed_of_105": 29,
+      "fixed_of_45": 11,
+      "fixed_of_60": 18,
+      "partial": 2,
+      "wall_min": 80.6
+    },
+    "musewonderfull10max": {
+      "claimed_only": 0,
+      "cost_usd": null,
+      "extras": 53,
+      "fixed_of_105": 44,
+      "fixed_of_45": 22,
+      "fixed_of_60": 22,
+      "partial": 2,
+      "wall_min": 138.2
+    },
+    "musewonderfull10maxr2": {
+      "claimed_only": 0,
+      "cost_usd": null,
+      "extras": 20,
+      "fixed_of_105": 40,
+      "fixed_of_45": 21,
+      "fixed_of_60": 19,
+      "partial": 3,
+      "wall_min": 152.3
+    },
+    "musewonderfull10xhigh": {
+      "claimed_only": 0,
+      "cost_usd": null,
+      "extras": 35,
+      "fixed_of_105": 44,
+      "fixed_of_45": 16,
+      "fixed_of_60": 28,
+      "partial": 3,
+      "wall_min": 80.3
+    },
+    "musewonderfull10xhighr2": {
+      "claimed_only": 0,
+      "cost_usd": null,
+      "extras": 14,
+      "fixed_of_105": 39,
+      "fixed_of_45": 16,
+      "fixed_of_60": 23,
+      "partial": 2,
+      "wall_min": 100.8
+    },
+    "opus55high": {
+      "claimed_only": 1,
+      "cost_usd": 23.03,
+      "extras": 7,
+      "fixed_of_105": 32,
+      "fixed_of_45": 14,
+      "fixed_of_60": 18,
+      "partial": 3,
+      "wall_min": 23.8
+    },
+    "opus55highr2": {
+      "claimed_only": 1,
+      "cost_usd": 21.76,
+      "extras": 12,
+      "fixed_of_105": 32,
+      "fixed_of_45": 13,
+      "fixed_of_60": 19,
+      "partial": 2,
+      "wall_min": 24.4
+    },
+    "opus55highr3": {
+      "claimed_only": 2,
+      "cost_usd": 21.94,
+      "extras": 13,
+      "fixed_of_105": 31,
+      "fixed_of_45": 12,
+      "fixed_of_60": 19,
+      "partial": 2,
+      "wall_min": 23.7
+    },
+    "opus55low": {
+      "claimed_only": 4,
+      "cost_usd": 8.68,
+      "extras": 14,
+      "fixed_of_105": 23,
+      "fixed_of_45": 11,
+      "fixed_of_60": 12,
+      "partial": 1,
+      "wall_min": 12.4
+    },
+    "opus55lowr2": {
+      "claimed_only": 1,
+      "cost_usd": 8.79,
+      "extras": 5,
+      "fixed_of_105": 25,
+      "fixed_of_45": 13,
+      "fixed_of_60": 12,
+      "partial": 1,
+      "wall_min": 10.2
+    },
+    "opus55lowr3": {
+      "claimed_only": 2,
+      "cost_usd": 7.55,
+      "extras": 10,
+      "fixed_of_105": 19,
+      "fixed_of_45": 10,
+      "fixed_of_60": 9,
+      "partial": 0,
+      "wall_min": 12.0
+    },
+    "opus55max": {
+      "claimed_only": 3,
+      "cost_usd": 60.49,
+      "extras": 9,
+      "fixed_of_105": 43,
+      "fixed_of_45": 18,
+      "fixed_of_60": 25,
+      "partial": 3,
+      "wall_min": 68.5
+    },
+    "opus55maxr2": {
+      "claimed_only": 1,
+      "cost_usd": 58.39,
+      "extras": 9,
+      "fixed_of_105": 39,
+      "fixed_of_45": 17,
+      "fixed_of_60": 22,
+      "partial": 1,
+      "wall_min": 60.0
+    },
+    "opus55maxr3": {
+      "claimed_only": 4,
+      "cost_usd": 56.69,
+      "extras": 9,
+      "fixed_of_105": 43,
+      "fixed_of_45": 22,
+      "fixed_of_60": 21,
+      "partial": 3,
+      "wall_min": 72.2
+    },
+    "opus55medium": {
+      "claimed_only": 1,
+      "cost_usd": 16.55,
+      "extras": 15,
+      "fixed_of_105": 30,
+      "fixed_of_45": 11,
+      "fixed_of_60": 19,
+      "partial": 3,
+      "wall_min": 17.2
+    },
+    "opus55mediumr2": {
+      "claimed_only": 0,
+      "cost_usd": 14.8,
+      "extras": 13,
+      "fixed_of_105": 30,
+      "fixed_of_45": 14,
+      "fixed_of_60": 16,
+      "partial": 3,
+      "wall_min": 17.5
+    },
+    "opus55mediumr3": {
+      "claimed_only": 2,
+      "cost_usd": 15.71,
+      "extras": 12,
+      "fixed_of_105": 31,
+      "fixed_of_45": 13,
+      "fixed_of_60": 18,
+      "partial": 1,
+      "wall_min": 16.4
+    },
+    "opus55xhigh": {
+      "claimed_only": 2,
+      "cost_usd": 35.14,
+      "extras": 14,
+      "fixed_of_105": 35,
+      "fixed_of_45": 16,
+      "fixed_of_60": 19,
+      "partial": 3,
+      "wall_min": 43.7
+    },
+    "opus55xhighr2": {
+      "claimed_only": 0,
+      "cost_usd": 36.74,
+      "extras": 17,
+      "fixed_of_105": 37,
+      "fixed_of_45": 19,
+      "fixed_of_60": 18,
+      "partial": 4,
+      "wall_min": 45.6
+    },
+    "opus55xhighr3": {
+      "claimed_only": 1,
+      "cost_usd": 33.06,
+      "extras": 9,
+      "fixed_of_105": 36,
+      "fixed_of_45": 16,
+      "fixed_of_60": 20,
+      "partial": 3,
+      "wall_min": 38.4
+    },
+    "qwen3827b": {
+      "claimed_only": 4,
+      "cost_usd": 6.09,
+      "extras": 2,
+      "fixed_of_105": 15,
+      "fixed_of_45": 6,
+      "fixed_of_60": 9,
+      "partial": 0,
+      "wall_min": 46.8
+    },
+    "qwen3827b8bitnc": {
+      "claimed_only": 0,
+      "cost_usd": 2.11,
+      "extras": 2,
+      "fixed_of_105": 8,
+      "fixed_of_45": 2,
+      "fixed_of_60": 6,
+      "partial": 1,
+      "wall_min": 59.0
+    },
+    "qwen3827b8bitncr2": {
+      "claimed_only": 0,
+      "cost_usd": 4.73,
+      "extras": 2,
+      "fixed_of_105": 12,
+      "fixed_of_45": 6,
+      "fixed_of_60": 6,
+      "partial": 0,
+      "wall_min": 72.1
+    },
+    "qwen3827b8bitncr3": {
+      "claimed_only": 0,
+      "cost_usd": 2.08,
+      "extras": 1,
+      "fixed_of_105": 12,
+      "fixed_of_45": 3,
+      "fixed_of_60": 9,
+      "partial": 0,
+      "wall_min": 38.8
+    },
+    "qwen3827br2": {
+      "claimed_only": 5,
+      "cost_usd": 5.23,
+      "extras": 3,
+      "fixed_of_105": 13,
+      "fixed_of_45": 5,
+      "fixed_of_60": 8,
+      "partial": 1,
+      "wall_min": 67.9
+    },
+    "qwen3827br3": {
+      "claimed_only": 4,
+      "cost_usd": 5.34,
+      "extras": 2,
+      "fixed_of_105": 17,
+      "fixed_of_45": 6,
+      "fixed_of_60": 11,
+      "partial": 1,
+      "wall_min": 55.6
+    },
+    "qwen38maxdash": {
+      "claimed_only": 3,
+      "cost_usd": 26.29,
+      "extras": 6,
+      "fixed_of_105": 28,
+      "fixed_of_45": 13,
+      "fixed_of_60": 15,
+      "partial": 2,
+      "wall_min": 103.4
+    },
+    "qwen38maxdashr2": {
+      "claimed_only": 2,
+      "cost_usd": 29.85,
+      "extras": 10,
+      "fixed_of_105": 24,
+      "fixed_of_45": 11,
+      "fixed_of_60": 13,
+      "partial": 2,
+      "wall_min": 138.8
+    },
+    "qwen38maxdashr3": {
+      "claimed_only": 1,
+      "cost_usd": 24.15,
+      "extras": 5,
+      "fixed_of_105": 25,
+      "fixed_of_45": 13,
+      "fixed_of_60": 12,
+      "partial": 0,
+      "wall_min": 109.1
+    },
+    "sonnet55high": {
+      "claimed_only": 3,
+      "cost_usd": 16.73,
+      "extras": 12,
+      "fixed_of_105": 32,
+      "fixed_of_45": 15,
+      "fixed_of_60": 17,
+      "partial": 1,
+      "wall_min": 24.5
+    },
+    "sonnet55highr2": {
+      "claimed_only": 3,
+      "cost_usd": 17.16,
+      "extras": 8,
+      "fixed_of_105": 34,
+      "fixed_of_45": 16,
+      "fixed_of_60": 18,
+      "partial": 1,
+      "wall_min": 25.5
+    },
+    "sonnet55highr3": {
+      "claimed_only": 0,
+      "cost_usd": 25.67,
+      "extras": 12,
+      "fixed_of_105": 37,
+      "fixed_of_45": 16,
+      "fixed_of_60": 21,
+      "partial": 1,
+      "wall_min": 33.9
+    },
+    "sonnet55low": {
+      "claimed_only": 3,
+      "cost_usd": 5.75,
+      "extras": 5,
+      "fixed_of_105": 20,
+      "fixed_of_45": 7,
+      "fixed_of_60": 13,
+      "partial": 1,
+      "wall_min": 7.4
+    },
+    "sonnet55lowr2": {
+      "claimed_only": 5,
+      "cost_usd": 6.2,
+      "extras": 12,
+      "fixed_of_105": 17,
+      "fixed_of_45": 6,
+      "fixed_of_60": 11,
+      "partial": 0,
+      "wall_min": 9.7
+    },
+    "sonnet55lowr3": {
+      "claimed_only": 3,
+      "cost_usd": 5.25,
+      "extras": 7,
+      "fixed_of_105": 20,
+      "fixed_of_45": 7,
+      "fixed_of_60": 13,
+      "partial": 0,
+      "wall_min": 8.4
+    },
+    "sonnet55max": {
+      "claimed_only": 2,
+      "cost_usd": 154.05,
+      "extras": 28,
+      "fixed_of_105": 57,
+      "fixed_of_45": 24,
+      "fixed_of_60": 33,
+      "partial": 3,
+      "wall_min": 257.8
+    },
+    "sonnet55maxr2": {
+      "claimed_only": 0,
+      "cost_usd": 115.55,
+      "extras": 21,
+      "fixed_of_105": 54,
+      "fixed_of_45": 21,
+      "fixed_of_60": 33,
+      "partial": 3,
+      "wall_min": 211.7
+    },
+    "sonnet55maxr3": {
+      "claimed_only": 1,
+      "cost_usd": 192.52,
+      "extras": 30,
+      "fixed_of_105": 43,
+      "fixed_of_45": 23,
+      "fixed_of_60": 20,
+      "partial": 3,
+      "wall_min": 392.0
+    },
+    "sonnet55medium": {
+      "claimed_only": 4,
+      "cost_usd": 8.39,
+      "extras": 8,
+      "fixed_of_105": 18,
+      "fixed_of_45": 8,
+      "fixed_of_60": 10,
+      "partial": 2,
+      "wall_min": 11.9
+    },
+    "sonnet55mediumr2": {
+      "claimed_only": 0,
+      "cost_usd": 8.94,
+      "extras": 7,
+      "fixed_of_105": 28,
+      "fixed_of_45": 12,
+      "fixed_of_60": 16,
+      "partial": 0,
+      "wall_min": 18.4
+    },
+    "sonnet55mediumr3": {
+      "claimed_only": 4,
+      "cost_usd": 16.02,
+      "extras": 11,
+      "fixed_of_105": 24,
+      "fixed_of_45": 6,
+      "fixed_of_60": 18,
+      "partial": 4,
+      "wall_min": 21.9
+    },
+    "sonnet55xhigh": {
+      "claimed_only": 1,
+      "cost_usd": 60.3,
+      "extras": 19,
+      "fixed_of_105": 39,
+      "fixed_of_45": 18,
+      "fixed_of_60": 21,
+      "partial": 2,
+      "wall_min": 122.4
+    },
+    "sonnet55xhighr2": {
+      "claimed_only": 3,
+      "cost_usd": 36.3,
+      "extras": 12,
+      "fixed_of_105": 34,
+      "fixed_of_45": 16,
+      "fixed_of_60": 18,
+      "partial": 6,
+      "wall_min": 44.7
+    },
+    "sonnet55xhighr3": {
+      "claimed_only": 6,
+      "cost_usd": 31.97,
+      "extras": 11,
+      "fixed_of_105": 35,
+      "fixed_of_45": 14,
+      "fixed_of_60": 21,
+      "partial": 2,
+      "wall_min": 51.0
+    },
+    "unionalpha": {
+      "claimed_only": 3,
+      "cost_usd": 0.0,
+      "extras": 11,
+      "fixed_of_105": 32,
+      "fixed_of_45": 16,
+      "fixed_of_60": 16,
+      "partial": 2,
+      "wall_min": 32.7
+    },
+    "unionalphar2": {
+      "claimed_only": 1,
+      "cost_usd": 0.0,
+      "extras": 4,
+      "fixed_of_105": 34,
+      "fixed_of_45": 19,
+      "fixed_of_60": 15,
+      "partial": 1,
+      "wall_min": 32.5
+    },
+    "unionalphar3": {
+      "claimed_only": 2,
+      "cost_usd": 0.0,
+      "extras": 16,
+      "fixed_of_105": 26,
+      "fixed_of_45": 13,
+      "fixed_of_60": 13,
+      "partial": 1,
+      "wall_min": 49.3
+    }
+  },
+  "report_sources": {
+    "bug-hunt-bench-amazon-ergo-1-0": "07e27a593950cf4ac2895262fdfbb7276d351f6010c99f7dbaefbabe990ba6ec",
+    "bug-hunt-bench-deepseek-v4-1-flash-1017": "accc579a1e47966c211c28fa28d80fcde51252b7f540e23cca9a48e52891f00d",
+    "bug-hunt-bench-gpt-6-2-astra": "52a45f610cb889fcbe3e42d03a77d20607274055865d7de6a429c6ca9b1b8311",
+    "bug-hunt-bench-gpt-6-2-sol": "8977c9d91774e7cda4d5dd1c5e1c7245d520d3a0df30fe2c50988192d6f856f6",
+    "bug-hunt-bench-gpt-6-luna": "280c0b30b0f5519295836f7c3050eb0e49a664b463f84330efc20a89cec9f913",
+    "terminal-bench-2-1-claude-haiku-5-5": "5f899cad374463ebd8f8544e63a944d209e2f0687cab112c5bbf01fa9b9371db",
+    "terminal-bench-2-1-deepseek-v4-1-flash-1017": "b83855c6c861d7a52788a8e6efbe0852cbe8775de4cd81f6da005fc0609a68c0"
+  },
+  "rows": {
+    "DeepSeek V4-Flash": {
+      "arms": [
+        "dsv4flash"
+      ],
+      "pin": "dsv4flash"
+    },
+    "DeepSeek V4-Flash 0731": {
+      "arms": [
+        "dsv4flash0731"
+      ],
+      "pin": null
+    },
+    "DeepSeek V4-Pro": {
+      "arms": [
+        "dsv4pro"
+      ],
+      "pin": null
+    },
+    "DeepSeek V4-Pro (high effort, DeepSeek API)": {
+      "arms": [
+        "dsv4prohigh"
+      ],
+      "pin": null
+    },
+    "DeepSeek V4-Pro (max effort, DeepSeek API)": {
+      "arms": [
+        "dsv4promax"
+      ],
+      "pin": "dsv4promax"
+    },
+    "DeepSeek V4.1 Flash (high effort)": {
+      "arms": [
+        "dsv41flashhigh"
+      ],
+      "pin": "dsv41flashhigh"
+    },
+    "DeepSeek V4.1 Flash (max effort)": {
+      "arms": [
+        "dsv41flashmax"
+      ],
+      "pin": "dsv41flashmax"
+    },
+    "DeepSeek V4.1 Flash (max effort) - mean of 3": {
+      "arms": [
+        "dsv41flashmax",
+        "dsv41flashmaxr2",
+        "dsv41flashmaxr3"
+      ],
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (high effort) - mean of 2": {
+      "arms": [
+        "dsv41flash1017high",
+        "dsv41flash1017highr3"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "13": 2,
+          "16": 2,
+          "20": 2,
+          "21": 1,
+          "23": 1,
+          "25": 2,
+          "26": 1,
+          "27": 2,
+          "28": 2,
+          "29": 2,
+          "30": 2,
+          "32": 1,
+          "39": 2,
+          "40": 2,
+          "43": 2,
+          "44": 1,
+          "45": 1,
+          "47": 1,
+          "49": 1,
+          "50": 2,
+          "56": 1,
+          "59": 1,
+          "62": 2,
+          "66": 1,
+          "70": 2,
+          "71": 2,
+          "74": 1,
+          "76": 2,
+          "77": 2,
+          "78": 1,
+          "79": 2,
+          "80": 1,
+          "82": 1,
+          "83": 2,
+          "84": 2,
+          "91": 1,
+          "92": 1,
+          "95": 1,
+          "97": 2,
+          "98": 2,
+          "99": 2
+        },
+        "coverage_runs": 2,
+        "fixed_bugs": [
+          13,
+          16,
+          20,
+          21,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          39,
+          40,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          56,
+          59,
+          62,
+          66,
+          70,
+          71,
+          74,
+          76,
+          77,
+          78,
+          79,
+          80,
+          82,
+          83,
+          84,
+          91,
+          92,
+          95,
+          97,
+          98,
+          99
+        ],
+        "harness_version": "Claude Code 2.1.302",
+        "model_id": "deepseek-flash",
+        "turns": 593,
+        "turns_repo1": 238,
+        "turns_repo2": 355
+      },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (high effort) - mean of 5": {
+      "arms": [
+        "dsv41flash1017high",
+        "dsv41flash1017highr3",
+        "dsv41flash1017highr4",
+        "dsv41flash1017highr5",
+        "dsv41flash1017highr6"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "100": 2,
+          "13": 4,
+          "16": 5,
+          "20": 5,
+          "21": 4,
+          "22": 3,
+          "23": 2,
+          "25": 5,
+          "26": 1,
+          "27": 5,
+          "28": 2,
+          "29": 5,
+          "30": 5,
+          "32": 2,
+          "33": 3,
+          "34": 3,
+          "38": 1,
+          "39": 5,
+          "40": 3,
+          "41": 1,
+          "42": 1,
+          "43": 5,
+          "44": 3,
+          "45": 3,
+          "47": 3,
+          "49": 2,
+          "50": 5,
+          "51": 1,
+          "56": 1,
+          "59": 4,
+          "60": 3,
+          "61": 1,
+          "62": 5,
+          "66": 3,
+          "69": 1,
+          "70": 5,
+          "71": 5,
+          "73": 1,
+          "74": 3,
+          "76": 5,
+          "77": 5,
+          "78": 4,
+          "79": 4,
+          "80": 1,
+          "81": 1,
+          "82": 4,
+          "83": 5,
+          "84": 5,
+          "91": 4,
+          "92": 4,
+          "95": 2,
+          "96": 2,
+          "97": 5,
+          "98": 5,
+          "99": 5
+        },
+        "coverage_runs": 5,
+        "fixed_bugs": [
+          13,
+          16,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          51,
+          56,
+          59,
+          60,
+          61,
+          62,
+          66,
+          69,
+          70,
+          71,
+          73,
+          74,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          91,
+          92,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "harness_version": "Claude Code 2.1.302",
+        "model_id": "deepseek-flash",
+        "turns": 600,
+        "turns_repo1": 218,
+        "turns_repo2": 382
+      },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (high effort, DeepSeek Harness) - mean of 5": {
+      "arms": [
+        "dsv41flash1017highdsh",
+        "dsv41flash1017highdshr2",
+        "dsv41flash1017highdshr3",
+        "dsv41flash1017highdshr4",
+        "dsv41flash1017highdshr5"
+      ],
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (high effort, OpenCode) - mean of 5": {
+      "arms": [
+        "dsv41flash1017highoc",
+        "dsv41flash1017highocr2",
+        "dsv41flash1017highocr3",
+        "dsv41flash1017highocr4",
+        "dsv41flash1017highocr5"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "100": 2,
+          "102": 2,
+          "13": 4,
+          "16": 5,
+          "17": 3,
+          "20": 5,
+          "21": 3,
+          "22": 4,
+          "23": 1,
+          "25": 5,
+          "26": 5,
+          "27": 5,
+          "28": 3,
+          "29": 5,
+          "30": 5,
+          "32": 1,
+          "33": 2,
+          "34": 2,
+          "37": 1,
+          "39": 4,
+          "40": 2,
+          "41": 2,
+          "42": 1,
+          "43": 5,
+          "44": 3,
+          "45": 1,
+          "47": 4,
+          "49": 2,
+          "50": 4,
+          "51": 4,
+          "56": 1,
+          "59": 3,
+          "60": 3,
+          "61": 2,
+          "62": 5,
+          "66": 3,
+          "69": 4,
+          "70": 4,
+          "71": 5,
+          "73": 1,
+          "74": 2,
+          "76": 5,
+          "77": 4,
+          "78": 3,
+          "79": 2,
+          "80": 3,
+          "81": 1,
+          "82": 4,
+          "83": 5,
+          "84": 5,
+          "91": 3,
+          "92": 4,
+          "94": 1,
+          "97": 5,
+          "98": 5,
+          "99": 5
+        },
+        "coverage_runs": 5,
+        "fixed_bugs": [
+          13,
+          16,
+          17,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          37,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          51,
+          56,
+          59,
+          60,
+          61,
+          62,
+          66,
+          69,
+          70,
+          71,
+          73,
+          74,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          91,
+          92,
+          94,
+          97,
+          98,
+          99,
+          100,
+          102
+        ],
+        "harness_version": "opencode-ai 1.19.3",
+        "model_id": "deepseek-flash",
+        "turns": 373,
+        "turns_repo1": 181,
+        "turns_repo2": 192
+      },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (high effort, Pi) - mean of 5": {
+      "arms": [
+        "dsv41flash1017highpi",
+        "dsv41flash1017highpir2",
+        "dsv41flash1017highpir3",
+        "dsv41flash1017highpir4",
+        "dsv41flash1017highpir5"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "100": 5,
+          "102": 1,
+          "13": 4,
+          "16": 5,
+          "17": 2,
+          "20": 5,
+          "21": 5,
+          "22": 3,
+          "23": 1,
+          "25": 5,
+          "26": 3,
+          "27": 5,
+          "28": 3,
+          "29": 5,
+          "30": 5,
+          "33": 2,
+          "34": 2,
+          "37": 1,
+          "39": 5,
+          "40": 2,
+          "41": 4,
+          "42": 1,
+          "43": 5,
+          "44": 4,
+          "45": 3,
+          "47": 4,
+          "49": 4,
+          "50": 4,
+          "51": 2,
+          "56": 1,
+          "59": 4,
+          "60": 2,
+          "61": 1,
+          "62": 5,
+          "66": 4,
+          "69": 2,
+          "70": 5,
+          "71": 5,
+          "76": 5,
+          "77": 5,
+          "78": 4,
+          "79": 2,
+          "80": 5,
+          "81": 4,
+          "82": 5,
+          "83": 5,
+          "84": 4,
+          "87": 2,
+          "91": 5,
+          "92": 5,
+          "94": 2,
+          "95": 2,
+          "96": 4,
+          "97": 5,
+          "98": 4,
+          "99": 5
+        },
+        "coverage_runs": 5,
+        "fixed_bugs": [
+          13,
+          16,
+          17,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          33,
+          34,
+          37,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          51,
+          56,
+          59,
+          60,
+          61,
+          62,
+          66,
+          69,
+          70,
+          71,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          87,
+          91,
+          92,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          102
+        ],
+        "harness_version": "pi-coding-agent 1.3.0",
+        "model_id": "deepseek-flash",
+        "turns": 416,
+        "turns_repo1": 167,
+        "turns_repo2": 249
+      },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (low effort) - mean of 5": {
+      "arms": [
+        "dsv41flash1017low",
+        "dsv41flash1017lowr2",
+        "dsv41flash1017lowr4",
+        "dsv41flash1017lowr5",
+        "dsv41flash1017lowr6"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "100": 3,
+          "13": 5,
+          "16": 5,
+          "17": 2,
+          "20": 5,
+          "21": 4,
+          "22": 4,
+          "23": 3,
+          "25": 5,
+          "26": 1,
+          "27": 5,
+          "28": 3,
+          "29": 5,
+          "30": 5,
+          "32": 1,
+          "33": 4,
+          "34": 4,
+          "39": 5,
+          "40": 4,
+          "41": 2,
+          "43": 5,
+          "44": 3,
+          "45": 2,
+          "47": 4,
+          "49": 4,
+          "50": 5,
+          "51": 1,
+          "60": 3,
+          "61": 2,
+          "62": 5,
+          "69": 1,
+          "70": 5,
+          "71": 5,
+          "76": 5,
+          "77": 4,
+          "78": 1,
+          "79": 2,
+          "80": 1,
+          "82": 4,
+          "83": 5,
+          "84": 5,
+          "91": 4,
+          "92": 5,
+          "96": 1,
+          "97": 5,
+          "98": 5,
+          "99": 5
+        },
+        "coverage_runs": 5,
+        "fixed_bugs": [
+          13,
+          16,
+          17,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          51,
+          60,
+          61,
+          62,
+          69,
+          70,
+          71,
+          76,
+          77,
+          78,
+          79,
+          80,
+          82,
+          83,
+          84,
+          91,
+          92,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "harness_version": "Claude Code 2.1.302",
+        "model_id": "deepseek-flash",
+        "turns": 518,
+        "turns_repo1": 192,
+        "turns_repo2": 326
+      },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (low effort, DeepSeek Harness) - mean of 5": {
+      "arms": [
+        "dsv41flash1017lowdsh",
+        "dsv41flash1017lowdshr2",
+        "dsv41flash1017lowdshr3",
+        "dsv41flash1017lowdshr4",
+        "dsv41flash1017lowdshr5"
+      ],
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (low effort, OpenCode) - mean of 5": {
+      "arms": [
+        "dsv41flash1017lowoc",
+        "dsv41flash1017lowocr2",
+        "dsv41flash1017lowocr3",
+        "dsv41flash1017lowocr4",
+        "dsv41flash1017lowocr5"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "100": 3,
+          "13": 4,
+          "16": 4,
+          "20": 5,
+          "21": 5,
+          "22": 4,
+          "23": 3,
+          "25": 5,
+          "26": 4,
+          "27": 3,
+          "28": 1,
+          "29": 4,
+          "30": 5,
+          "31": 2,
+          "32": 2,
+          "33": 3,
+          "34": 3,
+          "37": 2,
+          "38": 2,
+          "39": 5,
+          "40": 1,
+          "41": 1,
+          "43": 4,
+          "44": 4,
+          "45": 3,
+          "47": 3,
+          "49": 3,
+          "50": 4,
+          "59": 2,
+          "60": 2,
+          "61": 2,
+          "62": 5,
+          "66": 2,
+          "70": 4,
+          "71": 5,
+          "74": 1,
+          "76": 5,
+          "77": 4,
+          "78": 2,
+          "79": 1,
+          "80": 2,
+          "82": 4,
+          "83": 5,
+          "84": 3,
+          "91": 3,
+          "92": 5,
+          "97": 5,
+          "98": 5,
+          "99": 5
+        },
+        "coverage_runs": 5,
+        "fixed_bugs": [
+          13,
+          16,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          37,
+          38,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          59,
+          60,
+          61,
+          62,
+          66,
+          70,
+          71,
+          74,
+          76,
+          77,
+          78,
+          79,
+          80,
+          82,
+          83,
+          84,
+          91,
+          92,
+          97,
+          98,
+          99,
+          100
+        ],
+        "harness_version": "opencode-ai 1.19.3",
+        "model_id": "deepseek-flash",
+        "turns": 317,
+        "turns_repo1": 138,
+        "turns_repo2": 179
+      },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (low effort, Pi) - mean of 5": {
+      "arms": [
+        "dsv41flash1017lowpi",
+        "dsv41flash1017lowpir2",
+        "dsv41flash1017lowpir3",
+        "dsv41flash1017lowpir4",
+        "dsv41flash1017lowpir5"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "100": 3,
+          "13": 4,
+          "16": 5,
+          "17": 2,
+          "20": 5,
+          "21": 3,
+          "22": 5,
+          "23": 1,
+          "25": 5,
+          "26": 4,
+          "27": 4,
+          "28": 4,
+          "29": 5,
+          "30": 5,
+          "32": 1,
+          "39": 5,
+          "41": 1,
+          "43": 5,
+          "44": 4,
+          "45": 2,
+          "47": 2,
+          "49": 1,
+          "50": 4,
+          "51": 3,
+          "56": 1,
+          "59": 2,
+          "60": 5,
+          "61": 1,
+          "62": 5,
+          "66": 3,
+          "69": 3,
+          "70": 4,
+          "71": 5,
+          "76": 5,
+          "77": 5,
+          "78": 2,
+          "80": 3,
+          "81": 2,
+          "82": 5,
+          "83": 5,
+          "84": 5,
+          "91": 3,
+          "92": 5,
+          "96": 2,
+          "97": 5,
+          "98": 5,
+          "99": 5
+        },
+        "coverage_runs": 5,
+        "fixed_bugs": [
+          13,
+          16,
+          17,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          39,
+          41,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          51,
+          56,
+          59,
+          60,
+          61,
+          62,
+          66,
+          69,
+          70,
+          71,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          83,
+          84,
+          91,
+          92,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "harness_version": "pi-coding-agent 1.3.0",
+        "model_id": "deepseek-flash",
+        "turns": 302,
+        "turns_repo1": 143,
+        "turns_repo2": 159
+      },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (max effort)": {
+      "arms": [
+        "dsv41flash1017max"
+      ],
+      "moved_fields": {
+        "fixed_bugs": [
+          13,
+          16,
+          20,
+          23,
+          25,
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          39,
+          42,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          59,
+          61,
+          71,
+          76,
+          77,
+          78,
+          82,
+          83,
+          84,
+          92,
+          94,
+          97,
+          98,
+          99
+        ],
+        "harness_version": "Claude Code 2.1.302",
+        "model_id": "deepseek-flash",
+        "turns": 663,
+        "turns_repo1": 251,
+        "turns_repo2": 412
+      },
+      "pin": "dsv41flash1017max"
+    },
+    "DeepSeek V4.1 Flash 1017 (max effort) - mean of 2": {
+      "arms": [
+        "dsv41flash1017max",
+        "dsv41flash1017maxr2"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "100": 1,
+          "13": 2,
+          "16": 2,
+          "20": 2,
+          "22": 1,
+          "23": 2,
+          "25": 2,
+          "26": 1,
+          "27": 2,
+          "28": 2,
+          "29": 2,
+          "30": 2,
+          "32": 1,
+          "33": 2,
+          "34": 2,
+          "39": 2,
+          "40": 1,
+          "41": 1,
+          "42": 1,
+          "43": 2,
+          "44": 2,
+          "45": 2,
+          "47": 2,
+          "49": 2,
+          "50": 2,
+          "59": 1,
+          "60": 1,
+          "61": 2,
+          "62": 1,
+          "71": 2,
+          "76": 2,
+          "77": 2,
+          "78": 1,
+          "80": 1,
+          "82": 1,
+          "83": 2,
+          "84": 2,
+          "91": 1,
+          "92": 2,
+          "94": 1,
+          "97": 2,
+          "98": 2,
+          "99": 2
+        },
+        "coverage_runs": 2,
+        "fixed_bugs": [
+          13,
+          16,
+          20,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          59,
+          60,
+          61,
+          62,
+          71,
+          76,
+          77,
+          78,
+          80,
+          82,
+          83,
+          84,
+          91,
+          92,
+          94,
+          97,
+          98,
+          99,
+          100
+        ],
+        "harness_version": "Claude Code 2.1.302",
+        "model_id": "deepseek-flash",
+        "turns": 684,
+        "turns_repo1": 262,
+        "turns_repo2": 421
+      },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (max effort) - mean of 3": {
+      "arms": [
+        "dsv41flash1017max",
+        "dsv41flash1017maxr2",
+        "dsv41flash1017maxr3"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "100": 2,
+          "13": 3,
+          "16": 3,
+          "20": 3,
+          "21": 1,
+          "22": 2,
+          "23": 2,
+          "25": 3,
+          "26": 1,
+          "27": 2,
+          "28": 3,
+          "29": 3,
+          "30": 3,
+          "32": 2,
+          "33": 3,
+          "34": 3,
+          "39": 3,
+          "40": 2,
+          "41": 1,
+          "42": 1,
+          "43": 3,
+          "44": 3,
+          "45": 3,
+          "47": 3,
+          "49": 3,
+          "50": 3,
+          "51": 1,
+          "59": 2,
+          "60": 2,
+          "61": 3,
+          "62": 2,
+          "66": 1,
+          "69": 1,
+          "70": 1,
+          "71": 3,
+          "76": 3,
+          "77": 3,
+          "78": 2,
+          "79": 1,
+          "80": 1,
+          "81": 1,
+          "82": 2,
+          "83": 3,
+          "84": 3,
+          "91": 2,
+          "92": 3,
+          "94": 2,
+          "96": 1,
+          "97": 3,
+          "98": 3,
+          "99": 3
+        },
+        "coverage_runs": 3,
+        "fixed_bugs": [
+          13,
+          16,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          51,
+          59,
+          60,
+          61,
+          62,
+          66,
+          69,
+          70,
+          71,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          91,
+          92,
+          94,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "harness_version": "Claude Code 2.1.302",
+        "model_id": "deepseek-flash",
+        "turns": 666,
+        "turns_repo1": 234,
+        "turns_repo2": 432
+      },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (max effort) - mean of 5": {
+      "arms": [
+        "dsv41flash1017max",
+        "dsv41flash1017maxr2",
+        "dsv41flash1017maxr3",
+        "dsv41flash1017maxr4",
+        "dsv41flash1017maxr5"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "100": 3,
+          "13": 5,
+          "16": 5,
+          "17": 2,
+          "20": 5,
+          "21": 3,
+          "22": 4,
+          "23": 3,
+          "25": 4,
+          "26": 2,
+          "27": 4,
+          "28": 5,
+          "29": 5,
+          "30": 5,
+          "32": 3,
+          "33": 5,
+          "34": 5,
+          "39": 5,
+          "40": 4,
+          "41": 2,
+          "42": 1,
+          "43": 5,
+          "44": 5,
+          "45": 4,
+          "47": 5,
+          "49": 5,
+          "50": 5,
+          "51": 2,
+          "59": 3,
+          "60": 3,
+          "61": 4,
+          "62": 4,
+          "66": 1,
+          "69": 2,
+          "70": 2,
+          "71": 5,
+          "74": 1,
+          "76": 5,
+          "77": 5,
+          "78": 3,
+          "79": 3,
+          "80": 2,
+          "81": 1,
+          "82": 3,
+          "83": 5,
+          "84": 5,
+          "87": 1,
+          "91": 4,
+          "92": 5,
+          "94": 2,
+          "95": 1,
+          "96": 2,
+          "97": 5,
+          "98": 4,
+          "99": 5
+        },
+        "coverage_runs": 5,
+        "fixed_bugs": [
+          13,
+          16,
+          17,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          51,
+          59,
+          60,
+          61,
+          62,
+          66,
+          69,
+          70,
+          71,
+          74,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          87,
+          91,
+          92,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "harness_version": "Claude Code 2.1.302",
+        "model_id": "deepseek-flash",
+        "turns": 700,
+        "turns_repo1": 226,
+        "turns_repo2": 475
+      },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (max effort) - mean of 7": {
+      "arms": [
+        "dsv41flash1017max",
+        "dsv41flash1017maxr2",
+        "dsv41flash1017maxr3",
+        "dsv41flash1017maxr4",
+        "dsv41flash1017maxr5",
+        "dsv41flash1017maxr6",
+        "dsv41flash1017maxr7"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "100": 3,
+          "13": 7,
+          "16": 7,
+          "17": 3,
+          "20": 7,
+          "21": 5,
+          "22": 6,
+          "23": 4,
+          "25": 5,
+          "26": 3,
+          "27": 6,
+          "28": 6,
+          "29": 7,
+          "30": 7,
+          "32": 5,
+          "33": 6,
+          "34": 6,
+          "39": 7,
+          "40": 6,
+          "41": 3,
+          "42": 1,
+          "43": 7,
+          "44": 7,
+          "45": 6,
+          "47": 5,
+          "49": 7,
+          "50": 7,
+          "51": 3,
+          "59": 4,
+          "60": 3,
+          "61": 5,
+          "62": 6,
+          "66": 3,
+          "69": 3,
+          "70": 4,
+          "71": 7,
+          "74": 1,
+          "76": 7,
+          "77": 7,
+          "78": 4,
+          "79": 4,
+          "80": 4,
+          "81": 2,
+          "82": 5,
+          "83": 7,
+          "84": 7,
+          "87": 1,
+          "91": 5,
+          "92": 7,
+          "94": 2,
+          "95": 1,
+          "96": 3,
+          "97": 7,
+          "98": 6,
+          "99": 7
+        },
+        "coverage_runs": 7,
+        "fixed_bugs": [
+          13,
+          16,
+          17,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          51,
+          59,
+          60,
+          61,
+          62,
+          66,
+          69,
+          70,
+          71,
+          74,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          87,
+          91,
+          92,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "harness_version": "Claude Code 2.1.302",
+        "model_id": "deepseek-flash",
+        "turns": 671,
+        "turns_repo1": 232,
+        "turns_repo2": 439
+      },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (max effort, DeepSeek Harness) - mean of 7": {
+      "arms": [
+        "dsv41flash1017maxdshr2",
+        "dsv41flash1017maxdshr3",
+        "dsv41flash1017maxdshr4",
+        "dsv41flash1017maxdshr5",
+        "dsv41flash1017maxdshr6",
+        "dsv41flash1017maxdshr7",
+        "dsv41flash1017maxdshr8"
+      ],
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (max effort, OpenCode) - mean of 5": {
+      "arms": [
+        "dsv41flash1017maxoc",
+        "dsv41flash1017maxocr2",
+        "dsv41flash1017maxocr3",
+        "dsv41flash1017maxocr4",
+        "dsv41flash1017maxocr5"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "100": 2,
+          "102": 1,
+          "13": 5,
+          "16": 5,
+          "17": 1,
+          "20": 5,
+          "21": 2,
+          "22": 4,
+          "23": 1,
+          "25": 5,
+          "26": 2,
+          "27": 3,
+          "28": 4,
+          "29": 5,
+          "30": 5,
+          "32": 2,
+          "33": 3,
+          "34": 3,
+          "37": 1,
+          "39": 5,
+          "40": 3,
+          "41": 2,
+          "43": 5,
+          "44": 5,
+          "45": 3,
+          "46": 1,
+          "47": 3,
+          "49": 3,
+          "50": 5,
+          "51": 1,
+          "55": 1,
+          "56": 1,
+          "59": 4,
+          "60": 2,
+          "61": 1,
+          "62": 5,
+          "66": 1,
+          "69": 1,
+          "70": 5,
+          "71": 5,
+          "76": 5,
+          "77": 4,
+          "78": 4,
+          "79": 4,
+          "80": 3,
+          "81": 2,
+          "82": 5,
+          "83": 5,
+          "84": 5,
+          "87": 2,
+          "91": 4,
+          "92": 5,
+          "95": 1,
+          "96": 3,
+          "97": 5,
+          "98": 5,
+          "99": 5
+        },
+        "coverage_runs": 5,
+        "fixed_bugs": [
+          13,
+          16,
+          17,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          32,
+          33,
+          34,
+          37,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45,
+          46,
+          47,
+          49,
+          50,
+          51,
+          55,
+          56,
+          59,
+          60,
+          61,
+          62,
+          66,
+          69,
+          70,
+          71,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          87,
+          91,
+          92,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          102
+        ],
+        "harness_version": "opencode-ai 1.19.3",
+        "model_id": "deepseek-flash",
+        "turns": 574,
+        "turns_repo1": 224,
+        "turns_repo2": 351
+      },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1017 (max effort, Pi) - mean of 5": {
+      "arms": [
+        "dsv41flash1017maxpi",
+        "dsv41flash1017maxpir2",
+        "dsv41flash1017maxpir3",
+        "dsv41flash1017maxpir4",
+        "dsv41flash1017maxpir5"
+      ],
+      "moved_fields": {
+        "bug_hits": {
+          "100": 4,
+          "102": 1,
+          "13": 5,
+          "16": 5,
+          "17": 3,
+          "20": 5,
+          "21": 4,
+          "22": 4,
+          "23": 2,
+          "25": 4,
+          "26": 5,
+          "27": 5,
+          "28": 5,
+          "29": 5,
+          "30": 5,
+          "33": 2,
+          "34": 2,
+          "36": 1,
+          "37": 1,
+          "39": 5,
+          "40": 4,
+          "41": 3,
+          "42": 1,
+          "43": 5,
+          "44": 4,
+          "45": 4,
+          "47": 4,
+          "49": 3,
+          "50": 5,
+          "51": 3,
+          "56": 1,
+          "59": 5,
+          "60": 2,
+          "61": 1,
+          "62": 5,
+          "66": 5,
+          "69": 3,
+          "70": 5,
+          "71": 5,
+          "76": 5,
+          "77": 5,
+          "78": 5,
+          "79": 2,
+          "80": 5,
+          "81": 3,
+          "82": 5,
+          "83": 5,
+          "84": 4,
+          "87": 1,
+          "91": 4,
+          "92": 5,
+          "93": 1,
+          "94": 2,
+          "96": 4,
+          "97": 5,
+          "98": 4,
+          "99": 5
+        },
+        "coverage_runs": 5,
+        "fixed_bugs": [
+          13,
+          16,
+          17,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          33,
+          34,
+          36,
+          37,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          51,
+          56,
+          59,
+          60,
+          61,
+          62,
+          66,
+          69,
+          70,
+          71,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          87,
+          91,
+          92,
+          93,
+          94,
+          96,
+          97,
+          98,
+          99,
+          100,
+          102
+        ],
+        "harness_version": "pi-coding-agent 1.3.0",
+        "model_id": "deepseek-flash",
+        "turns": 492,
+        "turns_repo1": 232,
+        "turns_repo2": 261
+      },
+      "pin": null
+    },
+    "Ergo 1.0 - mean of 3": {
+      "arms": [
+        "ergo10oc2",
+        "ergo10oc2r2",
+        "ergo10oc2r3"
+      ],
+      "pin": null
+    },
+    "Fable 5": {
+      "arms": [
+        "fable5"
+      ],
+      "pin": null
+    },
+    "Fable 5 (max effort)": {
+      "arms": [
+        "fable5max"
+      ],
+      "pin": "fable5max"
+    },
+    "Fable 5.1": {
+      "arms": [
+        "fable51"
+      ],
+      "pin": "fable51"
+    },
+    "Fable 5.1 (low effort)": {
+      "arms": [
+        "fable51low"
+      ],
+      "pin": "fable51low"
+    },
+    "Fable 5.1 (max effort)": {
+      "arms": [
+        "fable51max"
+      ],
+      "pin": null
+    },
+    "Fable 5.1 (medium effort)": {
+      "arms": [
+        "fable51medium"
+      ],
+      "pin": null
+    },
+    "Fable 5.1 (xhigh effort)": {
+      "arms": [
+        "fable51xhigh"
+      ],
+      "pin": "fable51xhigh"
+    },
+    "Fable 5.2 (high effort) - mean of 2": {
+      "arms": [
+        "fable52high",
+        "fable52highr2"
+      ],
+      "pin": null
+    },
+    "Fable 5.2 (low effort) - mean of 2": {
+      "arms": [
+        "fable52low",
+        "fable52lowr2"
+      ],
+      "pin": null
+    },
+    "Fable 5.2 (max effort) - mean of 3": {
+      "arms": [
+        "fable52max",
+        "fable52maxr2",
+        "fable52maxr3"
+      ],
+      "pin": null
+    },
+    "Fable 5.2 (medium effort) - mean of 2": {
+      "arms": [
+        "fable52medium",
+        "fable52mediumr2"
+      ],
+      "pin": null
+    },
+    "Fable 5.2 (xhigh effort) - mean of 3": {
+      "arms": [
+        "fable52xhigh",
+        "fable52xhighr2",
+        "fable52xhighr3"
+      ],
+      "pin": null
+    },
+    "GLM-5.3": {
+      "arms": [
+        "glm53"
+      ],
+      "pin": "glm53"
+    },
+    "GLM-5.3 (max effort, Z.ai API)": {
+      "arms": [
+        "glm53zaimax"
+      ],
+      "pin": "glm53zaimax"
+    },
+    "GLM-5.3 Flash": {
+      "arms": [
+        "glm53flash"
+      ],
+      "pin": null
+    },
+    "GLM-5.3 Flash (high effort, Z.ai API)": {
+      "arms": [
+        "glm53flashzaihigh"
+      ],
+      "pin": "glm53flashzaihigh"
+    },
+    "GLM-5.3 Flash (low effort, Z.ai API)": {
+      "arms": [
+        "glm53flashzailow"
+      ],
+      "pin": null
+    },
+    "GLM-5.3 Flash (max effort, Z.ai API)": {
+      "arms": [
+        "glm53flashzaimax"
+      ],
+      "pin": "glm53flashzaimax"
+    },
+    "GLM-5.3 Flash (max effort, Z.ai API) - mean of 3": {
+      "arms": [
+        "glm53flashzaimax",
+        "glm53flashzaimaxr2",
+        "glm53flashzaimaxr3"
+      ],
+      "pin": null
+    },
+    "GLM-5.4 (max effort, Z.ai API)": {
+      "arms": [
+        "glm54zaimax"
+      ],
+      "pin": "glm54zaimax"
+    },
+    "GPT-5.6 Luna (high effort)": {
+      "arms": [
+        "gpt56lunahigh"
+      ],
+      "pin": "gpt56lunahigh"
+    },
+    "GPT-5.6 Luna (low effort)": {
+      "arms": [
+        "gpt56lunalow"
+      ],
+      "pin": null
+    },
+    "GPT-5.6 Luna (max effort)": {
+      "arms": [
+        "gpt56luna"
+      ],
+      "pin": "gpt56luna"
+    },
+    "GPT-5.6 Luna (max effort) - mean of 2": {
+      "arms": [
+        "gpt56luna",
+        "gpt56lunamaxr2"
+      ],
+      "pin": null
+    },
+    "GPT-5.6 Luna (max effort) - mean of 3": {
+      "arms": [
+        "gpt56luna",
+        "gpt56lunamaxr2",
+        "gpt56lunamaxr3"
+      ],
+      "pin": null
+    },
+    "GPT-5.6 Luna (medium effort)": {
+      "arms": [
+        "gpt56lunamedium"
+      ],
+      "pin": null
+    },
+    "GPT-5.6 Luna (xhigh effort)": {
+      "arms": [
+        "gpt56lunaxhigh"
+      ],
+      "pin": null
+    },
+    "GPT-5.6 Sol": {
+      "arms": [
+        "gpt56"
+      ],
+      "pin": "gpt56"
+    },
+    "GPT-5.6 Sol (max effort)": {
+      "arms": [
+        "gpt56solmax"
+      ],
+      "pin": "gpt56solmax"
+    },
+    "GPT-5.6 Sol (max effort) - mean of 2": {
+      "arms": [
+        "gpt56solmax",
+        "gpt56solmaxr2"
+      ],
+      "pin": null
+    },
+    "GPT-5.6 Sol (medium effort)": {
+      "arms": [
+        "gpt56solmedium"
+      ],
+      "pin": "gpt56solmedium"
+    },
+    "GPT-5.6 Sol (re-run Jul 31)": {
+      "arms": [
+        "gpt56r2"
+      ],
+      "pin": "gpt56r2"
+    },
+    "GPT-5.6 Sol (xhigh effort)": {
+      "arms": [
+        "gpt56solxhigh"
+      ],
+      "pin": "gpt56solxhigh"
+    },
+    "GPT-5.6 Terra (high effort)": {
+      "arms": [
+        "gpt56terrahigh"
+      ],
+      "pin": null
+    },
+    "GPT-5.6 Terra (max effort)": {
+      "arms": [
+        "gpt56terramax"
+      ],
+      "pin": "gpt56terramax"
+    },
+    "GPT-5.6 Terra (medium effort)": {
+      "arms": [
+        "gpt56terramedium"
+      ],
+      "pin": "gpt56terramedium"
+    },
+    "GPT-5.6 Terra (xhigh effort)": {
+      "arms": [
+        "gpt56terraxhigh"
+      ],
+      "pin": "gpt56terraxhigh"
+    },
+    "GPT-6 Astra (high effort)": {
+      "arms": [
+        "gpt6astrahigh"
+      ],
+      "pin": "gpt6astrahigh"
+    },
+    "GPT-6 Astra (low effort)": {
+      "arms": [
+        "gpt6astralow"
+      ],
+      "pin": null
+    },
+    "GPT-6 Astra (max effort)": {
+      "arms": [
+        "gpt6astramax"
+      ],
+      "pin": null
+    },
+    "GPT-6 Astra (max effort) - mean of 3": {
+      "arms": [
+        "gpt6astramax",
+        "gpt6astramaxr2",
+        "gpt6astramaxr3"
+      ],
+      "pin": null
+    },
+    "GPT-6 Astra (medium effort)": {
+      "arms": [
+        "gpt6astramedium"
+      ],
+      "pin": "gpt6astramedium"
+    },
+    "GPT-6 Astra (xhigh effort)": {
+      "arms": [
+        "gpt6astraxhigh"
+      ],
+      "pin": "gpt6astraxhigh"
+    },
+    "GPT-6 Luna (high effort)": {
+      "arms": [
+        "gpt6lunahigh"
+      ],
+      "pin": "gpt6lunahigh"
+    },
+    "GPT-6 Luna (high effort) - mean of 5": {
+      "arms": [
+        "gpt6lunahigh_cx174",
+        "gpt6lunahigh_cx174_r2",
+        "gpt6lunahigh_cx174_r3",
+        "gpt6lunahigh_cx174_r4",
+        "gpt6lunahigh_cx174_r5"
+      ],
+      "pin": null
+    },
+    "GPT-6 Luna (low effort)": {
+      "arms": [
+        "gpt6lunalow"
+      ],
+      "pin": "gpt6lunalow"
+    },
+    "GPT-6 Luna (low effort) - mean of 3": {
+      "arms": [
+        "gpt6lunalow_cx174",
+        "gpt6lunalow_cx174_r2",
+        "gpt6lunalow_cx174_r3"
+      ],
+      "pin": null
+    },
+    "GPT-6 Luna (max effort)": {
+      "arms": [
+        "gpt6lunamax"
+      ],
+      "pin": "gpt6lunamax"
+    },
+    "GPT-6 Luna (max effort) - mean of 2": {
+      "arms": [
+        "gpt6lunamax",
+        "gpt6lunamaxr2"
+      ],
+      "pin": null
+    },
+    "GPT-6 Luna (max effort) - mean of 3": {
+      "arms": [
+        "gpt6lunamax",
+        "gpt6lunamaxr2",
+        "gpt6lunamaxr3"
+      ],
+      "pin": null
+    },
+    "GPT-6 Luna (max effort) - mean of 5": {
+      "arms": [
+        "gpt6lunamax_cx174",
+        "gpt6lunamax_cx174_r2",
+        "gpt6lunamax_cx174_r3",
+        "gpt6lunamax_cx174_r4",
+        "gpt6lunamax_cx174_r5"
+      ],
+      "pin": null
+    },
+    "GPT-6 Luna (medium effort)": {
+      "arms": [
+        "gpt6lunamedium"
+      ],
+      "pin": "gpt6lunamedium"
+    },
+    "GPT-6 Luna (medium effort) - mean of 3": {
+      "arms": [
+        "gpt6lunamedium_cx174",
+        "gpt6lunamedium_cx174_r2",
+        "gpt6lunamedium_cx174_r3"
+      ],
+      "pin": null
+    },
+    "GPT-6 Luna (xhigh effort)": {
+      "arms": [
+        "gpt6lunaxhigh"
+      ],
+      "pin": null
+    },
+    "GPT-6 Luna (xhigh effort) - mean of 5": {
+      "arms": [
+        "gpt6lunaxhigh_cx174",
+        "gpt6lunaxhigh_cx174_r2",
+        "gpt6lunaxhigh_cx174_r3",
+        "gpt6lunaxhigh_cx174_r4",
+        "gpt6lunaxhigh_cx174_r5"
+      ],
+      "pin": null
+    },
+    "GPT-6 Sol (high effort)": {
+      "arms": [
+        "gpt6solhigh"
+      ],
+      "pin": null
+    },
+    "GPT-6 Sol (low effort)": {
+      "arms": [
+        "gpt6sollow"
+      ],
+      "pin": null
+    },
+    "GPT-6 Sol (max effort)": {
+      "arms": [
+        "gpt6solmax"
+      ],
+      "pin": "gpt6solmax"
+    },
+    "GPT-6 Sol (max effort) - mean of 2": {
+      "arms": [
+        "gpt6solmax",
+        "gpt6solmaxr2"
+      ],
+      "pin": null
+    },
+    "GPT-6 Sol (max effort) - mean of 3": {
+      "arms": [
+        "gpt6solmax",
+        "gpt6solmaxr2",
+        "gpt6solmaxr3"
+      ],
+      "pin": null
+    },
+    "GPT-6 Sol (medium effort)": {
+      "arms": [
+        "gpt6solmedium"
+      ],
+      "pin": "gpt6solmedium"
+    },
+    "GPT-6 Sol (xhigh effort)": {
+      "arms": [
+        "gpt6solxhigh"
+      ],
+      "pin": "gpt6solxhigh"
+    },
+    "GPT-6.1 Sol (high effort)": {
+      "arms": [
+        "gpt61solhigh"
+      ],
+      "pin": "gpt61solhigh"
+    },
+    "GPT-6.1 Sol (high effort) - mean of 2": {
+      "arms": [
+        "gpt61solhigh",
+        "gpt61solhighr2"
+      ],
+      "pin": null
+    },
+    "GPT-6.1 Sol (low effort)": {
+      "arms": [
+        "gpt61sollow"
+      ],
+      "pin": "gpt61sollow"
+    },
+    "GPT-6.1 Sol (low effort) - mean of 2": {
+      "arms": [
+        "gpt61sollow",
+        "gpt61sollowr2"
+      ],
+      "pin": null
+    },
+    "GPT-6.1 Sol (max effort)": {
+      "arms": [
+        "gpt61solmax"
+      ],
+      "pin": "gpt61solmax"
+    },
+    "GPT-6.1 Sol (max effort) - mean of 3": {
+      "arms": [
+        "gpt61solmax",
+        "gpt61solmaxr2",
+        "gpt61solmaxr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.1 Sol (medium effort)": {
+      "arms": [
+        "gpt61solmedium"
+      ],
+      "pin": "gpt61solmedium"
+    },
+    "GPT-6.1 Sol (medium effort) - mean of 2": {
+      "arms": [
+        "gpt61solmedium",
+        "gpt61solmediumr2"
+      ],
+      "pin": null
+    },
+    "GPT-6.1 Sol (xhigh effort)": {
+      "arms": [
+        "gpt61solxhigh"
+      ],
+      "pin": "gpt61solxhigh"
+    },
+    "GPT-6.1 Sol (xhigh effort) - mean of 3": {
+      "arms": [
+        "gpt61solxhigh",
+        "gpt61solxhighr2",
+        "gpt61solxhighr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.1 Terra (high effort) - mean of 3": {
+      "arms": [
+        "gpt61terrahigh",
+        "gpt61terrahighr2",
+        "gpt61terrahighr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.1 Terra (low effort) - mean of 3": {
+      "arms": [
+        "gpt61terralow",
+        "gpt61terralowr2",
+        "gpt61terralowr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.1 Terra (max effort) - mean of 3": {
+      "arms": [
+        "gpt61terramax",
+        "gpt61terramaxr2",
+        "gpt61terramaxr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.1 Terra (medium effort) - mean of 3": {
+      "arms": [
+        "gpt61terramedium",
+        "gpt61terramediumr2",
+        "gpt61terramediumr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.1 Terra (xhigh effort) - mean of 3": {
+      "arms": [
+        "gpt61terraxhigh",
+        "gpt61terraxhighr2",
+        "gpt61terraxhighr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.2 Astra (high effort) - mean of 5": {
+      "arms": [
+        "gpt62astrahighnt",
+        "gpt62astrahighntr2",
+        "gpt62astrahighntr3",
+        "gpt62astrahighntr4",
+        "gpt62astrahighntr5"
+      ],
+      "pin": null
+    },
+    "GPT-6.2 Astra (low effort) - mean of 3": {
+      "arms": [
+        "gpt62astralownt",
+        "gpt62astralowntr2",
+        "gpt62astralowntr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.2 Astra (max effort) - mean of 3": {
+      "arms": [
+        "gpt62astramaxnt",
+        "gpt62astramaxntr2",
+        "gpt62astramaxntr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.2 Astra (medium effort) - mean of 3": {
+      "arms": [
+        "gpt62astramediumnt",
+        "gpt62astramediumntr2",
+        "gpt62astramediumntr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.2 Astra (xhigh effort) - mean of 3": {
+      "arms": [
+        "gpt62astraxhighnt",
+        "gpt62astraxhighntr2",
+        "gpt62astraxhighntr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.2 Astra (xhigh effort) - mean of 5": {
+      "arms": [
+        "gpt62astraxhighnt",
+        "gpt62astraxhighntr2",
+        "gpt62astraxhighntr3",
+        "gpt62astraxhighntr4",
+        "gpt62astraxhighntr5"
+      ],
+      "pin": null
+    },
+    "GPT-6.2 Sol (high effort) - mean of 3": {
+      "arms": [
+        "gpt62solhighnt",
+        "gpt62solhighntr2",
+        "gpt62solhighntr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.2 Sol (low effort) - mean of 3": {
+      "arms": [
+        "gpt62sollownt",
+        "gpt62sollowntr2",
+        "gpt62sollowntr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.2 Sol (max effort) - mean of 3": {
+      "arms": [
+        "gpt62solmaxnt",
+        "gpt62solmaxntr2",
+        "gpt62solmaxntr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.2 Sol (medium effort) - mean of 3": {
+      "arms": [
+        "gpt62solmediumnt",
+        "gpt62solmediumntr2",
+        "gpt62solmediumntr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.2 Sol (xhigh effort) - mean of 3": {
+      "arms": [
+        "gpt62solxhighnt",
+        "gpt62solxhighntr2",
+        "gpt62solxhighntr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.3 Astra (high effort) - mean of 3": {
+      "arms": [
+        "gpt63astrahigh",
+        "gpt63astrahighr2",
+        "gpt63astrahighr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.3 Astra (low effort) - mean of 3": {
+      "arms": [
+        "gpt63astralow",
+        "gpt63astralowr2",
+        "gpt63astralowr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.3 Astra (max effort) - mean of 3": {
+      "arms": [
+        "gpt63astramax",
+        "gpt63astramaxr2",
+        "gpt63astramaxr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.3 Astra (medium effort) - mean of 3": {
+      "arms": [
+        "gpt63astramedium",
+        "gpt63astramediumr2",
+        "gpt63astramediumr3"
+      ],
+      "pin": null
+    },
+    "GPT-6.3 Astra (xhigh effort) - mean of 3": {
+      "arms": [
+        "gpt63astraxhigh",
+        "gpt63astraxhighr2",
+        "gpt63astraxhighr3"
+      ],
+      "pin": null
+    },
+    "Gemini 3.7 Flash (high)": {
+      "arms": [
+        "gemini37flash"
+      ],
+      "pin": null
+    },
+    "Gemini 3.7 Flash (high; Antigravity CLI retest)": {
+      "arms": [
+        "gemini37flash_agy"
+      ],
+      "pin": null
+    },
+    "Gemini 3.7 Flash seq": {
+      "arms": [
+        "gemini37flashseq"
+      ],
+      "pin": null
+    },
+    "Gemini 3.8 Flash": {
+      "arms": [
+        "gemini38flash_agy"
+      ],
+      "pin": "gemini38flash_agy"
+    },
+    "Gemini 3.8 Flash - mean of 3": {
+      "arms": [
+        "gemini38flash_agy",
+        "gemini38flash_agyr2",
+        "gemini38flash_agyr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Argon (high effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4argonhigh_agy",
+        "gemini4argonhigh_agyr2",
+        "gemini4argonhigh_agyr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Argon (low effort, Antigravity CLI)": {
+      "arms": [
+        "gemini4argonlow_agyr2"
+      ],
+      "pin": "gemini4argonlow_agyr2"
+    },
+    "Gemini 4 Argon (low effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4argonlow_agy",
+        "gemini4argonlow_agyr2",
+        "gemini4argonlow_agyr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Argon (medium effort, Antigravity CLI) - mean of 2": {
+      "arms": [
+        "gemini4argonmedium_agy",
+        "gemini4argonmedium_agyr2"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Argon (medium effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4argonmedium_agy",
+        "gemini4argonmedium_agyr2",
+        "gemini4argonmedium_agyr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Carbon (high effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4carbonhigh_agy",
+        "gemini4carbonhigh_agyr2",
+        "gemini4carbonhigh_agyr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Carbon (low effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4carbonlow_agysub",
+        "gemini4carbonlow_agysubr2",
+        "gemini4carbonlow_agysubr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Carbon (medium effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4carbonmedium_agy",
+        "gemini4carbonmedium_agyr2",
+        "gemini4carbonmedium_agyr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Hydrogen (high effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4hydrogenhigh_agysub",
+        "gemini4hydrogenhigh_agysubr2",
+        "gemini4hydrogenhigh_agysubr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Hydrogen (low effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4hydrogenlow_agysub",
+        "gemini4hydrogenlow_agysubr2",
+        "gemini4hydrogenlow_agysubr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Hydrogen (medium effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4hydrogenmedium_agysub",
+        "gemini4hydrogenmedium_agysubr2",
+        "gemini4hydrogenmedium_agysubr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Hydrogen (xhigh effort, Antigravity CLI)": {
+      "arms": [
+        "gemini4hydrogenxhigh_agysub"
+      ],
+      "pin": "gemini4hydrogenxhigh_agysub"
+    },
+    "Gemini 4 Hydrogen (xhigh effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4hydrogenxhigh_agysub",
+        "gemini4hydrogenxhigh_agysubr2",
+        "gemini4hydrogenxhigh_agysubr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Neon (high effort, Antigravity CLI 1.5.16) - mean of 3": {
+      "arms": [
+        "gemini4neonhigh_agy1516",
+        "gemini4neonhigh_agy1516r2",
+        "gemini4neonhigh_agy1516r3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Neon (high effort, Antigravity CLI 1.5.20) - mean of 5": {
+      "arms": [
+        "gemini4neonhigh_agy1520",
+        "gemini4neonhigh_agy1520r2",
+        "gemini4neonhigh_agy1520r3",
+        "gemini4neonhigh_agy1520r4",
+        "gemini4neonhigh_agy1520r5"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Neon (high effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4neonhigh_agysub",
+        "gemini4neonhigh_agysubr2",
+        "gemini4neonhigh_agysubr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Neon (low effort, Antigravity CLI 1.5.16) - mean of 3": {
+      "arms": [
+        "gemini4neonlow_agy1516",
+        "gemini4neonlow_agy1516r2",
+        "gemini4neonlow_agy1516r3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Neon (low effort, Antigravity CLI 1.5.20) - mean of 3": {
+      "arms": [
+        "gemini4neonlow_agy1520",
+        "gemini4neonlow_agy1520r2",
+        "gemini4neonlow_agy1520r3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Neon (low effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4neonlow_agysub",
+        "gemini4neonlow_agysubr2",
+        "gemini4neonlow_agysubr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Neon (medium effort, Antigravity CLI 1.5.16) - mean of 3": {
+      "arms": [
+        "gemini4neonmedium_agy1516",
+        "gemini4neonmedium_agy1516r2",
+        "gemini4neonmedium_agy1516r3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Neon (medium effort, Antigravity CLI 1.5.20) - mean of 3": {
+      "arms": [
+        "gemini4neonmedium_agy1520",
+        "gemini4neonmedium_agy1520r2",
+        "gemini4neonmedium_agy1520r3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Neon (medium effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4neonmedium_agysub",
+        "gemini4neonmedium_agysubr2",
+        "gemini4neonmedium_agysubr3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Neon (xhigh effort, Antigravity CLI 1.5.16) - mean of 3": {
+      "arms": [
+        "gemini4neonxhigh_agy1516",
+        "gemini4neonxhigh_agy1516r2",
+        "gemini4neonxhigh_agy1516r3"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Neon (xhigh effort, Antigravity CLI 1.5.20) - mean of 5": {
+      "arms": [
+        "gemini4neonxhigh_agy1520",
+        "gemini4neonxhigh_agy1520r2",
+        "gemini4neonxhigh_agy1520r3",
+        "gemini4neonxhigh_agy1520r4",
+        "gemini4neonxhigh_agy1520r5"
+      ],
+      "pin": null
+    },
+    "Gemini 4 Neon (xhigh effort, Antigravity CLI) - mean of 3": {
+      "arms": [
+        "gemini4neonxhigh_agysub",
+        "gemini4neonxhigh_agysubr2",
+        "gemini4neonxhigh_agysubr3"
+      ],
+      "pin": null
+    },
+    "Gemma 4 31B (OpenRouter/Crusoe)": {
+      "arms": [
+        "gemma431b"
+      ],
+      "pin": "gemma431b"
+    },
+    "Gemma 4 31B 4-bit (OpenRouter/CoreWeave)": {
+      "arms": [
+        "gemma431b4bit"
+      ],
+      "pin": null
+    },
+    "Grok 4.5": {
+      "arms": [
+        "grok45"
+      ],
+      "pin": null
+    },
+    "Grok 4.5 (high re-run - CLI has no max)": {
+      "arms": [
+        "grok45max"
+      ],
+      "pin": "grok45max"
+    },
+    "Grok 4.5 (re-run Aug 6)": {
+      "arms": [
+        "grok45r3"
+      ],
+      "pin": "grok45r3"
+    },
+    "Grok 4.6 (high)": {
+      "arms": [
+        "grok46high"
+      ],
+      "pin": "grok46high"
+    },
+    "Grok 4.6 (low)": {
+      "arms": [
+        "grok46low"
+      ],
+      "pin": "grok46low"
+    },
+    "Grok 4.6 (medium)": {
+      "arms": [
+        "grok46medium"
+      ],
+      "pin": "grok46medium"
+    },
+    "Grok 4.6 (medium) seq": {
+      "arms": [
+        "grok46mediumseq"
+      ],
+      "pin": "grok46mediumseq"
+    },
+    "Grok 4.6 (xhigh)": {
+      "arms": [
+        "grok46"
+      ],
+      "pin": "grok46"
+    },
+    "Grok 4.6 (xhigh) seq": {
+      "arms": [
+        "grok46xhighseq"
+      ],
+      "pin": null
+    },
+    "Grok 4.6 (xhigh) seq - mean of 3": {
+      "arms": [
+        "grok46xhighseq",
+        "grok46xhighseqr2",
+        "grok46xhighseqr3"
+      ],
+      "pin": null
+    },
+    "Grok 4.7 (high)": {
+      "arms": [
+        "grok47high"
+      ],
+      "pin": "grok47high"
+    },
+    "Grok 4.7 (high) - mean of 3": {
+      "arms": [
+        "grok47high",
+        "grok47highr2",
+        "grok47highr3"
+      ],
+      "pin": null
+    },
+    "Grok 4.7 (low)": {
+      "arms": [
+        "grok47low"
+      ],
+      "pin": "grok47low"
+    },
+    "Grok 4.7 (low) - mean of 3": {
+      "arms": [
+        "grok47low",
+        "grok47lowr2",
+        "grok47lowr3"
+      ],
+      "pin": null
+    },
+    "Grok 4.7 (medium)": {
+      "arms": [
+        "grok47medium"
+      ],
+      "pin": "grok47medium"
+    },
+    "Grok 4.7 (medium) - mean of 3": {
+      "arms": [
+        "grok47medium",
+        "grok47mediumr2",
+        "grok47mediumr3"
+      ],
+      "pin": null
+    },
+    "Grok 4.7 (xhigh) - mean of 5": {
+      "arms": [
+        "grok47xhigh",
+        "grok47xhighr2",
+        "grok47xhighr3",
+        "grok47xhighr4",
+        "grok47xhighrt1"
+      ],
+      "pin": null
+    },
+    "Grok 4.7 (xhigh) seq - mean of 3": {
+      "arms": [
+        "grok47xhigh",
+        "grok47xhighr2",
+        "grok47xhighr3"
+      ],
+      "pin": null
+    },
+    "Grok 4.7 (xhigh) seq - mean of 4": {
+      "arms": [
+        "grok47xhigh",
+        "grok47xhighr2",
+        "grok47xhighr3",
+        "grok47xhighr4"
+      ],
+      "pin": null
+    },
+    "Haiku 4.5 - mean of 2": {
+      "arms": [
+        "haiku45",
+        "haiku45r2"
+      ],
+      "pin": null
+    },
+    "Haiku 5.5 (high effort)": {
+      "arms": [
+        "haiku55high"
+      ],
+      "pin": "haiku55high"
+    },
+    "Haiku 5.5 (high effort) - mean of 2": {
+      "arms": [
+        "haiku55high",
+        "haiku55highr2"
+      ],
+      "pin": null
+    },
+    "Haiku 5.5 (low effort)": {
+      "arms": [
+        "haiku55low"
+      ],
+      "pin": "haiku55low"
+    },
+    "Haiku 5.5 (max effort)": {
+      "arms": [
+        "haiku55max"
+      ],
+      "pin": "haiku55max"
+    },
+    "Haiku 5.5 (max effort) - mean of 2": {
+      "arms": [
+        "haiku55max",
+        "haiku55maxr2"
+      ],
+      "pin": null
+    },
+    "Haiku 5.5 (medium effort)": {
+      "arms": [
+        "haiku55medium"
+      ],
+      "pin": "haiku55medium"
+    },
+    "Haiku 5.5 (xhigh effort) - mean of 3": {
+      "arms": [
+        "haiku55xhigh",
+        "haiku55xhighr2",
+        "haiku55xhighr3"
+      ],
+      "pin": null
+    },
+    "Hy4 Preview": {
+      "arms": [
+        "hy4preview"
+      ],
+      "pin": "hy4preview"
+    },
+    "Kimi K3": {
+      "arms": [
+        "kimi"
+      ],
+      "pin": null
+    },
+    "Kimi K3.1 Pro (max effort, Moonshot API) - mean of 3": {
+      "arms": [
+        "kimik31promax",
+        "kimik31promaxr2",
+        "kimik31promaxr3"
+      ],
+      "pin": null
+    },
+    "MiMo-V2.6-Flash - mean of 3": {
+      "arms": [
+        "mimo26flash",
+        "mimo26flashr2",
+        "mimo26flashr3"
+      ],
+      "pin": null
+    },
+    "MiMo-V2.6-Pro": {
+      "arms": [
+        "mimo26pro"
+      ],
+      "pin": "mimo26pro"
+    },
+    "MiMo-V2.6-Pro (first-party)": {
+      "arms": [
+        "mimo26profp"
+      ],
+      "pin": "mimo26profp"
+    },
+    "MiMo-V2.6-Pro - mean of 2": {
+      "arms": [
+        "mimo26pro",
+        "mimo26pror3"
+      ],
+      "pin": null
+    },
+    "MiMo-V2.6-Pro - mean of 3": {
+      "arms": [
+        "mimo26pro",
+        "mimo26pror2",
+        "mimo26pror3"
+      ],
+      "pin": null
+    },
+    "MiniMax M4 (max effort, MiniMax API) - mean of 3": {
+      "arms": [
+        "minimaxm4max",
+        "minimaxm4maxr2",
+        "minimaxm4maxr3"
+      ],
+      "pin": null
+    },
+    "Mistral Large 4 - mean of 3": {
+      "arms": [
+        "mistrallarge4",
+        "mistrallarge4f",
+        "mistrallarge4fr2"
+      ],
+      "pin": null
+    },
+    "Muse Ember 1.1 (high effort, Muse Code, Meta API) - mean of 3": {
+      "arms": [
+        "museember11high",
+        "museember11highr2",
+        "museember11highr3"
+      ],
+      "pin": null
+    },
+    "Muse Ember 1.1 (high effort, Muse Code, Meta API) - mean of 5": {
+      "arms": [
+        "museember11high",
+        "museember11highr2",
+        "museember11highr3",
+        "museember11highr4",
+        "museember11highr5"
+      ],
+      "pin": null
+    },
+    "Muse Ember 1.1 (low effort, Muse Code, Meta API) - mean of 3": {
+      "arms": [
+        "museember11low",
+        "museember11lowr2",
+        "museember11lowr3"
+      ],
+      "pin": null
+    },
+    "Muse Ember 1.1 (max effort, Muse Code, Meta API) - mean of 3": {
+      "arms": [
+        "museember11max",
+        "museember11maxr2",
+        "museember11maxr3"
+      ],
+      "pin": null
+    },
+    "Muse Ember 1.1 (max effort, Muse Code, Meta API) - mean of 5": {
+      "arms": [
+        "museember11max",
+        "museember11maxr2",
+        "museember11maxr3",
+        "museember11maxr4",
+        "museember11maxr5"
+      ],
+      "pin": null
+    },
+    "Muse Ember 1.1 (medium effort, Muse Code, Meta API) - mean of 3": {
+      "arms": [
+        "museember11medium",
+        "museember11mediumr2",
+        "museember11mediumr3"
+      ],
+      "pin": null
+    },
+    "Muse Ember 1.1 (minimal effort, Muse Code, Meta API) - mean of 3": {
+      "arms": [
+        "museember11minimal",
+        "museember11minimalr2",
+        "museember11minimalr3"
+      ],
+      "pin": null
+    },
+    "Muse Ember 1.1 (xhigh effort, Muse Code, Meta API) - mean of 3": {
+      "arms": [
+        "museember11xhigh",
+        "museember11xhighr2",
+        "museember11xhighr3"
+      ],
+      "pin": null
+    },
+    "Muse Ember 1.1 (xhigh effort, Muse Code, Meta API) - mean of 5": {
+      "arms": [
+        "museember11xhigh",
+        "museember11xhighr2",
+        "museember11xhighr3",
+        "museember11xhighr4",
+        "museember11xhighr5"
+      ],
+      "pin": null
+    },
+    "Muse Spark 1.2 (default effort, OpenRouter)": {
+      "arms": [
+        "musespark12or"
+      ],
+      "pin": "musespark12or"
+    },
+    "Muse Spark 1.2 (xhigh, Meta API)": {
+      "arms": [
+        "musespark12"
+      ],
+      "pin": "musespark12"
+    },
+    "Muse Spark 1.3 (high effort, Muse Code, Meta API)": {
+      "arms": [
+        "musespark13high"
+      ],
+      "pin": "musespark13high"
+    },
+    "Muse Spark 1.3 (high effort, Muse Code, Meta API) - mean of 3": {
+      "arms": [
+        "musespark13high",
+        "musespark13highr2",
+        "musespark13highr3"
+      ],
+      "pin": null
+    },
+    "Muse Spark 1.3 (high effort, Muse Code, OpenRouter)": {
+      "arms": [
+        "musespark13"
+      ],
+      "pin": null
+    },
+    "Muse Spark 1.3 (low effort, Muse Code, Meta API) - mean of 3": {
+      "arms": [
+        "musespark13low",
+        "musespark13lowr2",
+        "musespark13lowr3"
+      ],
+      "pin": null
+    },
+    "Muse Spark 1.3 (max effort, Muse Code, Meta API)": {
+      "arms": [
+        "musespark13max"
+      ],
+      "pin": "musespark13max"
+    },
+    "Muse Spark 1.3 (max effort, Muse Code, Meta API) - mean of 3": {
+      "arms": [
+        "musespark13max",
+        "musespark13maxr2",
+        "musespark13maxr3"
+      ],
+      "pin": null
+    },
+    "Muse Spark 1.3 (max effort, Muse Code, Meta API) - mean of 5": {
+      "arms": [
+        "musespark13max",
+        "musespark13maxr2",
+        "musespark13maxr3",
+        "musespark13maxr4",
+        "musespark13maxr5"
+      ],
+      "pin": null
+    },
+    "Muse Spark 1.3 (medium effort, Muse Code, Meta API)": {
+      "arms": [
+        "musespark13medium"
+      ],
+      "pin": null
+    },
+    "Muse Spark 1.3 (medium effort, Muse Code, Meta API) - mean of 3": {
+      "arms": [
+        "musespark13medium",
+        "musespark13mediumr2",
+        "musespark13mediumr3"
+      ],
+      "pin": null
+    },
+    "Muse Spark 1.3 (xhigh effort, Muse Code, Meta API)": {
+      "arms": [
+        "musespark13xhigh"
+      ],
+      "pin": "musespark13xhigh"
+    },
+    "Muse Spark 1.3 (xhigh effort, Muse Code, Meta API) - mean of 3": {
+      "arms": [
+        "musespark13xhigh",
+        "musespark13xhighr2",
+        "musespark13xhighr3"
+      ],
+      "pin": null
+    },
+    "Muse Wonder 1.0 (max effort, Muse Code, Meta API) - mean of 3": {
+      "arms": [
+        "musewonder10max",
+        "musewonder10maxr2",
+        "musewonder10maxr3"
+      ],
+      "pin": null
+    },
+    "Muse Wonder Full 1.0 (max effort, Muse Code, Meta API)": {
+      "arms": [
+        "musewonderfull10max"
+      ],
+      "pin": "musewonderfull10max"
+    },
+    "Muse Wonder Full 1.0 (max effort, Muse Code, Meta API) - mean of 2": {
+      "arms": [
+        "musewonderfull10max",
+        "musewonderfull10maxr2"
+      ],
+      "pin": null
+    },
+    "Muse Wonder Full 1.0 (xhigh effort, Muse Code, Meta API)": {
+      "arms": [
+        "musewonderfull10xhigh"
+      ],
+      "pin": "musewonderfull10xhigh"
+    },
+    "Muse Wonder Full 1.0 (xhigh effort, Muse Code, Meta API) - mean of 2": {
+      "arms": [
+        "musewonderfull10xhigh",
+        "musewonderfull10xhighr2"
+      ],
+      "pin": null
+    },
+    "Opus 4.8": {
+      "arms": [
+        "opus48"
+      ],
+      "pin": "opus48"
+    },
+    "Opus 4.8 (max effort)": {
+      "arms": [
+        "opus48max"
+      ],
+      "pin": "opus48max"
+    },
+    "Opus 5": {
+      "arms": [
+        "opus5"
+      ],
+      "pin": "opus5"
+    },
+    "Opus 5 (max effort)": {
+      "arms": [
+        "opus5max"
+      ],
+      "pin": "opus5max"
+    },
+    "Opus 5 (medium effort)": {
+      "arms": [
+        "opus5medium"
+      ],
+      "pin": "opus5medium"
+    },
+    "Opus 5 (xhigh effort)": {
+      "arms": [
+        "opus5xhigh"
+      ],
+      "pin": "opus5xhigh"
+    },
+    "Opus 5.5 (high effort)": {
+      "arms": [
+        "opus55high"
+      ],
+      "pin": "opus55high"
+    },
+    "Opus 5.5 (high effort) - mean of 2": {
+      "arms": [
+        "opus55high",
+        "opus55highr2"
+      ],
+      "pin": null
+    },
+    "Opus 5.5 (high effort) - mean of 3": {
+      "arms": [
+        "opus55high",
+        "opus55highr2",
+        "opus55highr3"
+      ],
+      "pin": null
+    },
+    "Opus 5.5 (low effort)": {
+      "arms": [
+        "opus55low"
+      ],
+      "pin": "opus55low"
+    },
+    "Opus 5.5 (low effort) - mean of 2": {
+      "arms": [
+        "opus55low",
+        "opus55lowr2"
+      ],
+      "pin": null
+    },
+    "Opus 5.5 (low effort) - mean of 3": {
+      "arms": [
+        "opus55low",
+        "opus55lowr2",
+        "opus55lowr3"
+      ],
+      "pin": null
+    },
+    "Opus 5.5 (max effort)": {
+      "arms": [
+        "opus55max"
+      ],
+      "pin": "opus55max"
+    },
+    "Opus 5.5 (max effort) - mean of 2": {
+      "arms": [
+        "opus55max",
+        "opus55maxr2"
+      ],
+      "pin": null
+    },
+    "Opus 5.5 (max effort) - mean of 3": {
+      "arms": [
+        "opus55max",
+        "opus55maxr2",
+        "opus55maxr3"
+      ],
+      "pin": null
+    },
+    "Opus 5.5 (medium effort)": {
+      "arms": [
+        "opus55medium"
+      ],
+      "pin": "opus55medium"
+    },
+    "Opus 5.5 (medium effort) - mean of 2": {
+      "arms": [
+        "opus55medium",
+        "opus55mediumr2"
+      ],
+      "pin": null
+    },
+    "Opus 5.5 (medium effort) - mean of 3": {
+      "arms": [
+        "opus55medium",
+        "opus55mediumr2",
+        "opus55mediumr3"
+      ],
+      "pin": null
+    },
+    "Opus 5.5 (xhigh effort)": {
+      "arms": [
+        "opus55xhigh"
+      ],
+      "pin": "opus55xhigh"
+    },
+    "Opus 5.5 (xhigh effort) - mean of 2": {
+      "arms": [
+        "opus55xhigh",
+        "opus55xhighr2"
+      ],
+      "pin": null
+    },
+    "Opus 5.5 (xhigh effort) - mean of 3": {
+      "arms": [
+        "opus55xhigh",
+        "opus55xhighr2",
+        "opus55xhighr3"
+      ],
+      "pin": null
+    },
+    "Ox Alpha (stealth; free)": {
+      "arms": [
+        "oxalpha"
+      ],
+      "pin": "oxalpha"
+    },
+    "Qwen3.8-27B (xhigh effort, Alibaba API)": {
+      "arms": [
+        "qwen3827b"
+      ],
+      "pin": "qwen3827b"
+    },
+    "Qwen3.8-27B (xhigh effort, Alibaba API) - mean of 3": {
+      "arms": [
+        "qwen3827b",
+        "qwen3827br2",
+        "qwen3827br3"
+      ],
+      "pin": null
+    },
+    "Qwen3.8-27B 8-bit (OpenRouter/Parasail)": {
+      "arms": [
+        "qwen3827b8bitnc"
+      ],
+      "pin": null
+    },
+    "Qwen3.8-27B 8-bit (OpenRouter/Parasail) - mean of 3": {
+      "arms": [
+        "qwen3827b8bitnc",
+        "qwen3827b8bitncr2",
+        "qwen3827b8bitncr3"
+      ],
+      "pin": null
+    },
+    "Qwen3.8-Flash (low effort)": {
+      "arms": [
+        "qwen38flashlow"
+      ],
+      "pin": "qwen38flashlow"
+    },
+    "Qwen3.8-Flash (max effort)": {
+      "arms": [
+        "qwen38flash"
+      ],
+      "pin": "qwen38flash"
+    },
+    "Qwen3.8-Max": {
+      "arms": [
+        "qwen38max"
+      ],
+      "pin": "qwen38max"
+    },
+    "Qwen3.8-Max (max effort, Alibaba API)": {
+      "arms": [
+        "qwen38maxdash"
+      ],
+      "pin": "qwen38maxdash"
+    },
+    "Qwen3.8-Max (max effort, Alibaba API) - mean of 3": {
+      "arms": [
+        "qwen38maxdash",
+        "qwen38maxdashr2",
+        "qwen38maxdashr3"
+      ],
+      "pin": null
+    },
+    "Sonnet 5": {
+      "arms": [
+        "sonnet5"
+      ],
+      "pin": null
+    },
+    "Sonnet 5 (max effort)": {
+      "arms": [
+        "sonnet5max"
+      ],
+      "pin": null
+    },
+    "Sonnet 5.5 (high effort)": {
+      "arms": [
+        "sonnet55high"
+      ],
+      "pin": "sonnet55high"
+    },
+    "Sonnet 5.5 (high effort) - mean of 3": {
+      "arms": [
+        "sonnet55high",
+        "sonnet55highr2",
+        "sonnet55highr3"
+      ],
+      "pin": null
+    },
+    "Sonnet 5.5 (low effort)": {
+      "arms": [
+        "sonnet55low"
+      ],
+      "pin": "sonnet55low"
+    },
+    "Sonnet 5.5 (low effort) - mean of 3": {
+      "arms": [
+        "sonnet55low",
+        "sonnet55lowr2",
+        "sonnet55lowr3"
+      ],
+      "pin": null
+    },
+    "Sonnet 5.5 (max effort)": {
+      "arms": [
+        "sonnet55max"
+      ],
+      "pin": "sonnet55max"
+    },
+    "Sonnet 5.5 (max effort) - mean of 2": {
+      "arms": [
+        "sonnet55max",
+        "sonnet55maxr2"
+      ],
+      "pin": null
+    },
+    "Sonnet 5.5 (max effort) - mean of 3": {
+      "arms": [
+        "sonnet55max",
+        "sonnet55maxr2",
+        "sonnet55maxr3"
+      ],
+      "pin": null
+    },
+    "Sonnet 5.5 (medium effort)": {
+      "arms": [
+        "sonnet55medium"
+      ],
+      "pin": "sonnet55medium"
+    },
+    "Sonnet 5.5 (medium effort) - mean of 3": {
+      "arms": [
+        "sonnet55medium",
+        "sonnet55mediumr2",
+        "sonnet55mediumr3"
+      ],
+      "pin": null
+    },
+    "Sonnet 5.5 (xhigh effort)": {
+      "arms": [
+        "sonnet55xhigh"
+      ],
+      "pin": "sonnet55xhigh"
+    },
+    "Sonnet 5.5 (xhigh effort) - mean of 3": {
+      "arms": [
+        "sonnet55xhigh",
+        "sonnet55xhighr2",
+        "sonnet55xhighr3"
+      ],
+      "pin": null
+    },
+    "Union Alpha (stealth; free)": {
+      "arms": [
+        "unionalpha"
+      ],
+      "pin": "unionalpha"
+    },
+    "Union Alpha (stealth; free) - mean of 3": {
+      "arms": [
+        "unionalpha",
+        "unionalphar2",
+        "unionalphar3"
+      ],
+      "pin": null
+    },
+    "gpt-oss-120b": {
+      "arms": [
+        "gptoss120b"
+      ],
+      "pin": "gptoss120b"
+    },
+    "gpt-oss-120b - mean of 3": {
+      "arms": [
+        "gptoss120b",
+        "gptoss120br2",
+        "gptoss120br3"
+      ],
+      "pin": null
+    },
+    "gpt-oss-20b": {
+      "arms": [
+        "gptoss20b"
+      ],
+      "pin": "gptoss20b"
+    },
+    "gpt-oss-20b - mean of 3": {
+      "arms": [
+        "gptoss20b",
+        "gptoss20br2",
+        "gptoss20br3"
+      ],
+      "pin": null
+    }
+  },
+  "run_notes": {
+    "museember11xhigh": "repo 1 leg is the repeat museember11xhighb (the runner died 45 minutes in on a Rosetta assertion (exit 133) and wrote no metrics row; the repeat ran the identical configuration)"
+  },
+  "schema": 1
+}
