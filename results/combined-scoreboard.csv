@@ -265,3 +265,6 @@ GPT-6.3 Astra (xhigh effort) - mean of 3,Codex CLI,63.3,26.3,37.0,59.7,45.5,23.2
 GPT-6.3 Astra (high effort) - mean of 3,Codex CLI,59.7,26.3,33.3,63.3,38.9,19.32
 GPT-6.3 Astra (medium effort) - mean of 3,Codex CLI,52.0,21.3,30.7,46.0,21.0,11.1
 GPT-6.3 Astra (low effort) - mean of 3,Codex CLI,50.3,23.0,27.3,46.3,17.2,8.23
+"DeepSeek V4.1 Flash 1214 (max effort, DeepSeek Harness) - mean of 3",DeepSeek Harness / DeepSeek API,49.0,20.0,29.0,92.3,48.7,3.25
+"DeepSeek V4.1 Flash 1214 (high effort, DeepSeek Harness) - mean of 3",DeepSeek Harness / DeepSeek API,47.3,19.7,27.7,86.0,31.7,2.44
+"DeepSeek V4.1 Flash 1214 (low effort, DeepSeek Harness) - mean of 3",DeepSeek Harness / DeepSeek API,46.3,16.7,29.7,81.0,25.6,1.37

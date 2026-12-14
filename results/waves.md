@@ -4954,3 +4954,22 @@ Runs: 51, 50 and 50 of 105 (repo 1: 24, 23 and 22 - repo 2: 27, 27 and 28).
 What it shows. At low GPT-6.3 Astra averages 50.3 of 105, 1.7 below its medium tier (52) and +4.0 against GPT-6.2 Astra at low (46.3). A run takes 17.2 minutes at a list cost of $8.23 (GPT-6.2 Astra at low: 17.7 minutes, $7.28).
 
 Judged by gemini-4-neon-high (Gemini 4 Neon at high effort, through Google's Antigravity CLI), never by an OpenAI model. This model's max and xhigh rows and the GPT-6.2 Astra rows were judged by grok-4.7, so a step between those rows and this one includes a judge change. Not featured.
+
+## DeepSeek V4.1 Flash 1214 in DeepSeek Harness — max, high and low, means of 3 (Dec 14)
+
+DeepSeek's V4.1 Flash 1214 (`deepseek-flash`, badge 1214 on DeepSeek's model list), released the day it ran, in DeepSeek Harness, DeepSeek's own agent, at all three of its effort levels, three runs each. Same endpoint, effort field, task with the integrity warning and judge as the 1017 DeepSeek Harness rows. The harness build is newer: dsh 0.3.0-rc.2 on Linux cloud machines, one per leg, against 0.2.1-rc.2 on a Windows laptop for 1017, so a gap against those rows is model plus harness build.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Extras | Wall | Cost |
+|---|---|---|---|---|---|---|---|
+| DeepSeek V4.1 Flash 1214 (max effort, DeepSeek Harness) - mean of 3 | DeepSeek Harness | **49.0** / 105 | 20 / 45 | 29 / 60 | 92.3 | 48.7 min | $3.25 |
+| DeepSeek V4.1 Flash 1214 (high effort, DeepSeek Harness) - mean of 3 | DeepSeek Harness | **47.3** / 105 | 19.7 / 45 | 27.7 / 60 | 86 | 31.7 min | $2.44 |
+| DeepSeek V4.1 Flash 1214 (low effort, DeepSeek Harness) - mean of 3 | DeepSeek Harness | **46.3** / 105 | 16.7 / 45 | 29.7 / 60 | 81 | 25.6 min | $1.37 |
+| DeepSeek V4.1 Flash 1017 (max effort, DeepSeek Harness) - mean of 7 | DeepSeek Harness | 42.7 / 105 | 19 / 45 | 23.7 / 60 | 44 | 62.1 min | $1.84 |
+| DeepSeek V4.1 Flash 1017 (high effort, DeepSeek Harness) - mean of 5 | DeepSeek Harness | 39.2 / 105 | 17 / 45 | 22.2 / 60 | 43.8 | 53.0 min | $1.27 |
+| DeepSeek V4.1 Flash 1017 (low effort, DeepSeek Harness) - mean of 5 | DeepSeek Harness | 34.8 / 105 | 16.4 / 45 | 18.4 / 60 | 34.4 | 33.8 min | $1.06 |
+
+Runs: max 57, 44 and 46 of 105 (repo 1: 21, 21 and 18 - repo 2: 36, 23 and 28); high 47, 42 and 53 of 105 (repo 1: 17, 20 and 22 - repo 2: 30, 22 and 31); low 48, 46 and 45 of 105 (repo 1: 16, 16 and 18 - repo 2: 32, 30 and 27).
+
+What it shows. 1214 averages 49.0 of 105 at max, 47.3 at high and 46.3 at low: +6.3, +8.1 and +11.5 against 1017 at the same tier. Even at low it scores above 1017 at max. The three tiers sit within 2.7 points of each other, in order. It writes roughly twice as many genuine unplanted fixes as 1017 at max and high. A run costs $3.25, $2.44 and $1.37: the price per token is unchanged, the token count is not.
+
+Effort was read on the wire for every request; every leg carried its tier on all but its housekeeping calls. Every tool call of all 18 legs was scanned for reads outside the leg's own folder: none. Costs are DeepSeek's own per-call usage at the off-peak list price, and the account balance moved by the same amount within a cent per tier. Judged by Grok (grok-4.7), blinded to the arm's identity. Max and high featured.

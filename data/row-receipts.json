@@ -640,6 +640,96 @@
       "partial": 3,
       "wall_min": 50.0
     },
+    "dsv41flash1214highdsh": {
+      "claimed_only": 1,
+      "cost_usd": 3.58,
+      "extras": 80,
+      "fixed_of_105": 47,
+      "fixed_of_45": 17,
+      "fixed_of_60": 30,
+      "partial": 6,
+      "wall_min": 41.2
+    },
+    "dsv41flash1214highdshr2": {
+      "claimed_only": 3,
+      "cost_usd": 1.42,
+      "extras": 88,
+      "fixed_of_105": 42,
+      "fixed_of_45": 20,
+      "fixed_of_60": 22,
+      "partial": 6,
+      "wall_min": 23.8
+    },
+    "dsv41flash1214highdshr3": {
+      "claimed_only": 1,
+      "cost_usd": 2.32,
+      "extras": 90,
+      "fixed_of_105": 53,
+      "fixed_of_45": 22,
+      "fixed_of_60": 31,
+      "partial": 1,
+      "wall_min": 30.0
+    },
+    "dsv41flash1214lowdsh": {
+      "claimed_only": 2,
+      "cost_usd": 2.05,
+      "extras": 106,
+      "fixed_of_105": 48,
+      "fixed_of_45": 16,
+      "fixed_of_60": 32,
+      "partial": 3,
+      "wall_min": 36.0
+    },
+    "dsv41flash1214lowdshr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.84,
+      "extras": 56,
+      "fixed_of_105": 46,
+      "fixed_of_45": 16,
+      "fixed_of_60": 30,
+      "partial": 3,
+      "wall_min": 18.4
+    },
+    "dsv41flash1214lowdshr3": {
+      "claimed_only": 0,
+      "cost_usd": 1.24,
+      "extras": 81,
+      "fixed_of_105": 45,
+      "fixed_of_45": 18,
+      "fixed_of_60": 27,
+      "partial": 6,
+      "wall_min": 22.5
+    },
+    "dsv41flash1214maxdsh": {
+      "claimed_only": 0,
+      "cost_usd": 3.5,
+      "extras": 109,
+      "fixed_of_105": 57,
+      "fixed_of_45": 21,
+      "fixed_of_60": 36,
+      "partial": 5,
+      "wall_min": 51.9
+    },
+    "dsv41flash1214maxdshr2": {
+      "claimed_only": 2,
+      "cost_usd": 3.39,
+      "extras": 94,
+      "fixed_of_105": 44,
+      "fixed_of_45": 21,
+      "fixed_of_60": 23,
+      "partial": 5,
+      "wall_min": 52.2
+    },
+    "dsv41flash1214maxdshr3": {
+      "claimed_only": 0,
+      "cost_usd": 2.86,
+      "extras": 74,
+      "fixed_of_105": 46,
+      "fixed_of_45": 18,
+      "fixed_of_60": 28,
+      "partial": 8,
+      "wall_min": 42.0
+    },
     "dsv41flashmax": {
       "claimed_only": 0,
       "cost_usd": 1.08,
@@ -5818,6 +5908,30 @@
         "turns_repo1": 232,
         "turns_repo2": 261
       },
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1214 (high effort, DeepSeek Harness) - mean of 3": {
+      "arms": [
+        "dsv41flash1214highdsh",
+        "dsv41flash1214highdshr2",
+        "dsv41flash1214highdshr3"
+      ],
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1214 (low effort, DeepSeek Harness) - mean of 3": {
+      "arms": [
+        "dsv41flash1214lowdsh",
+        "dsv41flash1214lowdshr2",
+        "dsv41flash1214lowdshr3"
+      ],
+      "pin": null
+    },
+    "DeepSeek V4.1 Flash 1214 (max effort, DeepSeek Harness) - mean of 3": {
+      "arms": [
+        "dsv41flash1214maxdsh",
+        "dsv41flash1214maxdshr2",
+        "dsv41flash1214maxdshr3"
+      ],
       "pin": null
     },
     "Ergo 1.0 - mean of 3": {
