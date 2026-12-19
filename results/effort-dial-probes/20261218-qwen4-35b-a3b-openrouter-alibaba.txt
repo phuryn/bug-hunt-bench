@@ -1,0 +1,26 @@
+Qwen4-35B-A3B (qwen/qwen4-35b-a3b, served as qwen4-35b-a3b-20261203) via OpenRouter pinned to Alibaba - effort dial
+Date: 2026-12-18 (Warsaw, 23:18-23:45). Arms: q4a3bmax, q4a3bmaxr2, q4a3bmaxr3.
+
+PIN: provider {"order": ["alibaba"], "allow_fallbacks": false, "data_collection": "deny"} (set by a local OpenRouter proxy). Alibaba passes data_collection=deny (it does not collect or train on
+  prompts) but NOT zdr=true (OpenRouter: "Filter by Data Policy removed" every endpoint) - it may retain prompts.
+  Served: provider_name Alibaba, model qwen4-35b-a3b-20261203.
+ENUM (chat/completions, same pin, trivial prompt): bogus -> 400 from OpenRouter's gateway (max..minimal|none, its own
+  enum). none -> 200 with 0 reasoning tokens; minimal 10, low 11, medium 11, high 12, xhigh 12, max 49 (n=1 each).
+
+SWEEPS (n=5 per level, output_tokens = thinking + answer):
+ A. Arm's wire (OpenRouter Anthropic surface, reasoning={effort:L} only), tiling puzzle, max_tokens 64000:
+    omitted 47,412 | low 47,520 | high 50,720 | xhigh 43,791 | max 50,743 (means). 11 of 25 calls hit the 64,000 cap;
+    every level ranges ~16K-64K. CENSORED and non-separating - this prompt is too hard to read a dial from.
+ B. Arm's wire, medium prompt (multiples of 7 below 1000 not divisible by 11 or 13), max_tokens 64000, all end_turn:
+    omitted 614 (546-712) | low 566 (525-621) | high 534 (466-614) | xhigh 609 (529-708) | max 524 (440-648).
+ C. Arm's wire, medium prompt, effort none (n=2): 644 and 598 output tokens, thinking blocks present - 'none' does
+    NOT turn thinking off on this surface, so reasoning.effort is not shown to reach Alibaba here at all.
+ D. chat/completions (NOT the arm's wire), medium prompt: none 0 reasoning tokens (n=2) - the field reaches Alibaba
+    on that surface; high 538 (467-594) vs max 579 (474-668) completion tokens, n=5 each - overlapping.
+VERDICT: INCONCLUSIVE on the arm's wire, consistent with inert there (C) and with no high/max separation even where
+  the field binds (D). The arms still send reasoning={effort:"max"} (the highest level was ordered) after
+  --strip-effort removes Claude Code's output_config.effort and thinking, so the wire carries one known value; a row
+  may NOT claim a max tier: label "default".
+CACHE (same wire, via a local OpenRouter proxy): synthetic agent conversation with role:system messages inside, ~39K prompt:
+  0 / 39,168 / 39,680 / 39,936 tokens read from cache over 4 growing calls; with --fold-system-messages the same. No fold.
+Receipts: the raw captures and the probe scripts are kept unpublished; the numbers above are the receipt.

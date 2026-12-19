@@ -4973,3 +4973,30 @@ Runs: max 57, 44 and 46 of 105 (repo 1: 21, 21 and 18 - repo 2: 36, 23 and 28); 
 What it shows. 1214 averages 49.0 of 105 at max, 47.3 at high and 46.3 at low: +6.3, +8.1 and +11.5 against 1017 at the same tier. Even at low it scores above 1017 at max. The three tiers sit within 2.7 points of each other, in order. It writes roughly twice as many genuine unplanted fixes as 1017 at max and high. A run costs $3.25, $2.44 and $1.37: the price per token is unchanged, the token count is not.
 
 Effort was read on the wire for every request; every leg carried its tier on all but its housekeeping calls. Every tool call of all 18 legs was scanned for reads outside the leg's own folder: none. Costs are DeepSeek's own per-call usage at the off-peak list price, and the account balance moved by the same amount within a cent per tier. Judged by Grok (grok-4.7), blinded to the arm's identity. Max and high featured.
+
+## Mistral 5 Flash and Qwen4-35B-A3B — Claude Code through OpenRouter, means of 3 (Dec 18)
+
+Two new open-weights models in Claude Code through OpenRouter, each pinned to one host with fallbacks off, three identical runs each on Linux cloud machines: Mistral 5 Flash on Mistral's zero-data-retention endpoint, and Qwen4-35B-A3B on Alibaba.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Mistral 5 Flash - mean of 3 | Claude Code / OpenRouter | **44.0** / 105 | 17.7 / 45 | 26.3 / 60 | 43.0 min | $2.01 |
+| Qwen4-35B-A3B (OpenRouter/Alibaba) - mean of 3 | Claude Code / OpenRouter | **14.0** / 105 | 6 / 45 | 8 / 60 | 29.1 min | $0.31 |
+| Mistral Large 4 - mean of 3 | Claude Code / OpenRouter | 15 / 105 | 5 / 45 | 10 / 60 | 111.1 min | $11.95 |
+| DeepSeek V4.1 Flash 1017 (max effort) - mean of 7 | Claude Code / DeepSeek API | 39.1 / 105 | 18.1 / 45 | 21 / 60 | 57.7 min | $1.01 |
+| MiniMax M4 (max effort, MiniMax API) - mean of 3 | Claude Code / MiniMax API | 31.3 / 105 | 15 / 45 | 16.3 / 60 | 60.2 min | $8.19 |
+| GLM-5.3 | Claude Code / OpenRouter | 19 / 105 | 8 / 45 | 11 / 60 | 66.7 min | $19.73 |
+| Qwen3.8-27B (xhigh effort, Alibaba API) - mean of 3 | Claude Code / Alibaba API | 15 / 105 | 5.7 / 45 | 9.3 / 60 | 56.8 min | $5.55 |
+| Qwen3.8-27B 8-bit (OpenRouter/Parasail) - mean of 3 | Claude Code / OpenRouter | 10.7 / 105 | 3.7 / 45 | 7 / 60 | 56.6 min | $2.97 |
+| Qwen3.8-Flash (max effort) | Claude Code / Alibaba API | 26 / 105 | 13 / 45 | 13 / 60 | 97.3 min | $1.81 |
+| MiMo-V2.6-Flash - mean of 3 | Claude Code / OpenRouter | 23.3 / 105 | 8 / 45 | 15.3 / 60 | 70.7 min | $0.50 |
+
+Runs: Mistral 5 Flash 44, 44 and 44 of 105 (repo 1: 17, 18 and 18 - repo 2: 27, 26 and 26); Qwen4-35B-A3B 17, 13 and 12 of 105 (repo 1: 8, 6 and 4 - repo 2: 9, 7 and 8).
+
+What it shows. Mistral 5 Flash averages 44.0 of 105 at $2.01 a run, +29.0 on Mistral Large 4 (15.0) in the same harness on the same host, with a spread of 0 across its three runs. Qwen4-35B-A3B averages 14.0 at $0.31 a run, level with Qwen3.8-27B at xhigh on Alibaba's own API (15.0) at a fraction of its cost.
+
+Effort: both rows are labelled default. Each sent OpenRouter reasoning effort max on every call (Mistral documents Low / High / Max for this model, default High), but probes through this exact route showed no tier binding for either model, so neither row claims a tier.
+
+Run 1's repo-1 leg of Qwen4-35B-A3B is a repeat: the first attempt was stopped at turn 116 by the provider's output content filter before it wrote a report, and was repeated with the identical configuration under the board's rule; the failed attempt stays in the receipts.
+
+Cost is OpenRouter's bill. Mistral's endpoint billed half Mistral's list price ($0.105 input, $0.0125 cache read, $0.30 output per million against $0.21 / $0.025 / $0.60), so its cost roughly doubles at list rates; Alibaba's endpoint billed $0.06 input, $0.075 cache write, $0.003 cache read, $0.36 output per million. Judged by Grok (grok-4.7), blinded to the arm's identity.

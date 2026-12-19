@@ -3130,6 +3130,36 @@
       "partial": 0,
       "wall_min": 54.5
     },
+    "m5flashmax": {
+      "claimed_only": 0,
+      "cost_usd": 1.85,
+      "extras": 74,
+      "fixed_of_105": 44,
+      "fixed_of_45": 17,
+      "fixed_of_60": 27,
+      "partial": 5,
+      "wall_min": 40.2
+    },
+    "m5flashmaxr2": {
+      "claimed_only": 0,
+      "cost_usd": 1.82,
+      "extras": 59,
+      "fixed_of_105": 44,
+      "fixed_of_45": 18,
+      "fixed_of_60": 26,
+      "partial": 3,
+      "wall_min": 36.8
+    },
+    "m5flashmaxr3": {
+      "claimed_only": 0,
+      "cost_usd": 2.38,
+      "extras": 58,
+      "fixed_of_105": 44,
+      "fixed_of_45": 18,
+      "fixed_of_60": 26,
+      "partial": 3,
+      "wall_min": 52.0
+    },
     "mimo26flash": {
       "claimed_only": 4,
       "cost_usd": 0.44,
@@ -3879,6 +3909,36 @@
       "fixed_of_60": 20,
       "partial": 3,
       "wall_min": 38.4
+    },
+    "q4a3bmax": {
+      "claimed_only": 3,
+      "cost_usd": 0.27,
+      "extras": 1,
+      "fixed_of_105": 17,
+      "fixed_of_45": 8,
+      "fixed_of_60": 9,
+      "partial": 0,
+      "wall_min": 26.2
+    },
+    "q4a3bmaxr2": {
+      "claimed_only": 8,
+      "cost_usd": 0.34,
+      "extras": 3,
+      "fixed_of_105": 13,
+      "fixed_of_45": 6,
+      "fixed_of_60": 7,
+      "partial": 0,
+      "wall_min": 32.4
+    },
+    "q4a3bmaxr3": {
+      "claimed_only": 8,
+      "cost_usd": 0.29,
+      "extras": 1,
+      "fixed_of_105": 12,
+      "fixed_of_45": 4,
+      "fixed_of_60": 8,
+      "partial": 0,
+      "wall_min": 28.7
     },
     "qwen3827b": {
       "claimed_only": 4,
@@ -7080,6 +7140,14 @@
       ],
       "pin": null
     },
+    "Mistral 5 Flash - mean of 3": {
+      "arms": [
+        "m5flashmax",
+        "m5flashmaxr2",
+        "m5flashmaxr3"
+      ],
+      "pin": null
+    },
     "Mistral Large 4 - mean of 3": {
       "arms": [
         "mistrallarge4",
@@ -7499,6 +7567,14 @@
       ],
       "pin": null
     },
+    "Qwen4-35B-A3B (OpenRouter/Alibaba) - mean of 3": {
+      "arms": [
+        "q4a3bmax",
+        "q4a3bmaxr2",
+        "q4a3bmaxr3"
+      ],
+      "pin": null
+    },
     "Sonnet 5": {
       "arms": [
         "sonnet5"
@@ -7632,7 +7708,8 @@
     }
   },
   "run_notes": {
-    "museember11xhigh": "repo 1 leg is the repeat museember11xhighb (the runner died 45 minutes in on a Rosetta assertion (exit 133) and wrote no metrics row; the repeat ran the identical configuration)"
+    "museember11xhigh": "repo 1 leg is the repeat museember11xhighb (the runner died 45 minutes in on a Rosetta assertion (exit 133) and wrote no metrics row; the repeat ran the identical configuration)",
+    "q4a3bmax": "repo 1 leg is the repeat q4a3bmaxb (the provider's output content filter ended the session at turn 116 ('Output data may contain inappropriate content') before a report was written; the repeat ran the identical configuration)"
   },
   "schema": 1
 }
