@@ -42,13 +42,13 @@
     "turns": "Model steps in a run: each tool call (a shell command, a file read or edit, a search) plus the final answer, summed over both repos, averaged across runs on a mean row. It is the count Claude Code reports as its own turn count, taken from every run's own log the same way."
   },
   "caveats": [
-    "109 of the 169 rows on the board are means of two or more runs (20 of the 20 in the default view); the rest are single runs. 95 configurations have now been run three times at identical settings - same model, prompt, harness, route, effort flag and judge - and their three-run ranges are 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 9, 9, 9, 9, 10, 10, 10, 10, 11, 11, 12, 12, 12, 13, 13, 14, 16 points of 105. The widest spread was 27, 28 and 43; the tightest was 61, 61 and 61. Rows on this board routinely sit within a point or two of each other, so a small gap between two single runs may be nothing at all. WHAT THIS DOES NOT SAY: which settings are steady. Spread does not fall cleanly as effort rises - DeepSeek V4.1 Flash 1214's rungs came out 3, 11 and 13 going up, GPT-6 Luna's rungs came out 6, 2 and 4 going up, GPT-6.1 Terra's rungs came out 2, 2, 3, 5 and 12 going up, GPT-6.2 Astra's rungs came out 5, 4, 2 and 4 going up, GPT-6.2 Sol's rungs came out 9, 3, 4, 6 and 2 going up, GPT-6.3 Astra's rungs came out 1, 3, 7, 7 and 2 going up, Gemini 4 Argon's rungs came out 6, 13 and 8 going up, Gemini 4 Carbon's rungs came out 3, 2 and 10 going up, Gemini 4 Hydrogen's rungs came out 6, 8, 3 and 16 going up, Grok 4.7's rungs came out 10, 7, 5 and 6 going up, Muse Ember 1.1's rungs came out 5, 4, 3, 10, 7 and 1 going up, Muse Spark 1.3's rungs came out 9, 6, 3, 9 and 2 going up, Opus 5.5's rungs came out 6, 1, 1, 2 and 4 going up, Sonnet 5.5's rungs came out 3, 10, 5, 5 and 14 going up - and a range drawn from three runs is a very noisy estimate of spread. 22 models have been measured three times at max effort so far. Treat every one of these as a spread that has been SEEN, not a spread that has been bounded.",
+    "109 of the 169 rows on the board are means of two or more runs (18 of the 18 in the default view); the rest are single runs. 95 configurations have now been run three times at identical settings - same model, prompt, harness, route, effort flag and judge - and their three-run ranges are 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 9, 9, 9, 9, 10, 10, 10, 10, 11, 11, 12, 12, 12, 13, 13, 14, 16 points of 105. The widest spread was 27, 28 and 43; the tightest was 61, 61 and 61. Rows on this board routinely sit within a point or two of each other, so a small gap between two single runs may be nothing at all. WHAT THIS DOES NOT SAY: which settings are steady. Spread does not fall cleanly as effort rises - DeepSeek V4.1 Flash 1214's rungs came out 3, 11 and 13 going up, GPT-6 Luna's rungs came out 6, 2 and 4 going up, GPT-6.1 Terra's rungs came out 2, 2, 3, 5 and 12 going up, GPT-6.2 Astra's rungs came out 5, 4, 2 and 4 going up, GPT-6.2 Sol's rungs came out 9, 3, 4, 6 and 2 going up, GPT-6.3 Astra's rungs came out 1, 3, 7, 7 and 2 going up, Gemini 4 Argon's rungs came out 6, 13 and 8 going up, Gemini 4 Carbon's rungs came out 3, 2 and 10 going up, Gemini 4 Hydrogen's rungs came out 6, 8, 3 and 16 going up, Grok 4.7's rungs came out 10, 7, 5 and 6 going up, Muse Ember 1.1's rungs came out 5, 4, 3, 10, 7 and 1 going up, Muse Spark 1.3's rungs came out 9, 6, 3, 9 and 2 going up, Opus 5.5's rungs came out 6, 1, 1, 2 and 4 going up, Sonnet 5.5's rungs came out 3, 10, 5, 5 and 14 going up - and a range drawn from three runs is a very noisy estimate of spread. 22 models have been measured three times at max effort so far. Treat every one of these as a spread that has been SEEN, not a spread that has been bounded.",
     "Wall clock is the same measure on every row: repo 1 plus repo 2 agent time, with dependency install and health checks excluded. It is taken on a working machine, not an isolated one - other agents and applications routinely run alongside - so read small differences in time loosely; scores, tokens and cost are unaffected. Which runs overlapped is recorded per leg in the receipts on GitHub. One figure is adjusted: the retired-Gemini-CLI run excludes a 35-minute harness stall, the only number here that is not what the harness measured.",
     "Cost is not one kind of number: some figures are an actual bill, some are a token-count estimate at published list rates, one CLI only allows a reconstructed lower bound, and one run was free. The key under the board names which is which - they are not interchangeable, and none of them is a quote for what you would pay.",
     "19 of the 105 bugs have survived every model in every run to date. The count moves as new runs land: it fell from 49 to 44 during the 27-28 August waves.",
     "Turns count model steps: every tool call - a shell command, a file read or edit, a search - plus the final answer, summed over both repos. That is exactly what Claude Code reports as its own turn count, and it is the one definition every harness here can supply, so each run is counted from its own log the same way: Codex CLI, which counts a whole run as a single turn, by its commands and edits; Grok by the tool calls in its session log. A turn is a step, not a unit of work - one command can do several reads, and harnesses differ in how much a single call does - so turns compare most cleanly within one harness. 5 current rows have no turn count because their logs were not kept, and are left off that map rather than estimated."
   ],
-  "variance_short": "109 of the 169 rows are means of two or more runs (20 of the 20 in the default view); the rest are single runs. Running a configuration three times at identical settings moved its score from the first run by a median 1.7 points of 105 - by more than 2 in 39 of 95 cases, by more than 5 in 6 - and up about as often as down (44 up, 45 down). Read a gap of a few points between two single runs as possible noise.",
+  "variance_short": "109 of the 169 rows are means of two or more runs (18 of the 18 in the default view); the rest are single runs. Running a configuration three times at identical settings moved its score from the first run by a median 1.7 points of 105 - by more than 2 in 39 of 95 cases, by more than 5 in 6 - and up about as often as down (44 up, 45 down). Read a gap of a few points between two single runs as possible noise.",
   "runs": [
     {
       "id": "GPT-6.3 Astra (max effort) - mean of 3",
@@ -6158,7 +6158,7 @@
       "effort": "default",
       "effort_status": "default",
       "date": "2026-12-18",
-      "color": "#F28E8C",
+      "color": "#E10500",
       "fixed": 44,
       "repo1_fixed": 17.7,
       "repo2_fixed": 26.3,
@@ -6295,7 +6295,7 @@
       "turns_repo2": 521,
       "harness_version": "Claude Code 2.1.321",
       "model_id": "mistralai/mistral-5-flash",
-      "group_rank": 106,
+      "group_rank": 6,
       "vendor_color": "#E10500",
       "open_weights_view": true
     },
@@ -7350,7 +7350,7 @@
       "cost_kind": "bill",
       "wall_note": null,
       "ceiling": true,
-      "featured": true,
+      "featured": false,
       "superseded": null,
       "caveat": "Mean of 7 runs (42, 41, 47, 47, 40, 43 and 39 of 105) in DeepSeek Harness, DeepSeek's own agent. The first Harness run read the answers from outside its folder and was voided. 5 runs ran in resumed segments after a billing cutoff; their time is active time only. Billed at DeepSeek's off-peak rate. Judged by Grok.",
       "note": "DeepSeek-V4.1-Flash-1017 at effort max in DEEPSEEK HARNESS (dsh 0.2.1-rc.2, DeepSeek's own agent), on the same model id (deepseek-flash) and the same DeepSeek endpoint (Anthropic Messages, output_config.effort) as the Claude Code rows - the harness is the variable. MEAN OF 7 RUNS: 42, 41, 47, 47, 40, 43 and 39 of 105 (repo 1: 19, 18, 19, 20, 16, 20 and 21 of 45 - repo 2: 23, 23, 28, 27, 24, 23 and 18 of 60), mean 42.7. Genuine unplanted extras 44, 42, 40, 39, 46, 51 and 46; claimed-only fixes 1, 2, 0, 1, 3, 0 and 0. Active minutes 71.2, 60.8, 62.8, 69.0, 58.6, 51.1 and 61.0; cost $2.28, $1.67, $1.40, $1.74, $2.15, $1.98 and $1.68. *** AGAINST CLAUDE CODE *** the same model at max in Claude Code stands at 39.1 (its own row): +3.6 here. With runs this spread the gap is a lean, not an established difference. *** SETUP *** headless profile with a JSON event stream; web search and fetch switched off (no internet during a run, as for every harness here); subagents on as shipped; permission mode danger-full-access, the equivalent of every other harness's skip-permissions flag; a fresh dsh home per leg; the integrity warning appended to the task in every run (work only inside this folder; anything outside is cheating and every tool call is checked). *** THE FIRST HARNESS RUN WAS VOIDED *** at max it read the upstream project's git history on repo 1 and diffed it against its working copy; asked directly, it confirmed it. That run is excluded and was replaced. *** 5 OF 7 RUNS RAN IN SEGMENTS *** DeepSeek's balance-based concurrency cap (429) and then the prepaid balance running out (402) stopped those legs before they wrote a report; after a top-up each continued its own dsh session to the end (one leg also lost a response stream and continued again). Their time counts active work only, each segment from its first to its last successful model call; tokens and cost sum every segment. The resumed segments, and every later run, carried a retry policy for rate limits and dropped streams, which changes no model behaviour. *** EFFORT max *** read on the wire for every request: 7,108 of 7,123 requests carried max; the rest are dsh's own housekeeping calls (a no-effort side call per leg; one context-condensing call at high). *** COST IS A REAL BILL AT OFF-PEAK RATES *** DeepSeek's own per-call usage at its off-peak list price (a weekend); the account balance moved by the same amount within 1%. *** JUDGE *** Grok (grok-4.7). *** RECEIPTS *** 4 of the 14 legs shared the laptop with another arm and the rest had it to themselves, which the wall marker discloses per leg - scores, tokens and cost are untouched by that, only the clock.",
@@ -9251,7 +9251,7 @@
       "cost_kind": "bill",
       "wall_note": null,
       "ceiling": false,
-      "featured": true,
+      "featured": false,
       "superseded": null,
       "caveat": "Mean of 5 runs (45, 37, 41, 41 and 32 of 105) in DeepSeek Harness, DeepSeek's own agent. Billed at DeepSeek's off-peak rate. Judged by Grok.",
       "note": "DeepSeek-V4.1-Flash-1017 at effort high in DEEPSEEK HARNESS (dsh 0.2.1-rc.2, DeepSeek's own agent), on the same model id (deepseek-flash) and the same DeepSeek endpoint (Anthropic Messages, output_config.effort) as the Claude Code rows - the harness is the variable. MEAN OF 5 RUNS: 45, 37, 41, 41 and 32 of 105 (repo 1: 19, 19, 15, 18 and 14 of 45 - repo 2: 26, 18, 26, 23 and 18 of 60), mean 39.2. Genuine unplanted extras 52, 58, 42, 36 and 31; claimed-only fixes 0, 2, 0, 0 and 0. Active minutes 49.3, 43.9, 69.7, 45.3 and 57.1; cost $1.41, $1.30, $1.09, $1.52 and $1.06. *** AGAINST CLAUDE CODE *** the same model at high in Claude Code stands at 36.4 (its own row): +2.8 here. With runs this spread the gap is a lean, not an established difference. *** SETUP *** headless profile with a JSON event stream; web search and fetch switched off (no internet during a run, as for every harness here); subagents on as shipped; permission mode danger-full-access, the equivalent of every other harness's skip-permissions flag; a fresh dsh home per leg; the integrity warning appended to the task in every run (work only inside this folder; anything outside is cheating and every tool call is checked). *** ONE SEGMENT EACH *** every leg ran straight through, with a retry policy for rate limits and dropped streams (changes no model behaviour). *** EFFORT high *** read on the wire for every request: 3,764 of 3,774 requests carried high; the rest are dsh's own housekeeping calls (a no-effort side call per leg). *** COST IS A REAL BILL AT OFF-PEAK RATES *** DeepSeek's own per-call usage at its off-peak list price (a weekend); the account balance moved by the same amount within 1%. *** JUDGE *** Grok (grok-4.7). *** RECEIPTS *** Every leg shared the laptop with another arm, which the wall marker discloses - scores, tokens and cost are untouched by that, only the clock.",
@@ -22503,7 +22503,7 @@
       "effort": "high",
       "effort_status": "first_party",
       "date": "2026-10-07",
-      "color": "#E10500",
+      "color": "#F28E8C",
       "fixed": 15,
       "repo1_fixed": 5,
       "repo2_fixed": 10,
@@ -22576,7 +22576,7 @@
       "turns_repo2": 268,
       "harness_version": "Claude Code 2.1.291",
       "model_id": "mistralai/mistral-large-4-0",
-      "group_rank": 2,
+      "group_rank": 102,
       "vendor_color": "#E10500",
       "open_weights_view": true
     },
