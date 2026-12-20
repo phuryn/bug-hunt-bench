@@ -5101,6 +5101,8 @@ Runs: 34, 40 and 44 of 105 (repo 1: 16, 18 and 20 - repo 2: 18, 22 and 24).
 
 What it shows. Low averages 39.3 of 105 at $2.38 a run, the same score as high (39.3 at $3.50) and -3.7 on max (43.0 at $4.63). A lower tier tying a higher one is an anomaly by this board's rule, so it is named here rather than smoothed over: low's runs (34, 40 and 44) span high's (39, 37 and 42), and low and high think about the same in these runs: 247 and 274 reasoning tokens a call, against 369 at max. On this board, Mistral 5 Flash's effort dial buys little.
 
+One run fixed bug 54 (repo 2), which no published run had fixed before: 17 bugs now survive every run on the board.
+
 Effort: low is sent on every call. A probe on this API did not separate low from high (low 2,671 to 12,507 completion tokens over five calls, high 4,647 to 10,217), so the row carries Mistral's documented tier, not a measured one.
 
 Cost is at Mistral's list price ($0.21 input, $0.025 cache read, $0.60 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.
