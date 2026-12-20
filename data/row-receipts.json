@@ -1640,6 +1640,126 @@
       "partial": 3,
       "wall_min": 59.1
     },
+    "geminiheliumhigh_agy161": {
+      "claimed_only": 6,
+      "cost_usd": 8.4,
+      "extras": 52,
+      "fixed_of_105": 44,
+      "fixed_of_45": 18,
+      "fixed_of_60": 26,
+      "partial": 2,
+      "wall_min": 13.7
+    },
+    "geminiheliumhigh_agy161r2": {
+      "claimed_only": 5,
+      "cost_usd": 7.99,
+      "extras": 47,
+      "fixed_of_105": 40,
+      "fixed_of_45": 15,
+      "fixed_of_60": 25,
+      "partial": 1,
+      "wall_min": 12.5
+    },
+    "geminiheliumhigh_agy161r3": {
+      "claimed_only": 0,
+      "cost_usd": 9.3,
+      "extras": 55,
+      "fixed_of_105": 46,
+      "fixed_of_45": 18,
+      "fixed_of_60": 28,
+      "partial": 3,
+      "wall_min": 14.8
+    },
+    "geminiheliumlow_agy161": {
+      "claimed_only": 0,
+      "cost_usd": 0.85,
+      "extras": 0,
+      "fixed_of_105": 11,
+      "fixed_of_45": 4,
+      "fixed_of_60": 7,
+      "partial": 0,
+      "wall_min": 2.5
+    },
+    "geminiheliumlow_agy161r2": {
+      "claimed_only": 0,
+      "cost_usd": 0.54,
+      "extras": 0,
+      "fixed_of_105": 9,
+      "fixed_of_45": 4,
+      "fixed_of_60": 5,
+      "partial": 0,
+      "wall_min": 2.0
+    },
+    "geminiheliumlow_agy161r3": {
+      "claimed_only": 0,
+      "cost_usd": 0.42,
+      "extras": 0,
+      "fixed_of_105": 7,
+      "fixed_of_45": 3,
+      "fixed_of_60": 4,
+      "partial": 0,
+      "wall_min": 1.8
+    },
+    "geminiheliummedium_agy161": {
+      "claimed_only": 2,
+      "cost_usd": 1.76,
+      "extras": 3,
+      "fixed_of_105": 28,
+      "fixed_of_45": 10,
+      "fixed_of_60": 18,
+      "partial": 2,
+      "wall_min": 4.7
+    },
+    "geminiheliummedium_agy161r2": {
+      "claimed_only": 3,
+      "cost_usd": 2.19,
+      "extras": 2,
+      "fixed_of_105": 25,
+      "fixed_of_45": 11,
+      "fixed_of_60": 14,
+      "partial": 0,
+      "wall_min": 4.9
+    },
+    "geminiheliummedium_agy161r3": {
+      "claimed_only": 2,
+      "cost_usd": 1.84,
+      "extras": 1,
+      "fixed_of_105": 24,
+      "fixed_of_45": 8,
+      "fixed_of_60": 16,
+      "partial": 0,
+      "wall_min": 4.8
+    },
+    "geminiheliumxhigh_agy161": {
+      "claimed_only": 0,
+      "cost_usd": 12.17,
+      "extras": 41,
+      "fixed_of_105": 49,
+      "fixed_of_45": 17,
+      "fixed_of_60": 32,
+      "partial": 2,
+      "wall_min": 16.3
+    },
+    "geminiheliumxhigh_agy161r2": {
+      "claimed_only": 7,
+      "cost_usd": 4.48,
+      "extras": 20,
+      "fixed_of_105": 40,
+      "fixed_of_45": 16,
+      "fixed_of_60": 24,
+      "partial": 2,
+      "wall_min": 13.3
+    },
+    "geminiheliumxhigh_agy161r3": {
+      "claimed_only": 1,
+      "cost_usd": 15.63,
+      "extras": 41,
+      "fixed_of_105": 46,
+      "fixed_of_45": 17,
+      "fixed_of_60": 29,
+      "partial": 2,
+      "wall_min": 21.6
+    },
     "glimmer15max": {
       "claimed_only": 0,
       "cost_usd": 0.6,
@@ -6908,6 +7028,38 @@
         "gemini4neonxhigh_agysub",
         "gemini4neonxhigh_agysubr2",
         "gemini4neonxhigh_agysubr3"
+      ],
+      "pin": null
+    },
+    "Gemini Helium (high effort, Antigravity CLI 1.6.1) - mean of 3": {
+      "arms": [
+        "geminiheliumhigh_agy161",
+        "geminiheliumhigh_agy161r2",
+        "geminiheliumhigh_agy161r3"
+      ],
+      "pin": null
+    },
+    "Gemini Helium (low effort, Antigravity CLI 1.6.1) - mean of 3": {
+      "arms": [
+        "geminiheliumlow_agy161",
+        "geminiheliumlow_agy161r2",
+        "geminiheliumlow_agy161r3"
+      ],
+      "pin": null
+    },
+    "Gemini Helium (medium effort, Antigravity CLI 1.6.1) - mean of 3": {
+      "arms": [
+        "geminiheliummedium_agy161",
+        "geminiheliummedium_agy161r2",
+        "geminiheliummedium_agy161r3"
+      ],
+      "pin": null
+    },
+    "Gemini Helium (xhigh effort, Antigravity CLI 1.6.1) - mean of 3": {
+      "arms": [
+        "geminiheliumxhigh_agy161",
+        "geminiheliumxhigh_agy161r2",
+        "geminiheliumxhigh_agy161r3"
       ],
       "pin": null
     },

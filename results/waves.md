@@ -5018,3 +5018,26 @@ Runs: 19, 15 and 17 of 105 (repo 1: 8, 6 and 8 - repo 2: 11, 9 and 9).
 Effort: the row is labelled default. It sent OpenRouter reasoning effort max on every call, but probes through this route showed no tier binding: a first sweep read the tiers as inverted, and a recheck at n=5 on two prompts did not reproduce that, on Inworld or on DeepInfra. Inworld does not report its precision.
 
 Cost is OpenRouter's bill at Inworld's price ($0.30 input, $0.04 cache read, $1.20 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.
+
+## Gemini Helium — all four levels on Antigravity CLI 1.6.1, means of 3 (Dec 20)
+
+Google's Gemini Helium, released Dec 18 as the successor to Gemini 4 Hydrogen, at all four thinking levels through the Antigravity CLI 1.6.1, signed in with a Google AI Ultra subscription (no API key), one Linux cloud machine per leg, three identical runs per level. Every leg read CLI version 1.6.1 and every stream reported the level's own model string.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Gemini Helium (xhigh effort, Antigravity CLI 1.6.1) - mean of 3 | Antigravity CLI 1.6.1 | **45** / 105 | 16.7 / 45 | 28.3 / 60 | 17.0 min | $10.76 |
+| Gemini Helium (high effort, Antigravity CLI 1.6.1) - mean of 3 | Antigravity CLI 1.6.1 | **43.3** / 105 | 17 / 45 | 26.3 / 60 | 13.7 min | $8.56 |
+| Gemini Helium (medium effort, Antigravity CLI 1.6.1) - mean of 3 | Antigravity CLI 1.6.1 | **25.7** / 105 | 9.7 / 45 | 16 / 60 | 4.9 min | $1.94 |
+| Gemini Helium (low effort, Antigravity CLI 1.6.1) - mean of 3 | Antigravity CLI 1.6.1 | **9** / 105 | 3.7 / 45 | 5.3 / 60 | 2.1 min | $0.60 |
+| Gemini 4 Hydrogen (xhigh effort, Antigravity CLI) - mean of 3 | Antigravity CLI 1.5.8 | 32.7 / 105 | 9.3 / 45 | 23.3 / 60 | 35.8 min | $7.07 |
+| Gemini 4 Hydrogen (high effort, Antigravity CLI) - mean of 3 | Antigravity CLI 1.5.8 | 28.3 / 105 | 10 / 45 | 18.3 / 60 | 22.4 min | $4.42 |
+| Gemini 4 Hydrogen (medium effort, Antigravity CLI) - mean of 3 | Antigravity CLI 1.5.8 | 24.7 / 105 | 9.7 / 45 | 15 / 60 | 19.9 min | $2.10 |
+| Gemini 4 Hydrogen (low effort, Antigravity CLI) - mean of 3 | Antigravity CLI 1.5.8 | 10.3 / 105 | 5.3 / 45 | 5 / 60 | 7.2 min | $0.43 |
+
+Runs: xhigh 49, 40 and 46; high 44, 40 and 46; medium 28, 25 and 24; low 11, 9 and 7 of 105.
+
+What it shows. Against Gemini 4 Hydrogen at the same level: xhigh +12.3, high +15.0, medium +1.0, low -1.3. The Hydrogen rows ran CLI 1.5.8 on a Windows laptop in November, so each step is model plus CLI build and machine. Gemini 4 Neon on CLI 1.5.20 and the same cloud machines: xhigh 60.4, high 57.6, medium 44, low 29.7. xhigh and high are within each other's run spread.
+
+Effort. In these runs the main conversation thought xhigh 63,145 to 87,913; high 26,625 to 29,135; medium 16,088 to 18,660; low 3,893 to 5,065 tokens per run, no overlap between levels.
+
+Cost is a list estimate at Google's launch rate for Gemini Helium ($1.50 input, $7.50 output per million, thinking billed as output; $0.075 cached) from the CLI's own per-step token counts, sub-agents included. Judged by Grok (grok-4.7), blind.
