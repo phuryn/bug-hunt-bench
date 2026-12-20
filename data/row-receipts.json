@@ -3310,6 +3310,26 @@
       "partial": 5,
       "wall_min": 32.4
     },
+    "m5flashcchighr4": {
+      "claimed_only": 1,
+      "cost_usd": 3.14,
+      "extras": 52,
+      "fixed_of_105": 40,
+      "fixed_of_45": 18,
+      "fixed_of_60": 22,
+      "partial": 2,
+      "wall_min": 25.1
+    },
+    "m5flashcchighr5": {
+      "claimed_only": 0,
+      "cost_usd": 4.56,
+      "extras": 67,
+      "fixed_of_105": 46,
+      "fixed_of_45": 19,
+      "fixed_of_60": 27,
+      "partial": 4,
+      "wall_min": 30.7
+    },
     "m5flashcclow": {
       "claimed_only": 0,
       "cost_usd": 2.32,
@@ -3340,6 +3360,26 @@
       "partial": 2,
       "wall_min": 24.5
     },
+    "m5flashcclowr4": {
+      "claimed_only": 0,
+      "cost_usd": 4.06,
+      "extras": 70,
+      "fixed_of_105": 37,
+      "fixed_of_45": 15,
+      "fixed_of_60": 22,
+      "partial": 5,
+      "wall_min": 30.7
+    },
+    "m5flashcclowr5": {
+      "claimed_only": 0,
+      "cost_usd": 2.75,
+      "extras": 62,
+      "fixed_of_105": 37,
+      "fixed_of_45": 16,
+      "fixed_of_60": 21,
+      "partial": 6,
+      "wall_min": 31.2
+    },
     "m5flashccmax": {
       "claimed_only": 0,
       "cost_usd": 3.97,
@@ -3369,6 +3409,26 @@
       "fixed_of_60": 15,
       "partial": 2,
       "wall_min": 46.8
+    },
+    "m5flashccmaxr4": {
+      "claimed_only": 0,
+      "cost_usd": 2.96,
+      "extras": 66,
+      "fixed_of_105": 42,
+      "fixed_of_45": 18,
+      "fixed_of_60": 24,
+      "partial": 3,
+      "wall_min": 30.6
+    },
+    "m5flashccmaxr5": {
+      "claimed_only": 0,
+      "cost_usd": 3.42,
+      "extras": 66,
+      "fixed_of_105": 42,
+      "fixed_of_45": 17,
+      "fixed_of_60": 25,
+      "partial": 5,
+      "wall_min": 39.9
     },
     "mimo26flash": {
       "claimed_only": 4,
@@ -7390,6 +7450,16 @@
       ],
       "pin": null
     },
+    "Mistral 5 Flash (high effort, Mistral API) - mean of 5": {
+      "arms": [
+        "m5flashcchigh",
+        "m5flashcchighr2",
+        "m5flashcchighr3",
+        "m5flashcchighr4",
+        "m5flashcchighr5"
+      ],
+      "pin": null
+    },
     "Mistral 5 Flash (low effort, Mistral API) - mean of 3": {
       "arms": [
         "m5flashcclow",
@@ -7398,11 +7468,31 @@
       ],
       "pin": null
     },
+    "Mistral 5 Flash (low effort, Mistral API) - mean of 5": {
+      "arms": [
+        "m5flashcclow",
+        "m5flashcclowr2",
+        "m5flashcclowr3",
+        "m5flashcclowr4",
+        "m5flashcclowr5"
+      ],
+      "pin": null
+    },
     "Mistral 5 Flash (max effort, Mistral API) - mean of 3": {
       "arms": [
         "m5flashccmax",
         "m5flashccmaxr2",
         "m5flashccmaxr3"
+      ],
+      "pin": null
+    },
+    "Mistral 5 Flash (max effort, Mistral API) - mean of 5": {
+      "arms": [
+        "m5flashccmax",
+        "m5flashccmaxr2",
+        "m5flashccmaxr3",
+        "m5flashccmaxr4",
+        "m5flashccmaxr5"
       ],
       "pin": null
     },
@@ -7976,6 +8066,7 @@
   "run_notes": {
     "m5flashccmax": "repo 2 leg is the repeat m5flashccmaxb (Mistral ended a reply with finish_reason error after 195 characters and the Anthropic-to-Mistral shim passed it on as an ordinary end of turn, so Claude Code stopped before writing a report; the repeat ran the same configuration with the shim retrying such a reply as an upstream error)",
     "m5flashccmaxr3": "repo 2 leg is the repeat m5flashccmaxr3b (the runner's loop guard stopped the leg at 313 calls with no edits yet, though its last 200 calls were all distinct (exploring, not looping); the repeat ran the identical configuration under a guard that stops repetition only)",
+    "m5flashccmaxr5": "repo 2 leg is the repeat m5flashccmaxr5b (Claude Code ended the run after 524 turns with a message announcing the report it was about to write, and never wrote it; with no report the run is a failed one, and the repeat ran the identical configuration)",
     "museember11xhigh": "repo 1 leg is the repeat museember11xhighb (the runner died 45 minutes in on a Rosetta assertion (exit 133) and wrote no metrics row; the repeat ran the identical configuration)",
     "q4a3bmax": "repo 1 leg is the repeat q4a3bmaxb (the provider's output content filter ended the session at turn 116 ('Output data may contain inappropriate content') before a report was written; the repeat ran the identical configuration)"
   },

@@ -9,11 +9,11 @@ If the numbers save you a benchmark run of your own, **star this repo** — that
 <!-- leaderboard:start -->
 ![Bug Hunt Bench leaderboard, the featured runs, updated Dec 20, 2026](assets/leaderboard.png?v=2026-12-20-98a660df)
 
-**Updated Dec 20, 2026 · 263 rows from 471 scored runs · 65 models · 17 of 105 bugs have never been fixed by any model.**
+**Updated Dec 20, 2026 · 266 rows from 477 scored runs · 65 models · 17 of 105 bugs have never been fixed by any model.**
 
 **Current leader:** GPT-6.3 Astra at `max` effort — **64.7 / 105** (26/45 on repo 1, 38.7/60 on repo 2).
 
-**Best per lab:** OpenAI: GPT-6.3 Astra (`max`) 64.7 · Google: Gemini 4 Neon (`xhigh`) 60.4 · Anthropic: Fable 5.2 (`max`) 58 · DeepSeek: DeepSeek V4.1 Flash 1214 (`max`) 49 · Mistral: Mistral 5 Flash (`max`) 43 · Meta: Muse Wonder Full 1.0 (`max`) 42 · Amazon: Ergo 1.0 (`default`) 41 · Moonshot AI: Kimi K3.1 Pro (`max`) 36 · MiniMax: MiniMax M4 (`max`) 31.3 · Unbiased: Pareto (ex-Union Alpha) (`default`) 30.7 · xAI: Grok 4.7 (`xhigh`) 29 · Z.ai: GLM-5.4 (`max`) 28 · Alibaba: Qwen3.8-Flash (`max`) 26 · Xiaomi: MiMo-V2.6-Flash (`default`) 23.3 · Tencent: Hy4 Preview (`default`) 18
+**Best per lab:** OpenAI: GPT-6.3 Astra (`max`) 64.7 · Google: Gemini 4 Neon (`xhigh`) 60.4 · Anthropic: Fable 5.2 (`max`) 58 · DeepSeek: DeepSeek V4.1 Flash 1214 (`max`) 49 · Mistral: Mistral 5 Flash (`max`) 42.6 · Meta: Muse Wonder Full 1.0 (`max`) 42 · Amazon: Ergo 1.0 (`default`) 41 · Moonshot AI: Kimi K3.1 Pro (`max`) 36 · MiniMax: MiniMax M4 (`max`) 31.3 · Unbiased: Pareto (ex-Union Alpha) (`default`) 30.7 · xAI: Grok 4.7 (`xhigh`) 29 · Z.ai: GLM-5.4 (`max`) 28 · Alibaba: Qwen3.8-Flash (`max`) 26 · Xiaomi: MiMo-V2.6-Flash (`default`) 23.3 · Tencent: Hy4 Preview (`default`) 18
 
 | # | Model | Harness | Effort | Runs | Fixed /105 | Repo 1 /45 | Repo 2 /60 | Extras | Wall | Cost | Date |
 |--:|---|---|---|--:|--:|--:|--:|--:|--:|--:|---|
@@ -48,25 +48,25 @@ If the numbers save you a benchmark run of your own, **star this repo** — that
 | 29 | Gemini 4 Neon | Antigravity CLI | medium | 3 | **44** | 18.7 | 25.3 | 24.3 | 27 min | $11.26 | 2026-12-01 |
 | 30 | GPT-5.6 Sol | Codex CLI | max | 2 | **43.5** | 19 | 24.5 | 48.5 | 253 min | $95.35 | 2026-09-16 |
 | 31 | Gemini Helium | Antigravity CLI | high | 3 | **43.3** | 17 | 26.3 | 51.3 | 14 min | $8.56 | 2026-12-20 |
-| 32 | Mistral 5 Flash | Claude Code / Mistral API | max | 3 | **43** | 20.3 | 22.7 | 78 | 57 min | $4.63 | 2026-12-20 |
-| 33 | GPT-6 Astra | Codex CLI | xhigh | 1 | **43** | 23 | 20 | 53 | 59 min | $24.22 | 2026-09-04 |
-| 34 | Fable 5.2 | Claude Code | high | 2 | **43** | 19.5 | 23.5 | 16.5 | 40 min | $46.67 | 2026-11-10 |
-| 35 | Fable 5.1 | Claude Code | max | 1 | **43** | 19 | 24 | 11 | 73 min | $87.18 | 2026-09-01 |
-| 36 | DeepSeek V4.1 Flash 1017 | DeepSeek Harness / DeepSeek API | max | 7 | **42.7** | 19 | 23.7 | 44 | 62 min | $1.84 bill | 2026-10-18 |
-| 37 | GPT-6.1 Sol | Codex CLI | xhigh | 3 | **42.7** | 22.3 | 20.3 | 56.7 | 99 min | $4.35 | 2026-09-30 |
+| 32 | GPT-6 Astra | Codex CLI | xhigh | 1 | **43** | 23 | 20 | 53 | 59 min | $24.22 | 2026-09-04 |
+| 33 | Fable 5.2 | Claude Code | high | 2 | **43** | 19.5 | 23.5 | 16.5 | 40 min | $46.67 | 2026-11-10 |
+| 34 | Fable 5.1 | Claude Code | max | 1 | **43** | 19 | 24 | 11 | 73 min | $87.18 | 2026-09-01 |
+| 35 | DeepSeek V4.1 Flash 1017 | DeepSeek Harness / DeepSeek API | max | 7 | **42.7** | 19 | 23.7 | 44 | 62 min | $1.84 bill | 2026-10-18 |
+| 36 | GPT-6.1 Sol | Codex CLI | xhigh | 3 | **42.7** | 22.3 | 20.3 | 56.7 | 99 min | $4.35 | 2026-09-30 |
+| 37 | Mistral 5 Flash | Claude Code / Mistral API | max | 5 | **42.6** | 19.2 | 23.4 | 73.2 | 48 min | $4.06 | 2026-12-20 |
 | 38 | Muse Wonder Full 1.0 | Muse Code / Meta API | max | 2 | **42** | 21.5 | 20.5 | 36.5 | 145 min | — | 2026-10-14 |
 | 39 | Opus 5.5 | Claude Code | max | 3 | **41.7** | 19 | 22.7 | 9 | 67 min | $58.53 | 2026-09-23 |
 | 40 | Fable 5.2 | Claude Code | medium | 2 | **41.5** | 18 | 23.5 | 17.5 | 20 min | $26.55 | 2026-11-10 |
 | 41 | Muse Wonder Full 1.0 | Muse Code / Meta API | xhigh | 2 | **41.5** | 16 | 25.5 | 24.5 | 90 min | — | 2026-10-14 |
 | 42 | Ergo 1.0 | OpenCode 2 / OpenRouter | default | 3 | **41** | 18.3 | 22.7 | 38.3 | 71 min | $9.63 | 2026-12-03 |
 | 43 | Fable 5.2 | Claude Code | low | 2 | **41** | 19.5 | 21.5 | 14.5 | 19 min | $24.32 | 2026-11-10 |
-| 44 | GPT-6.1 Terra | Codex CLI | max | 3 | **40.7** | 18 | 22.7 | 48 | 37 min | $3.88 | 2026-10-26 |
-| 45 | Gemini 4 Argon | Antigravity CLI | high | 3 | **40.7** | 13 | 27.7 | 7.3 | 56 min | $7.16 | 2026-10-14 |
-| 46 | Mistral 5 Flash | Claude Code / Mistral API | low | 3 | **39.3** | 18 | 21.3 | 59 | 26 min | $2.38 | 2026-12-20 |
-| 47 | Mistral 5 Flash | Claude Code / Mistral API | high | 3 | **39.3** | 17 | 22.3 | 60 | 36 min | $3.50 | 2026-12-20 |
-| 48 | Gemini 4 Argon | Antigravity CLI | medium | 3 | **39.3** | 13.7 | 25.7 | 11.3 | 60 min | $7.50 | 2026-10-14 |
-| 49 | DeepSeek V4.1 Flash 1017 | DeepSeek Harness / DeepSeek API | high | 5 | **39.2** | 17 | 22.2 | 43.8 | 53 min | $1.27 bill | 2026-10-18 |
-| 50 | GPT-5.6 Sol | Codex CLI | xhigh | 1 | **39** | 18 | 21 | 59 | 126 min | $52.75 | 2026-08-28 |
+| 44 | Mistral 5 Flash | Claude Code / Mistral API | high | 5 | **40.8** | 17.6 | 23.2 | 59.8 | 33 min | $3.64 | 2026-12-20 |
+| 45 | GPT-6.1 Terra | Codex CLI | max | 3 | **40.7** | 18 | 22.7 | 48 | 37 min | $3.88 | 2026-10-26 |
+| 46 | Gemini 4 Argon | Antigravity CLI | high | 3 | **40.7** | 13 | 27.7 | 7.3 | 56 min | $7.16 | 2026-10-14 |
+| 47 | Gemini 4 Argon | Antigravity CLI | medium | 3 | **39.3** | 13.7 | 25.7 | 11.3 | 60 min | $7.50 | 2026-10-14 |
+| 48 | DeepSeek V4.1 Flash 1017 | DeepSeek Harness / DeepSeek API | high | 5 | **39.2** | 17 | 22.2 | 43.8 | 53 min | $1.27 bill | 2026-10-18 |
+| 49 | GPT-5.6 Sol | Codex CLI | xhigh | 1 | **39** | 18 | 21 | 59 | 126 min | $52.75 | 2026-08-28 |
+| 50 | Mistral 5 Flash | Claude Code / Mistral API | low | 5 | **38.4** | 17 | 21.4 | 61.8 | 28 min | $2.79 | 2026-12-20 |
 | 51 | GPT-6.1 Sol | Codex CLI | high | 2 | **36.5** | 17 | 19.5 | 40 | 70 min | $3.26 | 2026-09-30 |
 | 52 | GPT-6.2 Sol | Codex CLI | low | 3 | **36** | 13.7 | 22.3 | 28.7 | 19 min | $1.96 | 2026-11-18 |
 | 53 | Kimi K3.1 Pro | Claude Code / Moonshot API | max | 3 | **36** | 17 | 19 | 29.3 | 65 min | $13.76 bill | 2026-10-23 |
@@ -199,7 +199,7 @@ If the numbers save you a benchmark run of your own, **star this repo** — that
 Extras are real, unplanted defects a model fixed on the way; they are counted and never added to the score. Costs are token estimates at published list rates unless tagged **bill** (an actual invoice or credits delta) or **floor** (a reconstructed lower bound). `default` effort means the serving path had no working effort dial; *ran lower* marks a run whose CLI quietly replaced the requested tier. Wall clock is repo 1 plus repo 2 agent time, dependency install excluded.
 Every row's full note, caveat and supersession history is in [results/run-notes.md](https://github.com/phuryn/bug-hunt-bench/blob/main/results/run-notes.md); the runs behind each one are in the metrics CSVs.
 
-87 superseded re-runs stay in the CSVs and on the [live board](https://bughunt.productcompass.pm/?preset=all) but are left off this table.
+90 superseded re-runs stay in the CSVs and on the [live board](https://bughunt.productcompass.pm/?preset=all) but are left off this table.
 <!-- leaderboard:end -->
 
 ## What Bug Hunt Bench is

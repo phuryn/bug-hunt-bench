@@ -5106,3 +5106,24 @@ One run fixed bug 54 (repo 2), which no published run had fixed before: 17 bugs 
 Effort: low is sent on every call. A probe on this API did not separate low from high (low 2,671 to 12,507 completion tokens over five calls, high 4,647 to 10,217), so the row carries Mistral's documented tier, not a measured one.
 
 Cost is at Mistral's list price ($0.21 input, $0.025 cache read, $0.60 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.
+
+## Mistral 5 Flash at max, high and low — runs 4 and 5, means of 5 (Dec 20)
+
+Two more runs at each of Mistral 5 Flash's three effort levels, the same Claude Code setup on Mistral's own API, after low's first three runs tied high's (39.3 each). The means of 5 replace the means of 3, which stay in the data as superseded receipts.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Mistral 5 Flash (max effort, Mistral API) - mean of 5 | Claude Code / Mistral API | **42.6** / 105 | 19.2 / 45 | 23.4 / 60 | 48.1 min | $4.06 |
+| Mistral 5 Flash (high effort, Mistral API) - mean of 5 | Claude Code / Mistral API | **40.8** / 105 | 17.6 / 45 | 23.2 / 60 | 32.7 min | $3.64 |
+| Mistral 5 Flash (low effort, Mistral API) - mean of 5 | Claude Code / Mistral API | **38.4** / 105 | 17 / 45 | 21.4 / 60 | 27.9 min | $2.79 |
+
+Runs of 105:
+- max: 50, 43, 36, 42 and 42 (runs 4 and 5: 42 and 42)
+- high: 39, 37, 42, 40 and 46 (runs 4 and 5: 40 and 46)
+- low: 34, 40, 44, 37 and 37 (runs 4 and 5: 37 and 37)
+
+What it shows. At five runs the levels fall in the order the dial promises - max 42.6, high 40.8, low 38.4 - and the tie at three runs was noise. The steps are small next to the run-to-run spread (max's runs range over 14 points), so the dial is real but buys little on this board, while low costs 69% of max.
+
+Run 5's repo-2 leg at max ended without writing its report, so by the board's rule it was repeated with the identical configuration, and the repeat is the one counted.
+
+Cost is at Mistral's list price ($0.21 input, $0.025 cache read, $0.60 output per million). Judged by Grok, blinded to the arm's identity.
