@@ -277,3 +277,4 @@ Muse Glimmer 1.5 (OpenRouter/Inworld) - mean of 3,Claude Code / OpenRouter,7.3,0
 "Gemini Helium (low effort, Antigravity CLI 1.6.1) - mean of 3",Antigravity CLI,3.7,0.0,0.0,0.0,0,1.0,0.33
 "Mistral 5 Flash (max effort, Mistral API) - mean of 3",Claude Code / Mistral API,20.3,0.7,0.0,42.3,0,30.1,2.33
 "Mistral 5 Flash (high effort, Mistral API) - mean of 3",Claude Code / Mistral API,17.0,1.0,0.0,23.3,0,16.0,1.11
+"Mistral 5 Flash (low effort, Mistral API) - mean of 3",Claude Code / Mistral API,18.0,1.7,0.3,18.0,0,10.9,0.82

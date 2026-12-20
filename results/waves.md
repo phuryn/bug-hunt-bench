@@ -5086,3 +5086,21 @@ What it shows. High averages 39.3 of 105 at $3.50 a run, against 43.0 at $4.63 f
 Effort: high is sent on every call. A probe on this API (one puzzle, 11 calls per level over two sessions) separates max from the rest: max used 10,323 to 16,410 completion tokens, high 3,715 to 10,217 and the default 5,361 to 10,296. High and the default overlap, as expected when the default is High.
 
 Cost is at Mistral's list price ($0.21 input, $0.025 cache read, $0.60 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.
+
+## Mistral 5 Flash at low effort — Claude Code on Mistral's own API, mean of 3 (Dec 20)
+
+The last of Mistral 5 Flash's three effort levels (Low / High / Max; the API refuses anything else, so there is no medium): the same Claude Code setup on Mistral's own API as the max and high rows, three runs on Linux cloud machines.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Mistral 5 Flash (low effort, Mistral API) - mean of 3 | Claude Code / Mistral API | **39.3** / 105 | 18 / 45 | 21.3 / 60 | 26.0 min | $2.38 |
+| Mistral 5 Flash (high effort, Mistral API) - mean of 3 | Claude Code / Mistral API | 39.3 / 105 | 17 / 45 | 22.3 / 60 | 35.9 min | $3.50 |
+| Mistral 5 Flash (max effort, Mistral API) - mean of 3 | Claude Code / Mistral API | 43 / 105 | 20.3 / 45 | 22.7 / 60 | 56.7 min | $4.63 |
+
+Runs: 34, 40 and 44 of 105 (repo 1: 16, 18 and 20 - repo 2: 18, 22 and 24).
+
+What it shows. Low averages 39.3 of 105 at $2.38 a run, the same score as high (39.3 at $3.50) and -3.7 on max (43.0 at $4.63). A lower tier tying a higher one is an anomaly by this board's rule, so it is named here rather than smoothed over: low's runs (34, 40 and 44) span high's (39, 37 and 42), and low and high think about the same in these runs: 247 and 274 reasoning tokens a call, against 369 at max. On this board, Mistral 5 Flash's effort dial buys little.
+
+Effort: low is sent on every call. A probe on this API did not separate low from high (low 2,671 to 12,507 completion tokens over five calls, high 4,647 to 10,217), so the row carries Mistral's documented tier, not a measured one.
+
+Cost is at Mistral's list price ($0.21 input, $0.025 cache read, $0.60 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.
