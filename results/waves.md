@@ -5041,3 +5041,27 @@ What it shows. Against Gemini 4 Hydrogen at the same level: xhigh +12.3, high +1
 Effort. In these runs the main conversation thought xhigh 63,145 to 87,913; high 26,625 to 29,135; medium 16,088 to 18,660; low 3,893 to 5,065 tokens per run, no overlap between levels.
 
 Cost is a list estimate at Google's launch rate for Gemini Helium ($1.50 input, $7.50 output per million, thinking billed as output; $0.075 cached) from the CLI's own per-step token counts, sub-agents included. Judged by Grok (grok-4.7), blind.
+
+## Mistral 5 Flash at max effort — Claude Code on Mistral's own API, mean of 3 (Dec 20)
+
+Mistral 5 Flash again, this time on Mistral's own API at max reasoning effort, in Claude Code through a shim that translates Anthropic Messages calls into Mistral chat-completions calls, three runs on Linux cloud machines. It replaces the Dec 18 row, which ran through OpenRouter with no effort tier shown to bind, and that row is no longer on the board.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Mistral 5 Flash (max effort, Mistral API) - mean of 3 | Claude Code / Mistral API | **43.0** / 105 | 20.3 / 45 | 22.7 / 60 | 56.7 min | $4.63 |
+| Mistral Large 4 - mean of 3 | Claude Code / OpenRouter | 15 / 105 | 5 / 45 | 10 / 60 | 111.1 min | $11.95 |
+| DeepSeek V4.1 Flash 1017 (max effort) - mean of 7 | Claude Code / DeepSeek API | 39.1 / 105 | 18.1 / 45 | 21 / 60 | 57.7 min | $1.01 |
+| MiniMax M4 (max effort, MiniMax API) - mean of 3 | Claude Code / MiniMax API | 31.3 / 105 | 15 / 45 | 16.3 / 60 | 60.2 min | $8.19 |
+| GLM-5.3 | Claude Code / OpenRouter | 19 / 105 | 8 / 45 | 11 / 60 | 66.7 min | $19.73 |
+
+Runs: 50, 43 and 36 of 105 (repo 1: 22, 18 and 21 - repo 2: 28, 25 and 15).
+
+What it shows. Mistral 5 Flash averages 43.0 of 105 at max effort, +28.0 on Mistral Large 4 (15.0), at $4.63 a run at Mistral's list price, with a spread of 14 across its three runs and 78.0 genuine extra fixes a run on average, never folded into the score. The row it replaces, through OpenRouter with no tier confirmed, averaged 44.0.
+
+One run fixed bug 72 (repo 2), which no published run had fixed before: 18 bugs now survive every run on the board.
+
+Effort: max is sent on every call, the top of the Low / High / Max that Mistral documents for this model, and the API refuses any other value. A probe on this API (one puzzle, 11 calls per level over two sessions) separates max from the rest: max used 10,323 to 16,410 completion tokens, high 3,715 to 10,217 and the default 5,361 to 10,296. High and the default overlap, as expected when the default is High.
+
+Two repo-2 legs are repeats under the board's rule. Run 1's first attempt ended without a report when Mistral ended one reply with an error and the shim passed it on as an ordinary end of turn; the shim now retries such a reply, and the repeat ran with that fix. Run 3's first attempt was stopped by the bench runner's loop guard while it was still exploring; the repeat ran the identical configuration under a guard that stops repetition only.
+
+Cost is at Mistral's list price ($0.21 input, $0.025 cache read, $0.60 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.

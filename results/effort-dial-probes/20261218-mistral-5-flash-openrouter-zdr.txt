@@ -1,5 +1,5 @@
 Mistral 5 Flash (mistralai/mistral-5-flash, served as mistral-5-flash-20261217) - effort dial on the bench arm's wire
-Date: 2026-12-18 (Warsaw evening). Arms: m5flashmax, m5flashmaxr2, m5flashmaxr3.
+Date: 2026-12-18 (Warsaw evening). Arms: the OpenRouter set, no longer on the board.
 
 WIRE: OpenRouter Anthropic surface, POST https://openrouter.ai/api/v1/messages, provider pinned
   {"order": ["mistral/zdr"], "allow_fallbacks": false, "zdr": true, "data_collection": "deny"},

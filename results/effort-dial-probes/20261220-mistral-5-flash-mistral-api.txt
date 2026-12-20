@@ -1,0 +1,26 @@
+Mistral 5 Flash (mistral-5-flash) - effort dial on Mistral's own API, the wire of the Claude Code arms
+Date: 2026-12-20 (Warsaw afternoon and evening). Arms: m5flashccmax, m5flashccmaxr2, m5flashccmaxr3 (+ repeats
+m5flashccmaxb, m5flashccmaxr3b).
+
+WIRE: POST https://api.mistral.ai/v1/chat/completions, reasoning_effort=L as the only effort field (what
+the bench's local translating shim sets on every call; Claude Code's thinking/output_config are
+dropped). No temperature. Served model read back on every call: mistral-5-flash.
+
+1. ENUM: low, high, max -> 200; any other value -> HTTP 400 from Mistral (validated per model). Mistral's Hugging
+   Face card (mistralai/NemoChonk-Flash-422B-A24B-Preview) documents Low / High / Max, default High. So max is the top
+   tier and nothing above it exists.
+2. MAGNITUDE (tiling puzzle, completion tokens = thinking + a short answer, every call finish=stop):
+   session 1 (16:08, n=5 per level):  omitted 5,361-10,296 (mean 6,737); low 2,671-12,507 (6,569);
+                                      high 4,647-10,217 (7,445); max 10,323-16,410 (13,414)
+   session 2 (19:39, n=6 per level):  omitted 5,361-9,524 (7,224); high 3,715-8,579 (6,806);
+                                      max 11,504-15,536 (14,000)
+   pooled n=11: omitted 5,361-10,296; high 3,715-10,217; max 10,323-16,410.
+   Max's lowest call sits above the highest call of high and of the default in both sessions: max binds, about 2x
+   the thinking. High and the default overlap completely, as expected when the default is High. Low is bimodal
+   (three short calls, two long) and does not separate from high at n=5.
+3. ON THE RUNS: the shim's per-call log shows reasoning_effort max on every call of every counted leg, the served
+   model mistral-5-flash on every call.
+VERDICT: VERIFIED CEILING on this path - max binds and is the top tier. Rows: effort max, verified_ceiling.
+Contrast: the same model through OpenRouter's Anthropic surface (20261218-mistral-5-flash-openrouter-zdr.txt) showed
+  no tier binding; that row (label default) is now off the board.
+Receipts: the raw captures and the probe scripts are kept unpublished; the numbers above are the receipt.

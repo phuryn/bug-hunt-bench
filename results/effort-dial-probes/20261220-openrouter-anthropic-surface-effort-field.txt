@@ -1,0 +1,31 @@
+OpenRouter Anthropic surface (/api/v1/messages): which effort field reaches the model. 2026-12-20.
+Probe scripts: not retained publicly.
+Prompt: "bugs" - find and fix the bugs in a 60-line buggy Python file (separates levels cleanly on the makers'
+own APIs; the tiling prompt used before does not separate them even there). Metric: median output tokens.
+
+1. Validation (one call each):
+   chat/completions, reasoning.effort="bogus_zzz"   -> 400, enum listed
+   /messages,        reasoning.effort="bogus_zzz"   -> 200, accepted and ignored
+   /messages,        output_config.effort="bogus"   -> 400, validated
+
+2. Pilot, n=4:                         omitted   low     high    max
+   DeepSeek, own API                    12,477   3,943   13,664  22,125
+   DeepSeek, OR /messages reasoning     13,550  12,802   14,823  13,937   flat
+   Ember, Meta API                      16,860   4,356   10,396  14,977
+   Ember, OR /messages reasoning        14,962  17,474   17,128  17,256   flat
+
+3. Spelling test, n=5, OR /messages output_config.effort:
+                                       omitted   low     high    max
+   DeepSeek                             11,947   6,972   12,819  26,219 [21,455-29,508]
+   Ember                                15,214   4,252   10,098  19,856 [14,606-22,516]
+   Low [3,862-4,965] and max disjoint: the dial binds.
+   A thinking budget (low 2,000 / high 16,000 / max 32,000) is not a dial on this surface: DeepSeek is
+   suppressed at ~4-8K at every budget, Ember is flat.
+
+VERDICT: on OpenRouter's Anthropic surface, output_config.effort works; reasoning.effort is accepted and silently
+ignored. the bench's OpenRouter shim, which removes Claude Code's own effort fields and sets its own, sends reasoning.effort, so every arm run through it ran at
+the model's default effort. Those rows are already labelled "default effort"; their notes attributed the inert dial
+to the route, and the cause is this field. The INCONCLUSIVE / INERT verdicts above for qwen4-35b-a3b, mistral-5-nano
+and muse-glimmer-1.5 on this surface measured the ignored field, not the model.
+A 21-route n=5 follow-up (all OpenRouter models, chat vs /messages) was stopped unfinished on 2026-12-20: not worth
+the spend for a post.

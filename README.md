@@ -7,13 +7,13 @@
 If the numbers save you a benchmark run of your own, **star this repo** — that is what keeps the bench findable, and new models are added as they ship.
 
 <!-- leaderboard:start -->
-![Bug Hunt Bench leaderboard, the featured runs, updated Dec 20, 2026](assets/leaderboard.png?v=2026-12-20-ce9c31e0)
+![Bug Hunt Bench leaderboard, the featured runs, updated Dec 20, 2026](assets/leaderboard.png?v=2026-12-20-dbfd9a6b)
 
-**Updated Dec 20, 2026 · 261 rows from 465 scored runs · 65 models · 19 of 105 bugs have never been fixed by any model.**
+**Updated Dec 20, 2026 · 261 rows from 465 scored runs · 65 models · 18 of 105 bugs have never been fixed by any model.**
 
 **Current leader:** GPT-6.3 Astra at `max` effort — **64.7 / 105** (26/45 on repo 1, 38.7/60 on repo 2).
 
-**Best per lab:** OpenAI: GPT-6.3 Astra (`max`) 64.7 · Google: Gemini 4 Neon (`xhigh`) 60.4 · Anthropic: Fable 5.2 (`max`) 58 · DeepSeek: DeepSeek V4.1 Flash 1214 (`max`) 49 · Mistral: Mistral 5 Flash (`default`) 44 · Meta: Muse Wonder Full 1.0 (`max`) 42 · Amazon: Ergo 1.0 (`default`) 41 · Moonshot AI: Kimi K3.1 Pro (`max`) 36 · MiniMax: MiniMax M4 (`max`) 31.3 · Unbiased: Pareto (ex-Union Alpha) (`default`) 30.7 · xAI: Grok 4.7 (`xhigh`) 29 · Z.ai: GLM-5.4 (`max`) 28 · Alibaba: Qwen3.8-Flash (`max`) 26 · Xiaomi: MiMo-V2.6-Flash (`default`) 23.3 · Tencent: Hy4 Preview (`default`) 18
+**Best per lab:** OpenAI: GPT-6.3 Astra (`max`) 64.7 · Google: Gemini 4 Neon (`xhigh`) 60.4 · Anthropic: Fable 5.2 (`max`) 58 · DeepSeek: DeepSeek V4.1 Flash 1214 (`max`) 49 · Mistral: Mistral 5 Flash (`max`) 43 · Meta: Muse Wonder Full 1.0 (`max`) 42 · Amazon: Ergo 1.0 (`default`) 41 · Moonshot AI: Kimi K3.1 Pro (`max`) 36 · MiniMax: MiniMax M4 (`max`) 31.3 · Unbiased: Pareto (ex-Union Alpha) (`default`) 30.7 · xAI: Grok 4.7 (`xhigh`) 29 · Z.ai: GLM-5.4 (`max`) 28 · Alibaba: Qwen3.8-Flash (`max`) 26 · Xiaomi: MiMo-V2.6-Flash (`default`) 23.3 · Tencent: Hy4 Preview (`default`) 18
 
 | # | Model | Harness | Effort | Runs | Fixed /105 | Repo 1 /45 | Repo 2 /60 | Extras | Wall | Cost | Date |
 |--:|---|---|---|--:|--:|--:|--:|--:|--:|--:|---|
@@ -45,10 +45,10 @@ If the numbers save you a benchmark run of your own, **star this repo** — that
 | 26 | Gemini Helium | Antigravity CLI | xhigh | 3 | **45** | 16.7 | 28.3 | 34 | 17 min | $10.76 | 2026-12-20 |
 | 27 | GPT-6 Astra | Codex CLI | max | 3 | **45** | 22 | 23 | 55 | 90 min | $33.03 | 2026-09-14 |
 | 28 | GPT-6.1 Sol | Codex CLI | max | 3 | **44.3** | 22.3 | 22 | 65.3 | 139 min | $5.88 | 2026-09-30 |
-| 29 | Mistral 5 Flash | Claude Code / OpenRouter | default | 3 | **44** | 17.7 | 26.3 | 63.7 | 43 min | $2.01 bill | 2026-12-18 |
-| 30 | Gemini 4 Neon | Antigravity CLI | medium | 3 | **44** | 18.7 | 25.3 | 24.3 | 27 min | $11.26 | 2026-12-01 |
-| 31 | GPT-5.6 Sol | Codex CLI | max | 2 | **43.5** | 19 | 24.5 | 48.5 | 253 min | $95.35 | 2026-09-16 |
-| 32 | Gemini Helium | Antigravity CLI | high | 3 | **43.3** | 17 | 26.3 | 51.3 | 14 min | $8.56 | 2026-12-20 |
+| 29 | Gemini 4 Neon | Antigravity CLI | medium | 3 | **44** | 18.7 | 25.3 | 24.3 | 27 min | $11.26 | 2026-12-01 |
+| 30 | GPT-5.6 Sol | Codex CLI | max | 2 | **43.5** | 19 | 24.5 | 48.5 | 253 min | $95.35 | 2026-09-16 |
+| 31 | Gemini Helium | Antigravity CLI | high | 3 | **43.3** | 17 | 26.3 | 51.3 | 14 min | $8.56 | 2026-12-20 |
+| 32 | Mistral 5 Flash | Claude Code / Mistral API | max | 3 | **43** | 20.3 | 22.7 | 78 | 57 min | $4.63 | 2026-12-20 |
 | 33 | GPT-6 Astra | Codex CLI | xhigh | 1 | **43** | 23 | 20 | 53 | 59 min | $24.22 | 2026-09-04 |
 | 34 | Fable 5.2 | Claude Code | high | 2 | **43** | 19.5 | 23.5 | 16.5 | 40 min | $46.67 | 2026-11-10 |
 | 35 | Fable 5.1 | Claude Code | max | 1 | **43** | 19 | 24 | 11 | 73 min | $87.18 | 2026-09-01 |
