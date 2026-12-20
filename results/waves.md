@@ -5000,3 +5000,21 @@ Effort: both rows are labelled default. Each sent OpenRouter reasoning effort ma
 Run 1's repo-1 leg of Qwen4-35B-A3B is a repeat: the first attempt was stopped at turn 116 by the provider's output content filter before it wrote a report, and was repeated with the identical configuration under the board's rule; the failed attempt stays in the receipts.
 
 Cost is OpenRouter's bill. Mistral's endpoint billed half Mistral's list price ($0.105 input, $0.0125 cache read, $0.30 output per million against $0.21 / $0.025 / $0.60), so its cost roughly doubles at list rates; Alibaba's endpoint billed $0.06 input, $0.075 cache write, $0.003 cache read, $0.36 output per million. Judged by Grok (grok-4.7), blinded to the arm's identity.
+
+## Muse Glimmer 1.5 — Claude Code through OpenRouter (Inworld), mean of 3 (Dec 20)
+
+Meta's open-weights Muse Glimmer 1.5 (30B dense) in Claude Code through OpenRouter, pinned to Inworld's zero-data-retention endpoint with fallbacks off, three identical runs on Linux cloud machines. It could be run once OpenRouter listed hosts that return tool calls for it.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Muse Glimmer 1.5 (OpenRouter/Inworld) - mean of 3 | Claude Code / OpenRouter | **17.0** / 105 | 7.3 / 45 | 9.7 / 60 | 4.6 min | $0.59 |
+| Qwen4-35B-A3B (OpenRouter/Alibaba) - mean of 3 | Claude Code / OpenRouter | 14 / 105 | 6 / 45 | 8 / 60 | 29.1 min | $0.31 |
+| MiMo-V2.6-Flash - mean of 3 | Claude Code / OpenRouter | 23.3 / 105 | 8 / 45 | 15.3 / 60 | 70.7 min | $0.50 |
+| Mistral 5 Flash - mean of 3 | Claude Code / OpenRouter | 44 / 105 | 17.7 / 45 | 26.3 / 60 | 43.0 min | $2.01 |
+| Muse Ember 1.1 (high effort, Muse Code, Meta API) - mean of 5 | Muse Code / Meta API | 34.2 / 105 | 15.4 / 45 | 18.8 / 60 | 37.4 min | $0.42 |
+
+Runs: 19, 15 and 17 of 105 (repo 1: 8, 6 and 8 - repo 2: 11, 9 and 9).
+
+Effort: the row is labelled default. It sent OpenRouter reasoning effort max on every call, but probes through this route showed no tier binding: a first sweep read the tiers as inverted, and a recheck at n=5 on two prompts did not reproduce that, on Inworld or on DeepInfra. Inworld does not report its precision.
+
+Cost is OpenRouter's bill at Inworld's price ($0.30 input, $0.04 cache read, $1.20 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.

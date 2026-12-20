@@ -270,3 +270,4 @@ GPT-6.3 Astra (low effort) - mean of 3,Codex CLI,27.3,2.7,0.0,21.7,0,6.8,2.43
 "DeepSeek V4.1 Flash 1214 (low effort, DeepSeek Harness) - mean of 3",DeepSeek Harness / DeepSeek API,29.7,1.7,0.7,53.7,0,15.5,0.95
 Mistral 5 Flash - mean of 3,Claude Code / OpenRouter,26.3,2.0,0.0,37.3,0,24.6,1.3
 Qwen4-35B-A3B (OpenRouter/Alibaba) - mean of 3,Claude Code / OpenRouter,8.0,0.0,3.0,0.7,0,14.3,0.18
+Muse Glimmer 1.5 (OpenRouter/Inworld) - mean of 3,Claude Code / OpenRouter,9.7,0.0,0.3,3.3,0,2.0,0.27

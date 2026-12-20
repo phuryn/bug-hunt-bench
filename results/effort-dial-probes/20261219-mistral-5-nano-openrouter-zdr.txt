@@ -1,0 +1,32 @@
+Mistral 5 Nano (mistralai/mistral-5-nano) via OpenRouter pinned to Mistral's zero-data-retention endpoint - effort dial
+Date: 2026-12-19 (Warsaw, 09:09-09:13). Arms: m5nanomax, m5nanomaxr2, m5nanomaxr3. Same method as the Mistral 5 Flash
+probe of 2026-12-18 (20261218-mistral-5-flash-openrouter-zdr.txt).
+WIRE: OpenRouter Anthropic surface, POST https://openrouter.ai/api/v1/messages, provider pinned
+  {"order": ["mistral/zdr"], "allow_fallbacks": false, "zdr": true, "data_collection": "deny"},
+  reasoning={"effort": L} as the only effort field (set by a local OpenRouter proxy).
+  No temperature (Claude Code sends none). max_tokens 64000.
+1. ROUTE (chat/completions, same pin): 200, provider Mistral; 18 prompt tokens billed $0.000000945 = $0.0525/MTok and
+   27 completion tokens $0.00000405 = $0.15/MTok: the zdr prices (contributor: $0.042 / $0.12).
+2. ENUM (chat/completions, same pin): bogus_zzz -> 400 from OpenRouter's own gateway, listing
+   max|xhigh|high|medium|low|minimal|none (an OpenRouter enum - says nothing about Mistral's).
+   none -> 400 "Reasoning is mandatory for this endpoint and cannot be disabled."
+   minimal, low, medium, high, xhigh, max -> 200 on a trivial prompt (reasoning tokens 12/20/24/40/48/37).
+   Mistral's Hugging Face model card (mistralai/NemoChonk-Nano-95B-A7B-Preview, "Mistral 5 Nano Preview") documents
+   reasoning effort Low / High / Max, default High. So max is the documented top tier.
+3. MAGNITUDE SWEEP (tiling puzzle, the the effort probe default prompt), n=5 per level, output_tokens
+   (thinking + a one-line answer), all end_turn:
+     omitted  mean  6,458  range 5,960-7,117
+     low      mean 11,312  range 7,212-23,036
+     high     mean  7,980  range 6,762-8,850
+     xhigh    mean 12,459  range 5,689-37,005
+     max      mean 11,057  range 6,495-19,030
+   Every pair of levels overlaps; low sits ABOVE high and level with max on the means; within-level spreads up to 6.5x
+   (xhigh) dwarf every between-level ratio.
+VERDICT: INCONCLUSIVE, consistent with INERT on this path - no tier separates from another. The arms still send
+  reasoning={effort:"max"} (the highest level was ordered; max is the top of the accepted list and of Mistral's
+  documented list), but a row may NOT claim a max tier from this: label "default" (no tier asserted). With no tier shown
+  to bind on this route, the runs may have been served at Mistral's default (High), not Max.
+CACHE (same wire, via a local OpenRouter proxy): synthetic agent conversation with role:system messages inside, 32K prompt, 4
+  growing calls: 0 / 32,256 / 32,256 / 32,256 tokens read from cache, identical with and without
+  --fold-system-messages. No fold needed.
+Receipts: the raw captures and the probe scripts are kept unpublished; the numbers above are the receipt.

@@ -1640,6 +1640,36 @@
       "partial": 3,
       "wall_min": 59.1
     },
+    "glimmer15max": {
+      "claimed_only": 0,
+      "cost_usd": 0.6,
+      "extras": 7,
+      "fixed_of_105": 19,
+      "fixed_of_45": 8,
+      "fixed_of_60": 11,
+      "partial": 0,
+      "wall_min": 4.0
+    },
+    "glimmer15maxr2": {
+      "claimed_only": 1,
+      "cost_usd": 0.64,
+      "extras": 6,
+      "fixed_of_105": 15,
+      "fixed_of_45": 6,
+      "fixed_of_60": 9,
+      "partial": 0,
+      "wall_min": 4.5
+    },
+    "glimmer15maxr3": {
+      "claimed_only": 1,
+      "cost_usd": 0.55,
+      "extras": 0,
+      "fixed_of_105": 17,
+      "fixed_of_45": 8,
+      "fixed_of_60": 9,
+      "partial": 0,
+      "wall_min": 5.2
+    },
     "glm53flashzaimax": {
       "claimed_only": 1,
       "cost_usd": 0.94,
@@ -7231,6 +7261,14 @@
         "museember11xhighr3",
         "museember11xhighr4",
         "museember11xhighr5"
+      ],
+      "pin": null
+    },
+    "Muse Glimmer 1.5 (OpenRouter/Inworld) - mean of 3": {
+      "arms": [
+        "glimmer15max",
+        "glimmer15maxr2",
+        "glimmer15maxr3"
       ],
       "pin": null
     },
