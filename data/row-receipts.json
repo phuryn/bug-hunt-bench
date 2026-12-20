@@ -3280,6 +3280,36 @@
       "partial": 0,
       "wall_min": 54.5
     },
+    "m5flashcchigh": {
+      "claimed_only": 1,
+      "cost_usd": 2.52,
+      "extras": 60,
+      "fixed_of_105": 39,
+      "fixed_of_45": 18,
+      "fixed_of_60": 21,
+      "partial": 4,
+      "wall_min": 30.8
+    },
+    "m5flashcchighr2": {
+      "claimed_only": 0,
+      "cost_usd": 4.02,
+      "extras": 53,
+      "fixed_of_105": 37,
+      "fixed_of_45": 16,
+      "fixed_of_60": 21,
+      "partial": 5,
+      "wall_min": 44.5
+    },
+    "m5flashcchighr3": {
+      "claimed_only": 0,
+      "cost_usd": 3.96,
+      "extras": 67,
+      "fixed_of_105": 42,
+      "fixed_of_45": 17,
+      "fixed_of_60": 25,
+      "partial": 5,
+      "wall_min": 32.4
+    },
     "m5flashccmax": {
       "claimed_only": 0,
       "cost_usd": 3.97,
@@ -7319,6 +7349,14 @@
         "minimaxm4max",
         "minimaxm4maxr2",
         "minimaxm4maxr3"
+      ],
+      "pin": null
+    },
+    "Mistral 5 Flash (high effort, Mistral API) - mean of 3": {
+      "arms": [
+        "m5flashcchigh",
+        "m5flashcchighr2",
+        "m5flashcchighr3"
       ],
       "pin": null
     },

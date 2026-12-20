@@ -5065,3 +5065,24 @@ Effort: max is sent on every call, the top of the Low / High / Max that Mistral 
 Two repo-2 legs are repeats under the board's rule. Run 1's first attempt ended without a report when Mistral ended one reply with an error and the shim passed it on as an ordinary end of turn; the shim now retries such a reply, and the repeat ran with that fix. Run 3's first attempt was stopped by the bench runner's loop guard while it was still exploring; the repeat ran the identical configuration under a guard that stops repetition only.
 
 Cost is at Mistral's list price ($0.21 input, $0.025 cache read, $0.60 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.
+
+## Mistral 5 Flash at high effort — Claude Code on Mistral's own API, mean of 3 (Dec 20)
+
+The tier below max for Mistral 5 Flash, which is also Mistral's default: the same Claude Code setup on Mistral's own API as the max row, three runs on Linux cloud machines.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Mistral 5 Flash (high effort, Mistral API) - mean of 3 | Claude Code / Mistral API | **39.3** / 105 | 17 / 45 | 22.3 / 60 | 35.9 min | $3.50 |
+| Mistral 5 Flash (max effort, Mistral API) - mean of 3 | Claude Code / Mistral API | 43 / 105 | 20.3 / 45 | 22.7 / 60 | 56.7 min | $4.63 |
+| Mistral Large 4 - mean of 3 | Claude Code / OpenRouter | 15 / 105 | 5 / 45 | 10 / 60 | 111.1 min | $11.95 |
+| DeepSeek V4.1 Flash 1017 (max effort) - mean of 7 | Claude Code / DeepSeek API | 39.1 / 105 | 18.1 / 45 | 21 / 60 | 57.7 min | $1.01 |
+| MiniMax M4 (max effort, MiniMax API) - mean of 3 | Claude Code / MiniMax API | 31.3 / 105 | 15 / 45 | 16.3 / 60 | 60.2 min | $8.19 |
+| GLM-5.3 | Claude Code / OpenRouter | 19 / 105 | 8 / 45 | 11 / 60 | 66.7 min | $19.73 |
+
+Runs: 39, 37 and 42 of 105 (repo 1: 18, 16 and 17 - repo 2: 21, 21 and 25).
+
+What it shows. High averages 39.3 of 105 at $3.50 a run, against 43.0 at $4.63 for max: -3.7. High's mean sits inside max's run range (36 to 50), and its own runs are tighter (37 to 42), at about three quarters of max's cost and wall time.
+
+Effort: high is sent on every call. A probe on this API (one puzzle, 11 calls per level over two sessions) separates max from the rest: max used 10,323 to 16,410 completion tokens, high 3,715 to 10,217 and the default 5,361 to 10,296. High and the default overlap, as expected when the default is High.
+
+Cost is at Mistral's list price ($0.21 input, $0.025 cache read, $0.60 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.
