@@ -7,7 +7,7 @@
 If the numbers save you a benchmark run of your own, **star this repo** — that is what keeps the bench findable, and new models are added as they ship.
 
 <!-- leaderboard:start -->
-![Bug Hunt Bench leaderboard, the featured runs, updated Dec 21, 2026](assets/leaderboard.png?v=2026-12-21-937461a6)
+![Bug Hunt Bench leaderboard, the featured runs, updated Dec 21, 2026](assets/leaderboard.png?v=2026-12-21-60fe9c4e)
 
 **Updated Dec 21, 2026 · 271 rows from 492 scored runs · 68 models · 17 of 105 bugs have never been fixed by any model.**
 
