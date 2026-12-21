@@ -4240,6 +4240,36 @@
       "partial": 0,
       "wall_min": 54.7
     },
+    "q4fp4xd": {
+      "claimed_only": 12,
+      "cost_usd": 0.59,
+      "extras": 3,
+      "fixed_of_105": 12,
+      "fixed_of_45": 6,
+      "fixed_of_60": 6,
+      "partial": 0,
+      "wall_min": 15.7
+    },
+    "q4fp4xdr2": {
+      "claimed_only": 8,
+      "cost_usd": 0.49,
+      "extras": 3,
+      "fixed_of_105": 16,
+      "fixed_of_45": 7,
+      "fixed_of_60": 9,
+      "partial": 0,
+      "wall_min": 16.4
+    },
+    "q4fp4xdr3": {
+      "claimed_only": 4,
+      "cost_usd": 0.48,
+      "extras": 1,
+      "fixed_of_105": 17,
+      "fixed_of_45": 7,
+      "fixed_of_60": 10,
+      "partial": 0,
+      "wall_min": 16.1
+    },
     "qwen3827b": {
       "claimed_only": 4,
       "cost_usd": 6.09,
@@ -7966,6 +7996,14 @@
         "q4a3bxhd",
         "q4a3bxhdr2",
         "q4a3bxhdr3"
+      ],
+      "pin": null
+    },
+    "Qwen4-35B-A3B 4-bit (xhigh effort, OpenRouter/DeepInfra) - mean of 3": {
+      "arms": [
+        "q4fp4xd",
+        "q4fp4xdr2",
+        "q4fp4xdr3"
       ],
       "pin": null
     },

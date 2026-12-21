@@ -284,3 +284,4 @@ Muse Glimmer 1.5 (OpenRouter/Inworld) - mean of 3,Claude Code / OpenRouter,7.3,0
 Muse Glimmer 1.5 4-bit (OpenRouter/DeepInfra) - mean of 3,Claude Code / OpenRouter,8.3,0.0,0.3,1.3,0,1.9,0.39
 Muse Glimmer 1.0 (OpenRouter/DeepInfra) - mean of 3,Claude Code / OpenRouter,1.3,0.0,0.0,0.0,0,3.2,0.15
 "Qwen4-35B-A3B (xhigh effort, Alibaba API) - mean of 3",Claude Code / Alibaba API,10.3,0.0,0.7,1.0,0,25.6,0.17
+"Qwen4-35B-A3B 4-bit (xhigh effort, OpenRouter/DeepInfra) - mean of 3",Claude Code / OpenRouter,6.7,0.0,5.3,1.7,0,7.9,0.19

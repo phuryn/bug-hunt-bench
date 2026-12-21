@@ -5181,3 +5181,21 @@ Runs: 20, 19 and 18 of 105 (repo 1: 11, 11 and 9 - repo 2: 9, 8 and 9).
 Effort: Alibaba's endpoint rejects an invented tier and names low, medium, high, xhigh and max; on a probe low thought less than every higher tier, while high and xhigh overlapped.
 
 Cost is a list-price estimate from each run's token counts ($0.06 input, $0.075 cache write, $0.003 cache read, $0.36 output per million), not a bill. Judged by Grok (grok-4.7), blinded to the arm's identity.
+
+## Qwen4-35B-A3B 4-bit at xhigh — Claude Code through OpenRouter (DeepInfra fp4), mean of 3 (Dec 21)
+
+Alibaba's open-weights Qwen4-35B-A3B at 4-bit precision in Claude Code through OpenRouter, pinned to DeepInfra's zero-data-retention endpoint, which declares fp4, with fallbacks off; three identical runs on Linux cloud machines, at effort xhigh sent in Claude Code's own field. It sits beside the full-precision row on Alibaba's own API (19.0); it replaces nothing. Claude Code's in-conversation system messages were moved into the user turn, text unchanged, so DeepInfra's prompt cache works (as on Muse Glimmer 1.5 4-bit).
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Qwen4-35B-A3B 4-bit (xhigh effort, OpenRouter/DeepInfra) - mean of 3 | Claude Code / OpenRouter | **15.0** / 105 | 6.7 / 45 | 8.3 / 60 | 16.1 min | $0.52 |
+| Qwen4-35B-A3B (xhigh effort, Alibaba API) - mean of 3 | Claude Code / Alibaba API | 19 / 105 | 10.3 / 45 | 8.7 / 60 | 54.9 min | $0.50 |
+| Muse Glimmer 1.5 4-bit (OpenRouter/DeepInfra) - mean of 3 | Claude Code / OpenRouter | 18.3 / 105 | 8.3 / 45 | 10 / 60 | 3.7 min | $0.69 |
+| Qwen3.8-27B 8-bit (OpenRouter/Parasail) - mean of 3 | Claude Code / OpenRouter | 10.7 / 105 | 3.7 / 45 | 7 / 60 | 56.6 min | $2.97 |
+| Gemma 4 31B 4-bit (OpenRouter/CoreWeave) | Claude Code / OpenRouter | 3 / 105 | 1 / 45 | 2 / 60 | 24.9 min | $0.56 |
+
+Runs: 12, 16 and 17 of 105 (repo 1: 6, 7 and 7 - repo 2: 6, 9 and 10).
+
+Effort: on this pin Claude Code's output_config.effort reaches the model (probe, n=5 per tier: low 311, high 612, xhigh 723, max 532 output tokens); OpenRouter's reasoning.effort does not.
+
+Cost is OpenRouter's bill at DeepInfra's price ($0.06 input, $0.003 cache read, $0.36 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.

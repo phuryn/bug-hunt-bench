@@ -1,0 +1,29 @@
+Qwen4-35B-A3B at 4-bit on OpenRouter's Anthropic surface, pinned to DeepInfra (fp4) - before and after the bench arm
+Date: 2026-12-21. Endpoint https://openrouter.ai/api/v1/messages, model qwen/qwen4-35b-a3b, provider order deepinfra/fp4,
+fallbacks off, zero data retention. Non-streamed JSON calls with the key read from a local env file.
+
+SERVED ID: every call answered as qwen/qwen4-35b-a3b, thinking + text blocks, end_turn.
+PROMPT: one medium prompt (multiples of 7 below 1000 divisible by neither 11 nor 13), max_tokens 32000.
+
+ROUND 1 (before the arm; n=4 per case; output tokens incl. thinking):
+    no effort field                         544 (438-667)
+    output_config.effort=low                364 (338-418)
+    output_config.effort=xhigh              612 (552-703)
+    reasoning.effort=low (OpenRouter's)     528 (450-586)
+    reasoning.effort=xhigh (OpenRouter's)   514 (493-537)
+  Claude Code's own field (output_config.effort) moves the model; OpenRouter's reasoning.effort does not.
+  With thinking={type:adaptive} added, as Claude Code sends it: xhigh 497, low 300 output tokens, both HTTP 200.
+
+ROUND 2 (after the arm; n=5 per tier; output_config.effort with thinking={type:adaptive}):
+    low    311 (268-341)
+    high   612 (529-668)
+    xhigh  723 (652-782)
+    max    532 (430-707)
+
+VERDICT: the dial reaches the model through this pin - low never overlaps high or xhigh. xhigh sat above high on average,
+  with a small overlap (652-668). max did not think more than xhigh on this prompt (wide spread, 430-707), so the top
+  tier is not shown to sit above xhigh. A row here may claim xhigh as a tier that binds; not that max would think more.
+The arm sent Claude Code's output_config.effort=xhigh and thinking={type:adaptive} through the shim unchanged (no
+  OpenRouter reasoning field).
+Contrast: Alibaba's own API (20261221-qwen4-35b-a3b-dashscope-anthropic.txt) validates the same field; low 413, high 584,
+  xhigh 556, max 693 there.
