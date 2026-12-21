@@ -1760,35 +1760,35 @@
       "partial": 2,
       "wall_min": 21.6
     },
-    "glimmer15max": {
-      "claimed_only": 0,
-      "cost_usd": 0.6,
-      "extras": 7,
-      "fixed_of_105": 19,
-      "fixed_of_45": 8,
-      "fixed_of_60": 11,
-      "partial": 0,
-      "wall_min": 4.0
-    },
-    "glimmer15maxr2": {
-      "claimed_only": 1,
-      "cost_usd": 0.64,
+    "glimmer15fp4maxf": {
+      "claimed_only": 2,
+      "cost_usd": 0.57,
       "extras": 6,
-      "fixed_of_105": 15,
-      "fixed_of_45": 6,
-      "fixed_of_60": 9,
+      "fixed_of_105": 18,
+      "fixed_of_45": 10,
+      "fixed_of_60": 8,
       "partial": 0,
-      "wall_min": 4.5
+      "wall_min": 3.4
     },
-    "glimmer15maxr3": {
+    "glimmer15fp4maxfr2": {
       "claimed_only": 1,
-      "cost_usd": 0.55,
-      "extras": 0,
+      "cost_usd": 0.66,
+      "extras": 6,
       "fixed_of_105": 17,
+      "fixed_of_45": 7,
+      "fixed_of_60": 10,
+      "partial": 1,
+      "wall_min": 3.9
+    },
+    "glimmer15fp4maxfr3": {
+      "claimed_only": 0,
+      "cost_usd": 0.83,
+      "extras": 6,
+      "fixed_of_105": 20,
       "fixed_of_45": 8,
-      "fixed_of_60": 9,
+      "fixed_of_60": 12,
       "partial": 0,
-      "wall_min": 5.2
+      "wall_min": 3.9
     },
     "glm53flashzaimax": {
       "claimed_only": 1,
@@ -7582,11 +7582,11 @@
       ],
       "pin": null
     },
-    "Muse Glimmer 1.5 (OpenRouter/Inworld) - mean of 3": {
+    "Muse Glimmer 1.5 4-bit (OpenRouter/DeepInfra) - mean of 3": {
       "arms": [
-        "glimmer15max",
-        "glimmer15maxr2",
-        "glimmer15maxr3"
+        "glimmer15fp4maxf",
+        "glimmer15fp4maxfr2",
+        "glimmer15fp4maxfr3"
       ],
       "pin": null
     },

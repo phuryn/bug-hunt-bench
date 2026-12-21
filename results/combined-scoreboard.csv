@@ -281,3 +281,4 @@ Muse Glimmer 1.5 (OpenRouter/Inworld) - mean of 3,Claude Code / OpenRouter,17.0,
 "Mistral 5 Flash (max effort, Mistral API) - mean of 5",Claude Code / Mistral API,42.6,19.2,23.4,73.2,48.1,4.06
 "Mistral 5 Flash (high effort, Mistral API) - mean of 5",Claude Code / Mistral API,40.8,17.6,23.2,59.8,32.7,3.64
 "Mistral 5 Flash (low effort, Mistral API) - mean of 5",Claude Code / Mistral API,38.4,17.0,21.4,61.8,27.9,2.79
+Muse Glimmer 1.5 4-bit (OpenRouter/DeepInfra) - mean of 3,Claude Code / OpenRouter,18.3,8.3,10.0,6.0,3.7,0.69
