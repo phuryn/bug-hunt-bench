@@ -5215,3 +5215,17 @@ Runs: 29, 46 and 44 of 105 (repo 1: 9, 18 and 18 - repo 2: 20, 28 and 26).
 Effort: Vibe sent reasoning effort max on every call, the top of the Low / High / Max that Mistral documents for Mistral 5.
 
 Cost is token math at Mistral's list price ($0.105 input, $0.0125 cache read, $0.30 output per million); part of the calls drew on a Vibe plan allowance. Judged by Grok (grok-4.7), blinded to the arm's identity.
+
+## Mistral 5 Nano at high and low — Mistral Vibe, mean of 3 each (Dec 21)
+
+Mistral 5 Nano in Mistral Vibe 3.2.7 on Mistral's API at the two lower effort levels, three identical runs each, beside the max row; identical to it except the effort. Max > high > low, as the dial promises, with overlapping runs.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Mistral 5 Nano (max effort, Mistral Vibe) - mean of 3 | Mistral Vibe / Mistral API | 39.7 / 105 | 15 / 45 | 24.7 / 60 | 85.6 min | $6.82 |
+| Mistral 5 Nano (high effort, Mistral Vibe) - mean of 3 | Mistral Vibe / Mistral API | **32.3** / 105 | 16.3 / 45 | 16 / 60 | 37.2 min | $2.21 |
+| Mistral 5 Nano (low effort, Mistral Vibe) - mean of 3 | Mistral Vibe / Mistral API | **25.7** / 105 | 7 / 45 | 18.7 / 60 | 24.6 min | $1.34 |
+
+Runs: high 40, 27 and 30; low 26, 23 and 28 of 105.
+
+Cost is token math at Mistral's list price ($0.105 input, $0.0125 cache read, $0.30 output per million). Judged by Grok, blinded to the arm's identity.

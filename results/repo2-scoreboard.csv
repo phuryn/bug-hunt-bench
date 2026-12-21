@@ -286,3 +286,5 @@ Muse Glimmer 1.0 (OpenRouter/DeepInfra) - mean of 3,Claude Code / OpenRouter,3.0
 "Qwen4-35B-A3B (xhigh effort, Alibaba API) - mean of 3",Claude Code / Alibaba API,8.7,1.0,1.3,1.3,0,29.3,0.33
 "Qwen4-35B-A3B 4-bit (xhigh effort, OpenRouter/DeepInfra) - mean of 3",Claude Code / OpenRouter,8.3,0.0,2.7,0.7,0,8.2,0.33
 "Mistral 5 Nano (max effort, Mistral Vibe) - mean of 3",Mistral Vibe / Mistral API,24.7,2.0,0.0,27.7,0,67.4,5.97
+"Mistral 5 Nano (high effort, Mistral Vibe) - mean of 3",Mistral Vibe / Mistral API,16.0,1.0,0.3,20.0,0,19.8,1.17
+"Mistral 5 Nano (low effort, Mistral Vibe) - mean of 3",Mistral Vibe / Mistral API,18.7,1.0,0.7,42.0,0,17.5,1.02

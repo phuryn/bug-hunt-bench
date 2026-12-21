@@ -3460,6 +3460,66 @@
       "partial": 5,
       "wall_min": 39.9
     },
+    "m5nanovibehigh": {
+      "claimed_only": 0,
+      "cost_usd": 2.52,
+      "extras": 51,
+      "fixed_of_105": 40,
+      "fixed_of_45": 20,
+      "fixed_of_60": 20,
+      "partial": 3,
+      "wall_min": 37.6
+    },
+    "m5nanovibehighr2": {
+      "claimed_only": 1,
+      "cost_usd": 2.09,
+      "extras": 31,
+      "fixed_of_105": 27,
+      "fixed_of_45": 17,
+      "fixed_of_60": 10,
+      "partial": 0,
+      "wall_min": 31.5
+    },
+    "m5nanovibehighr3": {
+      "claimed_only": 0,
+      "cost_usd": 2.01,
+      "extras": 51,
+      "fixed_of_105": 30,
+      "fixed_of_45": 12,
+      "fixed_of_60": 18,
+      "partial": 2,
+      "wall_min": 42.7
+    },
+    "m5nanovibelow": {
+      "claimed_only": 0,
+      "cost_usd": 1.36,
+      "extras": 29,
+      "fixed_of_105": 26,
+      "fixed_of_45": 7,
+      "fixed_of_60": 19,
+      "partial": 2,
+      "wall_min": 28.0
+    },
+    "m5nanovibelowr2": {
+      "claimed_only": 1,
+      "cost_usd": 1.28,
+      "extras": 48,
+      "fixed_of_105": 23,
+      "fixed_of_45": 6,
+      "fixed_of_60": 17,
+      "partial": 0,
+      "wall_min": 16.4
+    },
+    "m5nanovibelowr3": {
+      "claimed_only": 5,
+      "cost_usd": 1.39,
+      "extras": 55,
+      "fixed_of_105": 28,
+      "fixed_of_45": 8,
+      "fixed_of_60": 20,
+      "partial": 1,
+      "wall_min": 29.2
+    },
     "m5nanovibemax": {
       "claimed_only": 0,
       "cost_usd": 2.59,
@@ -7583,6 +7643,22 @@
         "m5flashccmaxr3",
         "m5flashccmaxr4",
         "m5flashccmaxr5"
+      ],
+      "pin": null
+    },
+    "Mistral 5 Nano (high effort, Mistral Vibe) - mean of 3": {
+      "arms": [
+        "m5nanovibehigh",
+        "m5nanovibehighr2",
+        "m5nanovibehighr3"
+      ],
+      "pin": null
+    },
+    "Mistral 5 Nano (low effort, Mistral Vibe) - mean of 3": {
+      "arms": [
+        "m5nanovibelow",
+        "m5nanovibelowr2",
+        "m5nanovibelowr3"
       ],
       "pin": null
     },
