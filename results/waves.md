@@ -5199,3 +5199,19 @@ Runs: 12, 16 and 17 of 105 (repo 1: 6, 7 and 7 - repo 2: 6, 9 and 10).
 Effort: on this pin Claude Code's output_config.effort reaches the model (probe, n=5 per tier: low 311, high 612, xhigh 723, max 532 output tokens); OpenRouter's reasoning.effort does not.
 
 Cost is OpenRouter's bill at DeepInfra's price ($0.06 input, $0.003 cache read, $0.36 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.
+
+## Mistral 5 Nano at max — Mistral Vibe, Mistral's own agent CLI, mean of 3 (Dec 21)
+
+Mistral's open-weights Mistral 5 Nano in Mistral Vibe 3.2.7, Mistral's own agent CLI, on Mistral's API at reasoning effort max; three identical runs on Linux cloud machines. The board's first Mistral Vibe row. Run 2's repo-2 leg was ended by Vibe's default 1,000-turn cap while the agent was still editing, before it wrote its report; that cap is part of the harness as shipped, so the leg stands and its code changes were judged on their own.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Mistral 5 Nano (max effort, Mistral Vibe) - mean of 3 | Mistral Vibe / Mistral API | **39.7** / 105 | 15 / 45 | 24.7 / 60 | 85.6 min | $6.82 |
+| Mistral 5 Flash (max effort, Mistral API) - mean of 5 | Claude Code / Mistral API | 42.6 / 105 | 19.2 / 45 | 23.4 / 60 | 48.1 min | $4.06 |
+| Mistral Large 4 - mean of 3 | Claude Code / OpenRouter | 15 / 105 | 5 / 45 | 10 / 60 | 111.1 min | $11.95 |
+
+Runs: 29, 46 and 44 of 105 (repo 1: 9, 18 and 18 - repo 2: 20, 28 and 26).
+
+Effort: Vibe sent reasoning effort max on every call, the top of the Low / High / Max that Mistral documents for Mistral 5.
+
+Cost is token math at Mistral's list price ($0.105 input, $0.0125 cache read, $0.30 output per million); part of the calls drew on a Vibe plan allowance. Judged by Grok (grok-4.7), blinded to the arm's identity.

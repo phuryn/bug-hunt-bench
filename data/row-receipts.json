@@ -3460,6 +3460,36 @@
       "partial": 5,
       "wall_min": 39.9
     },
+    "m5nanovibemax": {
+      "claimed_only": 0,
+      "cost_usd": 2.59,
+      "extras": 44,
+      "fixed_of_105": 29,
+      "fixed_of_45": 9,
+      "fixed_of_60": 20,
+      "partial": 2,
+      "wall_min": 35.1
+    },
+    "m5nanovibemaxr2": {
+      "claimed_only": 0,
+      "cost_usd": 9.46,
+      "extras": 29,
+      "fixed_of_105": 46,
+      "fixed_of_45": 18,
+      "fixed_of_60": 28,
+      "partial": 3,
+      "wall_min": 115.6
+    },
+    "m5nanovibemaxr3": {
+      "claimed_only": 0,
+      "cost_usd": 8.42,
+      "extras": 53,
+      "fixed_of_105": 44,
+      "fixed_of_45": 18,
+      "fixed_of_60": 26,
+      "partial": 2,
+      "wall_min": 106.0
+    },
     "mimo26flash": {
       "claimed_only": 4,
       "cost_usd": 0.44,
@@ -7553,6 +7583,14 @@
         "m5flashccmaxr3",
         "m5flashccmaxr4",
         "m5flashccmaxr5"
+      ],
+      "pin": null
+    },
+    "Mistral 5 Nano (max effort, Mistral Vibe) - mean of 3": {
+      "arms": [
+        "m5nanovibemax",
+        "m5nanovibemaxr2",
+        "m5nanovibemaxr3"
       ],
       "pin": null
     },
