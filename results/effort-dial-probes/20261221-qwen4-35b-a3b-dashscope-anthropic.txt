@@ -1,0 +1,23 @@
+Qwen4-35B-A3B on Alibaba's own Anthropic-compatible endpoint (DashScope intl) - before the bench arm
+Date: 2026-12-21. Endpoint https://dashscope-intl.aliyuncs.com/apps/anthropic/v1/messages (the surface Claude Code ships on).
+Streamed JSON calls with the key read from a local env file.
+
+SERVED ID: qwen4-35b-a3b answers (echoed back as qwen4-35b-a3b, thinking + text blocks). qwen4-35b-a3b-20261203,
+  -instruct and qwen-4-35b-a3b answer 400 "Model not exist."
+EFFORT FIELD: output_config.effort=bogus_zzz -> 400 "Invalid value 'bogus_zzz' for output_config.effort. Supported values
+  are: low, medium, high, xhigh, max." The endpoint reads the field and validates it loudly (same five values the
+  Qwen3.8 models expose here).
+CACHING: cache_control honoured - 5,417 tokens cache_creation on the cold call, then 5,417 cache_read on two warm calls.
+TOOLS: tool_use returned with stop_reason=tool_use; the tool_result continuation answered from the tool output.
+MAGNITUDE (output tokens incl. thinking, n=3 per tier, medium prompt: multiples of 7 below 1000 not divisible by 11 or
+  13, max_tokens 32000, all end_turn):
+    low    413 (367-459)
+    high   584 (543-642)
+    xhigh  556 (503-597)
+    max    693 (617-760)
+VERDICT: the dial reaches the model - low does not overlap high, xhigh or max. high and xhigh overlap; max sits a little
+  above both with a small overlap. The same shape as the Qwen3.8 probes on this surface (binds at the bottom, flat or
+  close to flat at the top). A short prompt, so the top tiers are only weakly separated: a row here may claim xhigh as
+  the tier sent and validated, not as measurably more thinking than high.
+Contrast: on OpenRouter's Anthropic surface pinned to Alibaba (20261218-qwen4-35b-a3b-openrouter-alibaba.txt) effort
+  none still produced thinking, so the field was not shown to reach Alibaba there; those rows are labelled default.

@@ -4210,35 +4210,35 @@
       "partial": 3,
       "wall_min": 38.4
     },
-    "q4a3bmax": {
-      "claimed_only": 3,
-      "cost_usd": 0.27,
+    "q4a3bxhd": {
+      "claimed_only": 2,
+      "cost_usd": 0.47,
       "extras": 1,
-      "fixed_of_105": 17,
-      "fixed_of_45": 8,
+      "fixed_of_105": 20,
+      "fixed_of_45": 11,
+      "fixed_of_60": 9,
+      "partial": 1,
+      "wall_min": 56.0
+    },
+    "q4a3bxhdr2": {
+      "claimed_only": 1,
+      "cost_usd": 0.54,
+      "extras": 4,
+      "fixed_of_105": 19,
+      "fixed_of_45": 11,
+      "fixed_of_60": 8,
+      "partial": 2,
+      "wall_min": 54.0
+    },
+    "q4a3bxhdr3": {
+      "claimed_only": 3,
+      "cost_usd": 0.48,
+      "extras": 2,
+      "fixed_of_105": 18,
+      "fixed_of_45": 9,
       "fixed_of_60": 9,
       "partial": 0,
-      "wall_min": 26.2
-    },
-    "q4a3bmaxr2": {
-      "claimed_only": 8,
-      "cost_usd": 0.34,
-      "extras": 3,
-      "fixed_of_105": 13,
-      "fixed_of_45": 6,
-      "fixed_of_60": 7,
-      "partial": 0,
-      "wall_min": 32.4
-    },
-    "q4a3bmaxr3": {
-      "claimed_only": 8,
-      "cost_usd": 0.29,
-      "extras": 1,
-      "fixed_of_105": 12,
-      "fixed_of_45": 4,
-      "fixed_of_60": 8,
-      "partial": 0,
-      "wall_min": 28.7
+      "wall_min": 54.7
     },
     "qwen3827b": {
       "claimed_only": 4,
@@ -7961,11 +7961,11 @@
       ],
       "pin": null
     },
-    "Qwen4-35B-A3B (OpenRouter/Alibaba) - mean of 3": {
+    "Qwen4-35B-A3B (xhigh effort, Alibaba API) - mean of 3": {
       "arms": [
-        "q4a3bmax",
-        "q4a3bmaxr2",
-        "q4a3bmaxr3"
+        "q4a3bxhd",
+        "q4a3bxhdr2",
+        "q4a3bxhdr3"
       ],
       "pin": null
     },
@@ -8105,8 +8105,7 @@
     "m5flashccmax": "repo 2 leg is the repeat m5flashccmaxb (Mistral ended a reply with finish_reason error after 195 characters and the Anthropic-to-Mistral shim passed it on as an ordinary end of turn, so Claude Code stopped before writing a report; the repeat ran the same configuration with the shim retrying such a reply as an upstream error)",
     "m5flashccmaxr3": "repo 2 leg is the repeat m5flashccmaxr3b (the runner's loop guard stopped the leg at 313 calls with no edits yet, though its last 200 calls were all distinct (exploring, not looping); the repeat ran the identical configuration under a guard that stops repetition only)",
     "m5flashccmaxr5": "repo 2 leg is the repeat m5flashccmaxr5b (Claude Code ended the run after 524 turns with a message announcing the report it was about to write, and never wrote it; with no report the run is a failed one, and the repeat ran the identical configuration)",
-    "museember11xhigh": "repo 1 leg is the repeat museember11xhighb (the runner died 45 minutes in on a Rosetta assertion (exit 133) and wrote no metrics row; the repeat ran the identical configuration)",
-    "q4a3bmax": "repo 1 leg is the repeat q4a3bmaxb (the provider's output content filter ended the session at turn 116 ('Output data may contain inappropriate content') before a report was written; the repeat ran the identical configuration)"
+    "museember11xhigh": "repo 1 leg is the repeat museember11xhighb (the runner died 45 minutes in on a Rosetta assertion (exit 133) and wrote no metrics row; the repeat ran the identical configuration)"
   },
   "schema": 1
 }

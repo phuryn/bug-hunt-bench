@@ -5163,3 +5163,21 @@ Runs: 4, 4 and 5 of 105 (repo 1: 1, 1 and 2 - repo 2: 3, 3 and 3).
 Effort: the row is labelled default. It sent OpenRouter reasoning effort max on every call, but a probe through this route at n=5 on two prompts showed no tier binding.
 
 Cost is OpenRouter's bill at DeepInfra's price ($0.30 input, $0.04 cache read, $1.20 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.
+
+## Qwen4-35B-A3B at xhigh — Claude Code on Alibaba's own API, mean of 3, replaces the OpenRouter row (Dec 21)
+
+Alibaba's open-weights Qwen4-35B-A3B in Claude Code, pointed straight at Alibaba's own Anthropic-compatible API at effort xhigh, which the endpoint validates; three identical runs on Linux cloud machines. It replaces the OpenRouter row of Dec 18 (14.0), where no effort tier could be shown to reach the model.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Qwen4-35B-A3B (xhigh effort, Alibaba API) - mean of 3 | Claude Code / Alibaba API | **19.0** / 105 | 10.3 / 45 | 8.7 / 60 | 54.9 min | $0.50 |
+| Qwen3.8-27B (xhigh effort, Alibaba API) - mean of 3 | Claude Code / Alibaba API | 15 / 105 | 5.7 / 45 | 9.3 / 60 | 56.8 min | $5.55 |
+| Qwen3.8-Flash (max effort) | Claude Code / Alibaba API | 26 / 105 | 13 / 45 | 13 / 60 | 97.3 min | $1.81 |
+| Muse Glimmer 1.5 4-bit (OpenRouter/DeepInfra) - mean of 3 | Claude Code / OpenRouter | 18.3 / 105 | 8.3 / 45 | 10 / 60 | 3.7 min | $0.69 |
+| MiMo-V2.6-Flash - mean of 3 | Claude Code / OpenRouter | 23.3 / 105 | 8 / 45 | 15.3 / 60 | 70.7 min | $0.50 |
+
+Runs: 20, 19 and 18 of 105 (repo 1: 11, 11 and 9 - repo 2: 9, 8 and 9).
+
+Effort: Alibaba's endpoint rejects an invented tier and names low, medium, high, xhigh and max; on a probe low thought less than every higher tier, while high and xhigh overlapped.
+
+Cost is a list-price estimate from each run's token counts ($0.06 input, $0.075 cache write, $0.003 cache read, $0.36 output per million), not a bill. Judged by Grok (grok-4.7), blinded to the arm's identity.

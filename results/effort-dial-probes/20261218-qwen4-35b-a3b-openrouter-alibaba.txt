@@ -1,5 +1,5 @@
 Qwen4-35B-A3B (qwen/qwen4-35b-a3b, served as qwen4-35b-a3b-20261203) via OpenRouter pinned to Alibaba - effort dial
-Date: 2026-12-18 (Warsaw, 23:18-23:45). Arms: q4a3bmax, q4a3bmaxr2, q4a3bmaxr3.
+Date: 2026-12-18 (Warsaw, 23:18-23:45). For the OpenRouter Qwen4-35B-A3B set (hidden from the board on 2026-12-21, replaced by the Alibaba API xhigh row).
 
 PIN: provider {"order": ["alibaba"], "allow_fallbacks": false, "data_collection": "deny"} (set by a local OpenRouter proxy). Alibaba passes data_collection=deny (it does not collect or train on
   prompts) but NOT zdr=true (OpenRouter: "Filter by Data Policy removed" every endpoint) - it may retain prompts.
