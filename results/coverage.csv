@@ -254,6 +254,7 @@ GPT-6.1 Terra (medium effort) - mean of 3,Codex CLI,medium,7.3,3,30x3 33x3 34x3 
 GPT-6.1 Terra (low effort) - mean of 3,Codex CLI,low,6,3,20x1 30x3 33x2 34x2 49x3 83x1 84x3 100x3
 GPT-6 Sol (low effort),Codex CLI,low,6,1,20 30 45 76 83 99
 GPT-6 Luna (low effort) - mean of 3,Codex CLI,low,4.7,3,30x3 50x1 62x1 70x1 76x2 83x2 84x1 99x2 100x1
+Muse Glimmer 1.0 (OpenRouter/DeepInfra) - mean of 3,Claude Code / OpenRouter,default,4.3,3,20x2 30x2 76x3 83x3 99x3
 GPT-6 Luna (medium effort),Codex CLI,medium,4,1,20 30 77 99
 GPT-5.6 Luna (low effort),Codex CLI,low,4,1,76 77 83 99
 GPT-6 Luna (low effort),Codex CLI,low,4,1,30 49 99 100

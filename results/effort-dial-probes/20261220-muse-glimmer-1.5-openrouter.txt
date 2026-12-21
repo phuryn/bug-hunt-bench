@@ -50,7 +50,8 @@ VERDICT (revised 09:10): Inworld - the dial has no reliable effect (INERT-or-noi
   one sweep's reading, withdrawn. A row there claims no effort level, as with any inert dial.
   (superseded 05:50 reading: ANOMALY, dial reaches the model but inverted (max = least thinking).)
   DeepInfra fp4 - INCONCLUSIVE between high and max (consistent with max binding at least as high as high); low separates
-  on the means only, and n=4 with overlapping ranges is weak evidence the dial works at all (rechecked in 6). Arms send max on both. Published: the Inworld set, as default effort.
+  on the means only, and n=4 with overlapping ranges is weak evidence the dial works at all (rechecked in 6). Arms send max on both. Published: the Inworld set, as default effort (2026-12-20); replaced 2026-12-21 by the
+  DeepInfra fp4 set with the fold (glimmer15fp4maxf), also default effort; the Inworld row is hidden (precision unreported).
 CACHE (Inworld, via a local OpenRouter proxy, synthetic 33K agent conversation, 4 growing calls): 0 / 33,024 / 33,344 / 33,728
   tokens read from cache, the same with --fold-system-messages. No fold needed.
 Receipts: the raw captures and the probe scripts are kept unpublished; the numbers above are the receipt.

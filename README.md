@@ -7,9 +7,9 @@
 If the numbers save you a benchmark run of your own, **star this repo** — that is what keeps the bench findable, and new models are added as they ship.
 
 <!-- leaderboard:start -->
-![Bug Hunt Bench leaderboard, the featured runs, updated Dec 21, 2026](assets/leaderboard.png?v=2026-12-21-69fc47c7)
+![Bug Hunt Bench leaderboard, the featured runs, updated Dec 21, 2026](assets/leaderboard.png?v=2026-12-21-56b96b80)
 
-**Updated Dec 21, 2026 · 266 rows from 477 scored runs · 65 models · 17 of 105 bugs have never been fixed by any model.**
+**Updated Dec 21, 2026 · 267 rows from 480 scored runs · 66 models · 17 of 105 bugs have never been fixed by any model.**
 
 **Current leader:** GPT-6.3 Astra at `max` effort — **64.7 / 105** (26/45 on repo 1, 38.7/60 on repo 2).
 
@@ -186,13 +186,14 @@ If the numbers save you a benchmark run of your own, **star this repo** — that
 | 167 | GPT-6.1 Terra | Codex CLI | low | 3 | **6** | 2.7 | 3.3 | 5 | 10 min | $0.30 | 2026-10-27 |
 | 168 | GPT-6 Sol | Codex CLI | low | 1 | **6** | 3 | 3 | 5 | 11 min | $1.08 | 2026-09-23 |
 | 169 | GPT-6 Luna | Codex CLI | low | 3 | **4.7** | 1 | 3.7 | 3.7 | 11 min | $0.22 | 2026-12-08 |
-| 170 | GPT-5.6 Luna | Codex CLI | low | 1 | **4** | 0 | 4 | 1 | 6 min | $0.10 | 2026-08-27 |
-| 171 | Gemma 4 31B | Claude Code / OpenRouter | default | 1 | **4** | 1 | 3 | 2 | 222 min | $8.61 bill | 2026-09-16 |
-| 172 | GPT-6 Luna | Codex CLI | medium | 3 | **3.7** | 1.3 | 2.3 | 2.3 | 7 min | $0.07 | 2026-12-08 |
-| 173 | Gemma 4 31B 4-bit | Claude Code / OpenRouter | default | 1 | **3** | 1 | 2 | 2 | 25 min | $0.56 bill | 2026-09-16 |
-| 174 | Haiku 4.5 | Claude Code | default | 2 | **1.5** | 0.5 | 1 | 2.5 | 17 min | $2.22 | 2026-10-08 |
-| 175 | gpt-oss-120b | Claude Code / OpenRouter | default | 3 | **0** | 0 | 0 | 0.3 | 4 min | $0.11 bill | 2026-09-15 |
-| 176 | gpt-oss-20b | Claude Code / OpenRouter | default | 3 | **0** | 0 | 0 | 0 | 7 min | $0.11 bill | 2026-09-15 |
+| 170 | Muse Glimmer 1.0 | Claude Code / OpenRouter | default | 3 | **4.3** | 1.3 | 3 | 0.7 | 7 min | $0.38 bill | 2026-12-21 |
+| 171 | GPT-5.6 Luna | Codex CLI | low | 1 | **4** | 0 | 4 | 1 | 6 min | $0.10 | 2026-08-27 |
+| 172 | Gemma 4 31B | Claude Code / OpenRouter | default | 1 | **4** | 1 | 3 | 2 | 222 min | $8.61 bill | 2026-09-16 |
+| 173 | GPT-6 Luna | Codex CLI | medium | 3 | **3.7** | 1.3 | 2.3 | 2.3 | 7 min | $0.07 | 2026-12-08 |
+| 174 | Gemma 4 31B 4-bit | Claude Code / OpenRouter | default | 1 | **3** | 1 | 2 | 2 | 25 min | $0.56 bill | 2026-09-16 |
+| 175 | Haiku 4.5 | Claude Code | default | 2 | **1.5** | 0.5 | 1 | 2.5 | 17 min | $2.22 | 2026-10-08 |
+| 176 | gpt-oss-120b | Claude Code / OpenRouter | default | 3 | **0** | 0 | 0 | 0.3 | 4 min | $0.11 bill | 2026-09-15 |
+| 177 | gpt-oss-20b | Claude Code / OpenRouter | default | 3 | **0** | 0 | 0 | 0 | 7 min | $0.11 bill | 2026-09-15 |
 
 **Runs** is how many independent runs the row is built from. A row at `1` is a single measurement. A row above `1` is the MEAN of that many runs of an identical configuration - same model, prompt, harness, route, effort flag and judge - and every count, wall and cost on it is averaged, which is why those rows carry a decimal. The individual runs behind a mean are published in full in the metrics CSVs, so the spread stays auditable: this board has measured a 9-point range of 105 on a fixed configuration, so a single run is not a measurement of a model, and two rows at `1` that differ by a few points may not differ at all.
 

@@ -5145,3 +5145,21 @@ Runs: 18, 17 and 20 of 105 (repo 1: 10, 7 and 8 - repo 2: 8, 10 and 12).
 Effort: the row is labelled default. It sent OpenRouter reasoning effort max on every call, but a probe through this route at n=5 on two prompts showed no tier binding.
 
 Cost is OpenRouter's bill at DeepInfra's price ($0.30 input, $0.04 cache read, $1.20 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.
+
+## Muse Glimmer 1.0 — Claude Code through OpenRouter (DeepInfra bf16), mean of 3 (Dec 21)
+
+Meta's open-weights Muse Glimmer 1.0 (30B dense, August 2026) at bf16 in Claude Code through OpenRouter, pinned to DeepInfra's zero-data-retention endpoint, which declares bf16, with fallbacks off; three identical runs on Linux cloud machines. No host serves it at 4-bit on OpenRouter. The setup is the Glimmer 1.5 4-bit row's: Claude Code's in-conversation system messages moved into the user turn, text unchanged, so DeepInfra's prompt cache works. DeepInfra serves 1.0 with a 131,072-token window and 16,384 output tokens, and Claude Code was told so.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Muse Glimmer 1.0 (OpenRouter/DeepInfra) - mean of 3 | Claude Code / OpenRouter | **4.3** / 105 | 1.3 / 45 | 3 / 60 | 7.1 min | $0.38 |
+| Muse Glimmer 1.5 4-bit (OpenRouter/DeepInfra) - mean of 3 | Claude Code / OpenRouter | 18.3 / 105 | 8.3 / 45 | 10 / 60 | 3.7 min | $0.69 |
+| Qwen4-35B-A3B (OpenRouter/Alibaba) - mean of 3 | Claude Code / OpenRouter | 14 / 105 | 6 / 45 | 8 / 60 | 29.1 min | $0.31 |
+| Mistral 5 Flash (max effort, Mistral API) - mean of 5 | Claude Code / Mistral API | 42.6 / 105 | 19.2 / 45 | 23.4 / 60 | 48.1 min | $4.06 |
+| Muse Ember 1.1 (high effort, Muse Code, Meta API) - mean of 5 | Muse Code / Meta API | 34.2 / 105 | 15.4 / 45 | 18.8 / 60 | 37.4 min | $0.42 |
+
+Runs: 4, 4 and 5 of 105 (repo 1: 1, 1 and 2 - repo 2: 3, 3 and 3).
+
+Effort: the row is labelled default. It sent OpenRouter reasoning effort max on every call, but a probe through this route at n=5 on two prompts showed no tier binding.
+
+Cost is OpenRouter's bill at DeepInfra's price ($0.30 input, $0.04 cache read, $1.20 output per million). Judged by Grok (grok-4.7), blinded to the arm's identity.

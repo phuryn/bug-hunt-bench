@@ -1760,6 +1760,36 @@
       "partial": 2,
       "wall_min": 21.6
     },
+    "glimmer10maxf": {
+      "claimed_only": 0,
+      "cost_usd": 0.44,
+      "extras": 1,
+      "fixed_of_105": 4,
+      "fixed_of_45": 1,
+      "fixed_of_60": 3,
+      "partial": 0,
+      "wall_min": 6.8
+    },
+    "glimmer10maxfr2": {
+      "claimed_only": 0,
+      "cost_usd": 0.36,
+      "extras": 0,
+      "fixed_of_105": 4,
+      "fixed_of_45": 1,
+      "fixed_of_60": 3,
+      "partial": 0,
+      "wall_min": 7.6
+    },
+    "glimmer10maxfr3": {
+      "claimed_only": 0,
+      "cost_usd": 0.33,
+      "extras": 1,
+      "fixed_of_105": 5,
+      "fixed_of_45": 2,
+      "fixed_of_60": 3,
+      "partial": 0,
+      "wall_min": 6.9
+    },
     "glimmer15fp4maxf": {
       "claimed_only": 2,
       "cost_usd": 0.57,
@@ -7579,6 +7609,14 @@
         "museember11xhighr3",
         "museember11xhighr4",
         "museember11xhighr5"
+      ],
+      "pin": null
+    },
+    "Muse Glimmer 1.0 (OpenRouter/DeepInfra) - mean of 3": {
+      "arms": [
+        "glimmer10maxf",
+        "glimmer10maxfr2",
+        "glimmer10maxfr3"
       ],
       "pin": null
     },

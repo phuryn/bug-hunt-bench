@@ -1,0 +1,20 @@
+Muse Glimmer 1.0 (meta/muse-glimmer-30b, Meta's "Muse Glimmer" of August 2026) via OpenRouter - effort dial on DeepInfra bf16
+Date: 2026-12-21 (Warsaw, 01:52-01:55). Arms: glimmer10maxf{,r2,r3} (DeepInfra bf16).
+Same method and prompts as the Glimmer 1.5 recheck of 2026-12-20 (20261220-muse-glimmer-1.5-openrouter.txt, steps 5-6).
+WIRE: OpenRouter Anthropic surface, POST https://openrouter.ai/api/v1/messages, provider pinned to deepinfra/bf16 with
+  allow_fallbacks=false, zdr=true, data_collection=deny; reasoning={"effort": L} as the only effort field (set by a local OpenRouter proxy). No temperature. max_tokens 16384 (the endpoint's output ceiling); every call
+  ended end_turn with a thinking block and an answer, none at the cap.
+HOSTS (OpenRouter /models/meta/muse-glimmer-30b/endpoints, 2026-12-21): DeepInfra (deepinfra/bf16, quantization bf16,
+  131,072-token window, 16,384 output) and Together (quantization 'unknown'). No 4-bit host. DeepInfra $0.30 in /
+  $0.04 cache read / $1.20 out per MTok.
+MAGNITUDE, n=5 per level, output_tokens (thinking + one-line answer), mean (range):
+     tiling                           rooks
+     omitted   5,780 (4,743-6,909)    3,975 (2,527-7,284)
+     low       5,695 (4,909-6,618)    3,108 (2,891-3,608)
+     high      5,905 (4,502-7,551)    2,949 (2,590-3,336)
+     xhigh     5,561 (4,092-7,537)    4,052 (2,647-8,451)
+     max       6,133 (3,411-7,931)    3,375 (2,520-4,497)
+  No order on either prompt: every range overlaps, low and max sit within a few hundred tokens of each other.
+VERDICT: the dial shows no effect on this route at n=5 on two prompts (INERT, as for Glimmer 1.5 on both hosts). The
+  arms send max and carry effort 'default'; the row claims no effort level.
+Receipts: the raw captures and the probe scripts are kept unpublished; the numbers above are the receipt.

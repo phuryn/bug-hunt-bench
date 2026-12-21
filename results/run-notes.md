@@ -2,7 +2,7 @@
 
 Every row on the board, with the note and caveat it carries. Generated from `data/benchmark.json` by `bench_golive.py` - do not edit by hand.
 
-Updated Dec 21, 2026 · 266 rows from 477 scored runs. Superseded rows are listed last.
+Updated Dec 21, 2026 · 267 rows from 480 scored runs. Superseded rows are listed last.
 
 ## GPT-6.3 Astra (max effort) - mean of 3
 
@@ -1233,6 +1233,14 @@ OpenAI's GPT-6 Sol at low effort through OpenAI's own Codex CLI, on a ChatGPT ac
 **Caveat.** The low mean is above medium. Their observed score ranges overlap. The reported wall time and list estimate sum the two repo means.
 
 GPT-6 Luna on Codex CLI 0.174.0, with a ChatGPT plan sign-in and code mode off. Runs scored 2, 8 and 4 of 105 (repo 1: 1, 1, 1 - repo 2: 1, 7, 3). Mean 4.7, range 6. The Codex session records read back low effort and gpt-6-luna on all 6 legs. Each repo leg ran on its own Linux cloud machine. Cost is a list estimate at $0.10 input, $0.01 cached input and $0.50 output per million tokens. No request exceeded 272K input tokens. Freehand and Mini results are on the Luna harness comparison page (https://bughunt.productcompass.pm/harness/bug-hunt-bench-gpt-6-luna). Blind judge: grok-4.7.
+
+## Muse Glimmer 1.0 (OpenRouter/DeepInfra) - mean of 3
+
+**4.3 / 105** · repo 1 1.3/45 · repo 2 3/60 · 0.7 unplanted · 7.1 min · $0.38 bill · `default` · Claude Code / OpenRouter · mean of 3 runs · 2026-12-21
+
+**Caveat.** Mean of 3 runs (4, 4 and 5 of 105), spread 1. Pinned to DeepInfra on OpenRouter, which declares bf16; no 4-bit host exists for this model there. Claude Code was told the endpoint's 131K window, and its in-conversation system messages were moved into the user turn, text unchanged, so the prompt cache works. Effort is unlabelled: max was sent on every call, but this route showed no tier binding. Judged by Grok.
+
+Muse Glimmer 1.0 at bf16 (meta/muse-glimmer-30b on OpenRouter, served as meta/muse-glimmer-30b-20260810; Meta Superintelligence Labs' Muse Glimmer of August 2026; open weights, 29.6B dense) driven by Claude Code 2.1.321 through an Anthropic-API shim onto OpenRouter, pinned to DeepInfra, which declares bf16 for this model, and to zero-data-retention endpoints, with fallbacks off. No host serves this model at 4-bit on OpenRouter; the other host, Together, does not report its precision. Each repo leg ran on its own Linux cloud machine. MEAN OF 3 RUNS: Runs scored 4, 4 and 5 of 105 (repo 1: 1, 1, 2 - repo 2: 3, 3, 3). Mean 4.3, range 1. *** THE REPLICATES ARE IDENTICAL TO THE FIRST RUN *** same model, provider pin, effort field, CLI build, prompt, timeout, price table and blind judge; only the arm name differs, so the spread is run-to-run variance. *** THE SETUP OF THE GLIMMER 1.5 4-BIT ROW *** Claude Code's in-conversation system messages (an environment block and a per-turn token counter) were moved, text unchanged, into the user turn before them, because they break DeepInfra's prompt cache. *** A SMALLER WINDOW, STATED *** DeepInfra serves this model with a 131,072-token window and at most 16,384 output tokens, so Claude Code was told the real window (114,688 tokens of context plus 16,384 of output), and the shim caps each request's output at 16,384. No leg reached the point of compacting. *** EFFORT: DEFAULT, max REQUESTED *** the shim removes Claude Code's own effort fields and sends OpenRouter reasoning effort max on every call. A probe through this route (n=5 per tier, two puzzles) showed no tier binding, so the row claims no tier. *** WALL, COST AND TURNS *** walls 6.8, 7.6 and 6.9 minutes (both repos added; the six legs ran on separate machines); turns 128, 112 and 101. *** GENUINE EXTRAS *** 1, 0 and 1 across the runs, never folded into the score. *** COST IS THE BILL *** DeepInfra's price on OpenRouter, $0.30 input, $0.04 cache read, $1.20 output per million (cache writes not billed), checked against OpenRouter's per-generation records. Runs $0.44, $0.36 and $0.33. *** JUDGE *** judged by Grok (grok-4.7), blinded to the arm's identity; a model may never judge itself or a sibling. For comparison the board publishes: Muse Glimmer 1.5 at 4-bit (Claude Code, OpenRouter/DeepInfra, the same setup), mean of 3: 18.3, $0.69 a run; Qwen4-35B-A3B (Claude Code, OpenRouter/Alibaba), mean of 3: 14.0, $0.31 a run; Mistral 5 Flash at max (Claude Code, Mistral API), mean of 5: 42.6, $4.06 a run; Meta's Muse Ember 1.1 at high (Muse Code, Meta API), mean of 5: 34.2, $0.42 a run. *** RECEIPTS *** every leg exited 0 with a report written, with no provider error. The machine was otherwise idle for every leg, so the wall figures compare directly against other uncontended rows.
 
 ## GPT-5.6 Luna (low effort)
 
