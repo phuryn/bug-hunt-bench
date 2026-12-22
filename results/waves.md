@@ -5248,3 +5248,24 @@ Runs: max: 68, 65 and 60; xhigh: 57, 59 and 58 (of 105).
 Against Opus 5.5 at the same tier: +22.6 at max, +22.0 at xhigh. Opus 5.5 ran Claude Code 2.1.280, so the jump is model plus client. At xhigh the cost per run is unchanged; at max the runs went much longer (walls 573, 381 and 363 minutes, both repos added).
 
 Judged by GPT-6.2 Sol (gpt-6.2-sol), blinded to the arm's identity; the Opus 5.5 rows were judged by gpt-5.5 and the Fable 5.2 and GPT-6.3 Astra rows by grok-4.7. Costs are list estimates at Anthropic's published rates ($4 input, $8 1h cache write, $0.20 cache read, $20 output per million), unchanged from Opus 5.5.
+
+## Opus 5.6 at high, medium and low — Claude Code, first-party, means of 3 (Dec 22)
+
+The rest of the Opus 5.6 ladder, measured the day after release with the same setup as the max and xhigh rows: Claude Code 2.1.354 straight onto Anthropic's endpoint, three identical runs per tier, each leg on its own fresh Linux cloud machine.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Opus 5.6 (high effort) - mean of 3 | Claude Code | **52.7** / 105 | 24.3 / 45 | 28.3 / 60 | 29.0 min | $22.25 |
+| Opus 5.6 (medium effort) - mean of 3 | Claude Code | **51.0** / 105 | 25 / 45 | 26 / 60 | 22.3 min | $18.29 |
+| Opus 5.6 (low effort) - mean of 3 | Claude Code | **51.3** / 105 | 24 / 45 | 27.3 / 60 | 21.3 min | $17.95 |
+| Opus 5.6 (max effort) - mean of 3 | Claude Code | 64.3 / 105 | 26.7 / 45 | 37.7 / 60 | 439.0 min | $216.14 |
+| Opus 5.6 (xhigh effort) - mean of 3 | Claude Code | 58 / 105 | 26 / 45 | 32 / 60 | 48.5 min | $34.95 |
+| Opus 5.5 (high effort) - mean of 3 | Claude Code | 31.7 / 105 | 13 / 45 | 18.7 / 60 | 23.9 min | $22.25 |
+| Opus 5.5 (medium effort) - mean of 3 | Claude Code | 30.3 / 105 | 12.7 / 45 | 17.7 / 60 | 17.0 min | $15.68 |
+| Opus 5.5 (low effort) - mean of 3 | Claude Code | 22.3 / 105 | 11.3 / 45 | 11 / 60 | 11.5 min | $8.34 |
+
+Runs: high: 51, 52 and 55; medium: 49, 52 and 52; low: 52, 50 and 52 (of 105).
+
+Low, medium and high land within two points of each other; the step up is to xhigh and then max. Against Opus 5.5 at the same tier: +21.0 at high, +20.7 at medium, +29.0 at low (Opus 5.5 ran Claude Code 2.1.280, so model plus client).
+
+Judged by GPT-6.2 Sol (gpt-6.2-sol), blinded to the arm's identity; the Opus 5.5 rows were judged by gpt-5.5. Costs are list estimates at Anthropic's published rates.

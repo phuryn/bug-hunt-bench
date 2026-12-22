@@ -4300,6 +4300,66 @@
       "partial": 3,
       "wall_min": 38.4
     },
+    "opus56high": {
+      "claimed_only": 0,
+      "cost_usd": 20.56,
+      "extras": 45,
+      "fixed_of_105": 51,
+      "fixed_of_45": 24,
+      "fixed_of_60": 27,
+      "partial": 6,
+      "wall_min": 26.0
+    },
+    "opus56highr2": {
+      "claimed_only": 0,
+      "cost_usd": 21.47,
+      "extras": 52,
+      "fixed_of_105": 52,
+      "fixed_of_45": 24,
+      "fixed_of_60": 28,
+      "partial": 5,
+      "wall_min": 29.3
+    },
+    "opus56highr3": {
+      "claimed_only": 1,
+      "cost_usd": 24.73,
+      "extras": 52,
+      "fixed_of_105": 55,
+      "fixed_of_45": 25,
+      "fixed_of_60": 30,
+      "partial": 6,
+      "wall_min": 31.6
+    },
+    "opus56low": {
+      "claimed_only": 3,
+      "cost_usd": 17.71,
+      "extras": 65,
+      "fixed_of_105": 52,
+      "fixed_of_45": 25,
+      "fixed_of_60": 27,
+      "partial": 5,
+      "wall_min": 21.1
+    },
+    "opus56lowr2": {
+      "claimed_only": 3,
+      "cost_usd": 16.96,
+      "extras": 58,
+      "fixed_of_105": 50,
+      "fixed_of_45": 24,
+      "fixed_of_60": 26,
+      "partial": 6,
+      "wall_min": 20.4
+    },
+    "opus56lowr3": {
+      "claimed_only": 3,
+      "cost_usd": 19.17,
+      "extras": 65,
+      "fixed_of_105": 52,
+      "fixed_of_45": 23,
+      "fixed_of_60": 29,
+      "partial": 7,
+      "wall_min": 22.5
+    },
     "opus56max": {
       "claimed_only": 0,
       "cost_usd": 248.66,
@@ -4329,6 +4389,36 @@
       "fixed_of_60": 33,
       "partial": 6,
       "wall_min": 363.0
+    },
+    "opus56medium": {
+      "claimed_only": 3,
+      "cost_usd": 17.17,
+      "extras": 62,
+      "fixed_of_105": 49,
+      "fixed_of_45": 26,
+      "fixed_of_60": 23,
+      "partial": 5,
+      "wall_min": 21.3
+    },
+    "opus56mediumr2": {
+      "claimed_only": 0,
+      "cost_usd": 19.2,
+      "extras": 69,
+      "fixed_of_105": 52,
+      "fixed_of_45": 25,
+      "fixed_of_60": 27,
+      "partial": 6,
+      "wall_min": 22.3
+    },
+    "opus56mediumr3": {
+      "claimed_only": 1,
+      "cost_usd": 18.49,
+      "extras": 61,
+      "fixed_of_105": 52,
+      "fixed_of_45": 24,
+      "fixed_of_60": 28,
+      "partial": 8,
+      "wall_min": 23.2
     },
     "opus56xhigh": {
       "claimed_only": 4,
@@ -8099,11 +8189,35 @@
       ],
       "pin": null
     },
+    "Opus 5.6 (high effort) - mean of 3": {
+      "arms": [
+        "opus56high",
+        "opus56highr2",
+        "opus56highr3"
+      ],
+      "pin": null
+    },
+    "Opus 5.6 (low effort) - mean of 3": {
+      "arms": [
+        "opus56low",
+        "opus56lowr2",
+        "opus56lowr3"
+      ],
+      "pin": null
+    },
     "Opus 5.6 (max effort) - mean of 3": {
       "arms": [
         "opus56max",
         "opus56maxr2",
         "opus56maxr3"
+      ],
+      "pin": null
+    },
+    "Opus 5.6 (medium effort) - mean of 3": {
+      "arms": [
+        "opus56medium",
+        "opus56mediumr2",
+        "opus56mediumr3"
       ],
       "pin": null
     },
