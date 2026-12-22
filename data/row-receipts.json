@@ -4750,6 +4750,126 @@
       "partial": 2,
       "wall_min": 51.0
     },
+    "sonnet56high": {
+      "claimed_only": 2,
+      "cost_usd": 11.2,
+      "extras": 65,
+      "fixed_of_105": 45,
+      "fixed_of_45": 22,
+      "fixed_of_60": 23,
+      "partial": 7,
+      "wall_min": 30.9
+    },
+    "sonnet56highr2": {
+      "claimed_only": 4,
+      "cost_usd": 9.02,
+      "extras": 70,
+      "fixed_of_105": 42,
+      "fixed_of_45": 19,
+      "fixed_of_60": 23,
+      "partial": 7,
+      "wall_min": 24.0
+    },
+    "sonnet56highr3": {
+      "claimed_only": 4,
+      "cost_usd": 11.18,
+      "extras": 64,
+      "fixed_of_105": 44,
+      "fixed_of_45": 21,
+      "fixed_of_60": 23,
+      "partial": 5,
+      "wall_min": 26.4
+    },
+    "sonnet56low": {
+      "claimed_only": 5,
+      "cost_usd": 5.25,
+      "extras": 42,
+      "fixed_of_105": 35,
+      "fixed_of_45": 18,
+      "fixed_of_60": 17,
+      "partial": 5,
+      "wall_min": 9.1
+    },
+    "sonnet56lowr2": {
+      "claimed_only": 3,
+      "cost_usd": 5.25,
+      "extras": 54,
+      "fixed_of_105": 39,
+      "fixed_of_45": 21,
+      "fixed_of_60": 18,
+      "partial": 6,
+      "wall_min": 11.4
+    },
+    "sonnet56lowr3": {
+      "claimed_only": 2,
+      "cost_usd": 5.45,
+      "extras": 37,
+      "fixed_of_105": 41,
+      "fixed_of_45": 19,
+      "fixed_of_60": 22,
+      "partial": 6,
+      "wall_min": 11.1
+    },
+    "sonnet56medium": {
+      "claimed_only": 4,
+      "cost_usd": 6.48,
+      "extras": 39,
+      "fixed_of_105": 36,
+      "fixed_of_45": 21,
+      "fixed_of_60": 15,
+      "partial": 7,
+      "wall_min": 14.3
+    },
+    "sonnet56mediumr2": {
+      "claimed_only": 0,
+      "cost_usd": 8.23,
+      "extras": 50,
+      "fixed_of_105": 38,
+      "fixed_of_45": 19,
+      "fixed_of_60": 19,
+      "partial": 4,
+      "wall_min": 12.7
+    },
+    "sonnet56mediumr3": {
+      "claimed_only": 3,
+      "cost_usd": 6.53,
+      "extras": 54,
+      "fixed_of_105": 38,
+      "fixed_of_45": 20,
+      "fixed_of_60": 18,
+      "partial": 5,
+      "wall_min": 13.6
+    },
+    "sonnet56xhigh": {
+      "claimed_only": 5,
+      "cost_usd": 17.41,
+      "extras": 66,
+      "fixed_of_105": 43,
+      "fixed_of_45": 22,
+      "fixed_of_60": 21,
+      "partial": 6,
+      "wall_min": 45.1
+    },
+    "sonnet56xhighr2": {
+      "claimed_only": 5,
+      "cost_usd": 18.04,
+      "extras": 58,
+      "fixed_of_105": 47,
+      "fixed_of_45": 21,
+      "fixed_of_60": 26,
+      "partial": 7,
+      "wall_min": 43.1
+    },
+    "sonnet56xhighr3": {
+      "claimed_only": 2,
+      "cost_usd": 14.8,
+      "extras": 64,
+      "fixed_of_105": 42,
+      "fixed_of_45": 17,
+      "fixed_of_60": 25,
+      "partial": 10,
+      "wall_min": 39.1
+    },
     "unionalpha": {
       "claimed_only": 3,
       "cost_usd": 0.0,
@@ -8397,6 +8517,38 @@
         "sonnet55xhigh",
         "sonnet55xhighr2",
         "sonnet55xhighr3"
+      ],
+      "pin": null
+    },
+    "Sonnet 5.6 (high effort) - mean of 3": {
+      "arms": [
+        "sonnet56high",
+        "sonnet56highr2",
+        "sonnet56highr3"
+      ],
+      "pin": null
+    },
+    "Sonnet 5.6 (low effort) - mean of 3": {
+      "arms": [
+        "sonnet56low",
+        "sonnet56lowr2",
+        "sonnet56lowr3"
+      ],
+      "pin": null
+    },
+    "Sonnet 5.6 (medium effort) - mean of 3": {
+      "arms": [
+        "sonnet56medium",
+        "sonnet56mediumr2",
+        "sonnet56mediumr3"
+      ],
+      "pin": null
+    },
+    "Sonnet 5.6 (xhigh effort) - mean of 3": {
+      "arms": [
+        "sonnet56xhigh",
+        "sonnet56xhighr2",
+        "sonnet56xhighr3"
       ],
       "pin": null
     },

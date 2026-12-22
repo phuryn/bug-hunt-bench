@@ -5249,6 +5249,8 @@ Against Opus 5.5 at the same tier: +22.6 at max, +22.0 at xhigh. Opus 5.5 ran Cl
 
 Judged by GPT-6.2 Sol (gpt-6.2-sol), blinded to the arm's identity; the Opus 5.5 rows were judged by gpt-5.5 and the Fable 5.2 and GPT-6.3 Astra rows by grok-4.7. Costs are list estimates at Anthropic's published rates ($4 input, $8 1h cache write, $0.20 cache read, $20 output per million), unchanged from Opus 5.5.
 
+Context compaction (added Dec 22): Claude Code 2.1.334 and later auto-compacts at about 400K tokens on 1M-window models by default, and these runs kept the default - 2 to 22 compactions a leg. The Opus 5.5, Sonnet 5.5 and Fable 5.2 rows ran earlier builds and compacted only when the whole 1M window filled, mostly never, so this is part of the client difference.
+
 ## Opus 5.6 at high, medium and low — Claude Code, first-party, means of 3 (Dec 22)
 
 The rest of the Opus 5.6 ladder, measured the day after release with the same setup as the max and xhigh rows: Claude Code 2.1.354 straight onto Anthropic's endpoint, three identical runs per tier, each leg on its own fresh Linux cloud machine.
@@ -5269,3 +5271,32 @@ Runs: high: 51, 52 and 55; medium: 49, 52 and 52; low: 52, 50 and 52 (of 105).
 Low, medium and high land within two points of each other; the step up is to xhigh and then max. Against Opus 5.5 at the same tier: +21.0 at high, +20.7 at medium, +29.0 at low (Opus 5.5 ran Claude Code 2.1.280, so model plus client).
 
 Judged by GPT-6.2 Sol (gpt-6.2-sol), blinded to the arm's identity; the Opus 5.5 rows were judged by gpt-5.5. Costs are list estimates at Anthropic's published rates.
+
+Context compaction (added Dec 22): Claude Code 2.1.334 and later auto-compacts at about 400K tokens on 1M-window models by default, and these runs kept the default - 1 to 3 compactions a leg. The Opus 5.5, Sonnet 5.5 and Fable 5.2 rows ran earlier builds and compacted only when the whole 1M window filled, mostly never, so this is part of the client difference.
+
+## Sonnet 5.6 at xhigh, high, medium and low — Claude Code, first-party, means of 3 (Dec 22)
+
+Anthropic's Claude Sonnet 5.6, measured the day after release with the same setup as the Opus 5.6 rows: Claude Code 2.1.354 straight onto Anthropic's endpoint, three identical runs per tier, each leg on its own fresh Linux cloud machine. Max is still running.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Sonnet 5.6 (xhigh effort) - mean of 3 | Claude Code | **44.0** / 105 | 20 / 45 | 24 / 60 | 42.4 min | $16.75 |
+| Sonnet 5.6 (high effort) - mean of 3 | Claude Code | **43.7** / 105 | 20.7 / 45 | 23 / 60 | 27.1 min | $10.46 |
+| Sonnet 5.6 (medium effort) - mean of 3 | Claude Code | **37.3** / 105 | 20 / 45 | 17.3 / 60 | 13.6 min | $7.08 |
+| Sonnet 5.6 (low effort) - mean of 3 | Claude Code | **38.3** / 105 | 19.3 / 45 | 19 / 60 | 10.5 min | $5.32 |
+| Sonnet 5.5 (xhigh effort) - mean of 3 | Claude Code | 36 / 105 | 16 / 45 | 20 / 60 | 72.7 min | $42.86 |
+| Sonnet 5.5 (high effort) - mean of 3 | Claude Code | 34.3 / 105 | 15.7 / 45 | 18.7 / 60 | 27.9 min | $19.85 |
+| Sonnet 5.5 (medium effort) - mean of 3 | Claude Code | 23.3 / 105 | 8.7 / 45 | 14.7 / 60 | 17.4 min | $11.11 |
+| Sonnet 5.5 (low effort) - mean of 3 | Claude Code | 19 / 105 | 6.7 / 45 | 12.3 / 60 | 8.5 min | $5.73 |
+| Opus 5.6 (xhigh effort) - mean of 3 | Claude Code | 58 / 105 | 26 / 45 | 32 / 60 | 48.5 min | $34.95 |
+| Opus 5.6 (high effort) - mean of 3 | Claude Code | 52.7 / 105 | 24.3 / 45 | 28.3 / 60 | 29.0 min | $22.25 |
+| Opus 5.6 (medium effort) - mean of 3 | Claude Code | 51 / 105 | 25 / 45 | 26 / 60 | 22.3 min | $18.29 |
+| Opus 5.6 (low effort) - mean of 3 | Claude Code | 51.3 / 105 | 24 / 45 | 27.3 / 60 | 21.3 min | $17.95 |
+
+Runs: xhigh: 43, 47 and 42; high: 45, 42 and 44; medium: 36, 38 and 38; low: 35, 39 and 41 (of 105).
+
+Against Sonnet 5.5 at the same tier: +8.0 at xhigh, +9.4 at high, +14.0 at medium, +19.3 at low (Sonnet 5.5 ran Claude Code 2.1.283, so model plus client). Opus 5.6 at low (51.3 for $17.95) outscores every Sonnet 5.6 tier measured here, at about the cost of Sonnet 5.6 at xhigh.
+
+Judged by GPT-6.2 Sol (gpt-6.2-sol), blinded to the arm's identity, as the Opus 5.6 rows; the Sonnet 5.5 rows were judged by gpt-5.5. Costs are list estimates at Anthropic's published Sonnet 5.6 rates ($2 input, $4 1h cache write, $0.10 cache read, $10 output per million).
+
+Context compaction (added Dec 22): Claude Code 2.1.334 and later auto-compacts at about 400K tokens on 1M-window models by default, and these runs kept the default - 0 to 4 compactions a leg. The Opus 5.5, Sonnet 5.5 and Fable 5.2 rows ran earlier builds and compacted only when the whole 1M window filled, mostly never, so this is part of the client difference.
