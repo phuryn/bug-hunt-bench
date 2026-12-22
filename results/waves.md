@@ -5229,3 +5229,22 @@ Mistral 5 Nano in Mistral Vibe 3.2.7 on Mistral's API at the two lower effort le
 Runs: high 40, 27 and 30; low 26, 23 and 28 of 105.
 
 Cost is token math at Mistral's list price ($0.105 input, $0.0125 cache read, $0.30 output per million). Judged by Grok, blinded to the arm's identity.
+
+## Opus 5.6 at max and xhigh — Claude Code, first-party, means of 3 (Dec 21, release day)
+
+Anthropic's Claude Opus 5.6, measured the day it was released, in Claude Code straight onto Anthropic's endpoint, three identical runs per tier, each leg on its own fresh Linux cloud machine with Claude Code 2.1.354 pinned.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Opus 5.6 (max effort) - mean of 3 | Claude Code | **64.3** / 105 | 26.7 / 45 | 37.7 / 60 | 439.0 min | $216.14 |
+| Opus 5.6 (xhigh effort) - mean of 3 | Claude Code | **58.0** / 105 | 26 / 45 | 32 / 60 | 48.5 min | $34.95 |
+| GPT-6.3 Astra (max effort) - mean of 3 | Codex CLI | 64.7 / 105 | 26 / 45 | 38.7 / 60 | 54.3 min | $27.16 |
+| Fable 5.2 (max effort) - mean of 3 | Claude Code | 58 / 105 | 23 / 45 | 35 / 60 | 142.8 min | $139.65 |
+| Opus 5.5 (max effort) - mean of 3 | Claude Code | 41.7 / 105 | 19 / 45 | 22.7 / 60 | 66.9 min | $58.53 |
+| Opus 5.5 (xhigh effort) - mean of 3 | Claude Code | 36 / 105 | 17 / 45 | 19 / 60 | 42.5 min | $34.98 |
+
+Runs: max: 68, 65 and 60; xhigh: 57, 59 and 58 (of 105).
+
+Against Opus 5.5 at the same tier: +22.6 at max, +22.0 at xhigh. Opus 5.5 ran Claude Code 2.1.280, so the jump is model plus client. At xhigh the cost per run is unchanged; at max the runs went much longer (walls 573, 381 and 363 minutes, both repos added).
+
+Judged by GPT-6.2 Sol (gpt-6.2-sol), blinded to the arm's identity; the Opus 5.5 rows were judged by gpt-5.5 and the Fable 5.2 and GPT-6.3 Astra rows by grok-4.7. Costs are list estimates at Anthropic's published rates ($4 input, $8 1h cache write, $0.20 cache read, $20 output per million), unchanged from Opus 5.5.

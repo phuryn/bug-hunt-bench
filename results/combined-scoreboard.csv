@@ -288,3 +288,5 @@ Muse Glimmer 1.0 (OpenRouter/DeepInfra) - mean of 3,Claude Code / OpenRouter,4.3
 "Mistral 5 Nano (max effort, Mistral Vibe) - mean of 3",Mistral Vibe / Mistral API,39.7,15.0,24.7,42.0,85.6,6.82
 "Mistral 5 Nano (high effort, Mistral Vibe) - mean of 3",Mistral Vibe / Mistral API,32.3,16.3,16.0,44.3,37.2,2.21
 "Mistral 5 Nano (low effort, Mistral Vibe) - mean of 3",Mistral Vibe / Mistral API,25.7,7.0,18.7,44.0,24.6,1.34
+Opus 5.6 (max effort) - mean of 3,Claude Code,64.3,26.7,37.7,149.0,439.0,216.14
+Opus 5.6 (xhigh effort) - mean of 3,Claude Code,58.0,26.0,32.0,67.7,48.5,34.95
