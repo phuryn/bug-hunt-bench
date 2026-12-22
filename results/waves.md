@@ -5300,3 +5300,20 @@ Against Sonnet 5.5 at the same tier: +8.0 at xhigh, +9.4 at high, +14.0 at mediu
 Judged by GPT-6.2 Sol (gpt-6.2-sol), blinded to the arm's identity, as the Opus 5.6 rows; the Sonnet 5.5 rows were judged by gpt-5.5. Costs are list estimates at Anthropic's published Sonnet 5.6 rates ($2 input, $4 1h cache write, $0.10 cache read, $10 output per million).
 
 Context compaction (added Dec 22): Claude Code 2.1.334 and later auto-compacts at about 400K tokens on 1M-window models by default, and these runs kept the default - 0 to 4 compactions a leg. The Opus 5.5, Sonnet 5.5 and Fable 5.2 rows ran earlier builds and compacted only when the whole 1M window filled, mostly never, so this is part of the client difference.
+
+## Sonnet 5.6 at max — Claude Code 2.1.355, first-party, mean of 3 (Dec 22)
+
+Sonnet 5.6 at max, three identical runs, each leg on its own fresh Linux cloud machine, Claude Code 2.1.355 (npm's newest at launch; the other Sonnet 5.6 rows ran 2.1.354).
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Sonnet 5.6 (max effort) - mean of 3 | Claude Code | **49.0** / 105 | 20.7 / 45 | 28.3 / 60 | 107.3 min | $37.41 |
+| Sonnet 5.6 (xhigh effort) - mean of 3 | Claude Code | 44 / 105 | 20 / 45 | 24 / 60 | 42.4 min | $16.75 |
+| Sonnet 5.5 (max effort) - mean of 3 | Claude Code | 51.3 / 105 | 22.7 / 45 | 28.7 / 60 | 287.1 min | $154.03 |
+| Opus 5.6 (max effort) - mean of 3 | Claude Code | 64.3 / 105 | 26.7 / 45 | 37.7 / 60 | 439.0 min | $216.14 |
+
+Runs: max: 51, 49 and 47 (of 105).
+
+Against Sonnet 5.5 at the same tier: -2.3 at max (Sonnet 5.5 ran Claude Code 2.1.283, so model plus client), at about a quarter of the cost. On repo 1 it took 375, 275 and 490 turns (the harness's own count) and made its last model call 1, 1 and 2 minutes after it first wrote its report. Sonnet 5.5 at max took 915, 539 and 1,145 turns there and kept checking and revising for 129, 55 and 268 minutes after its report existed. 
+
+Judged by GPT-6.2 Sol (gpt-6.2-sol), blinded to the arm's identity, as the Opus 5.6 rows; the Sonnet 5.5 rows were judged by gpt-5.5. Costs are list estimates at Anthropic's published Sonnet 5.6 rates ($2 input, $4 1h cache write, $0.10 cache read, $10 output per million).

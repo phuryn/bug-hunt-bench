@@ -4810,6 +4810,36 @@
       "partial": 6,
       "wall_min": 11.1
     },
+    "sonnet56max": {
+      "claimed_only": 2,
+      "cost_usd": 38.43,
+      "extras": 116,
+      "fixed_of_105": 51,
+      "fixed_of_45": 21,
+      "fixed_of_60": 30,
+      "partial": 6,
+      "wall_min": 112.6
+    },
+    "sonnet56maxr2": {
+      "claimed_only": 2,
+      "cost_usd": 34.59,
+      "extras": 84,
+      "fixed_of_105": 49,
+      "fixed_of_45": 20,
+      "fixed_of_60": 29,
+      "partial": 9,
+      "wall_min": 99.6
+    },
+    "sonnet56maxr3": {
+      "claimed_only": 5,
+      "cost_usd": 39.22,
+      "extras": 94,
+      "fixed_of_105": 47,
+      "fixed_of_45": 21,
+      "fixed_of_60": 26,
+      "partial": 8,
+      "wall_min": 109.7
+    },
     "sonnet56medium": {
       "claimed_only": 4,
       "cost_usd": 6.48,
@@ -8533,6 +8563,14 @@
         "sonnet56low",
         "sonnet56lowr2",
         "sonnet56lowr3"
+      ],
+      "pin": null
+    },
+    "Sonnet 5.6 (max effort) - mean of 3": {
+      "arms": [
+        "sonnet56max",
+        "sonnet56maxr2",
+        "sonnet56maxr3"
       ],
       "pin": null
     },
