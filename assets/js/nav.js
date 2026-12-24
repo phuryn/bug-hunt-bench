@@ -1,6 +1,6 @@
-const menu = document.querySelector('.navmenu');
+const menus = [...document.querySelectorAll('.navmenu')];
 
-if (menu) {
+for (const menu of menus) {
   const summary = menu.querySelector('summary');
   document.addEventListener('click', (event) => {
     if (menu.open && !menu.contains(event.target)) menu.open = false;
@@ -17,8 +17,7 @@ export const comparisonIndex = fetch('/data/harness/index.json', { cache: 'no-ca
   .catch(() => []);
 
 comparisonIndex.then((reports) => {
-  if (!menu) return;
-  const links = [...menu.querySelectorAll('.navmenu__item')];
+  const links = menus.flatMap((menu) => [...menu.querySelectorAll('.navmenu__item')]);
   for (const report of reports) {
     const link = links.find((item) => item.getAttribute('href') === `/harness/${report.slug}`);
     if (!link) continue;

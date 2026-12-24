@@ -9,16 +9,16 @@
 import {
   COLUMNS, BAR_SCALE_NOTE, NOTE_MARK, costSentence, firstSentence,
   caveatHref, defHref, methodHref, slugify, fmtDate, el, EFFORT_RANK,
-} from './format.js?v=11e9967a90';
-import { renderHead, renderBody, renderColgroup } from './table.js?v=11e9967a90';
+} from './format.js?v=be65e559b7';
+import { renderHead, renderBody, renderColgroup } from './table.js?v=be65e559b7';
 import {
   renderScatter, AXES, SCALES, scaledAxis, scaleSentence,
-} from './scatter.js?v=11e9967a90';
-import { matchingRuns, renderPicker, refreshGroups } from './selector.js?v=11e9967a90';
-import { exportView } from './export-png.js?v=11e9967a90';
-import { initTheme, hasAdjustedColors } from './theme.js?v=11e9967a90';
-import { renderCoverage, coverageOrderNote, coverageSummaryNote } from './coverage.js?v=11e9967a90';
-import { comparisonIndex } from './nav.js?v=11e9967a90';
+} from './scatter.js?v=be65e559b7';
+import { matchingRuns, renderPicker, refreshGroups } from './selector.js?v=be65e559b7';
+import { exportView } from './export-png.js?v=be65e559b7';
+import { initTheme, hasAdjustedColors } from './theme.js?v=be65e559b7';
+import { renderCoverage, coverageOrderNote, coverageSummaryNote } from './coverage.js?v=be65e559b7';
+import { comparisonIndex } from './nav.js?v=be65e559b7';
 
 const PRESETS = {
   featured: { test: (r) => r.featured === true, name: 'Featured runs' },

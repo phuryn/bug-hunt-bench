@@ -23,11 +23,12 @@
    caveat, a note, a supersession - ride on the cell as a plain title, which
    costs no layout and needs no marker. */
 
+import { MODEL_PAGES } from './model-pages.js?v=be65e559b7';
 import {
   COLUMNS, GROUPS, TOTALS, fmtCost, fmtWall, fmtInt,
   barRatio, barScales, effortSuffix, effortDefKey, defHref, el, svgEl, compareRuns, sampleTitle,
-} from './format.js?v=11e9967a90';
-import { runColor } from './theme.js?v=11e9967a90';
+} from './format.js?v=be65e559b7';
+import { runColor } from './theme.js?v=be65e559b7';
 
 const MOBILE_LABEL = {
   extras: 'Unplanted (not scored)',
@@ -170,7 +171,10 @@ function modelCell(run, glossary) {
   ] : [effortBadge(run, glossary)];
 
   const body = el('span', { class: 'model__body' }, [
-    el('span', { class: 'model__name' }, [run.label || run.model, ' ', ...badges]),
+    el('span', { class: 'model__name' }, [
+      !report && MODEL_PAGES[run.model]
+        ? el('a', { class: 'mlink', href: MODEL_PAGES[run.model], text: run.label || run.model })
+        : (run.label || run.model), ' ', ...badges]),
     el('span', { class: 'model__meta' }, [
       document.createTextNode(meta),
       run.superseded ? document.createTextNode(' ') : null,

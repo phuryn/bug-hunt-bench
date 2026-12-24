@@ -2,8 +2,8 @@
 # www.clarity.ms, the tag itself from a load-balanced [a-z].clarity.ms, and beacons go to
 # *.clarity.ms and c.bing.com - hence those two hosts in script-src, img-src and connect-src
 # (Microsoft's documented allowlist, applied per directive instead of to default-src).
-# frame-src is the one other third-party entry: Substack's subscribe form at the foot of both
-# pages is www.productcompass.pm/embed in an iframe - the newsletter's own origin, not a CDN.
+# frame-src is the one other third-party entry: Substack's subscribe form at the foot of
+# /method is www.productcompass.pm/embed in an iframe - the newsletter's own origin, not a CDN.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
@@ -33,6 +33,9 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /harness/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/models/*
   Cache-Control: public, max-age=0, must-revalidate
 
 /

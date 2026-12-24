@@ -70,7 +70,7 @@ def main() -> int:
             return m.group(0)
         return f"{pre}{path}?v={token}{post}"
 
-    for html in sorted([*ROOT.glob("*.html"), *(ROOT / "harness").glob("*.html")]):
+    for html in sorted([*ROOT.glob("*.html"), *(ROOT / "harness").glob("*.html"), *(ROOT / "models").glob("*.html")]):
         text = html.read_text(encoding="utf-8")
         out = HTML_REF.sub(stamp_html, text)
         if out != text:

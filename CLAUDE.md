@@ -34,9 +34,10 @@ The README leaderboard block (between the `leaderboard:start/end` markers), `ass
   Clarity (`assets/js/clarity.js`, session analytics) with cookies disabled in its project
   settings - verified 2026-09-05: zero cookies after the tag loads and beacons. Its hosts are
   the only non-Google entries in the CSP, bar one: `frame-src` allows the subscribe form at the
-  foot of both pages, which is Substack's own document (`www.productcompass.pm/embed`) on its
+  foot of `/method`, which is Substack's own document (`www.productcompass.pm/embed`) on its
   own origin, with its own scripts and cookies. None of that reaches this site's pages.
-- Two dependency-free exceptions, both run at deploy: `bake-seo.py` writes the title, description,
+- Three dependency-free exceptions, all run at deploy: `bake-models.py` writes one page per model (`/models/<slug>`),
+  the Models menu and the sitemap entries from `data/benchmark.json` (added 2026-12-24); `bake-seo.py` writes the title, description,
   schema date and the Featured runs into `index.html` from `data/benchmark.json` (what a crawler
   without JavaScript reads; added 2026-12-06), then `stamp-assets.py` (see below).
 
@@ -46,6 +47,7 @@ The README leaderboard block (between the `leaderboard:start/end` markers), `ass
 index.html          the board: tick rule, searchable run picker, leaderboard, three charts, coverage, PNG export
 method.html         served at /method: method, caveats, definitions (same data, no duplication)
 harness/*.html      one static shell per harness comparison, served without the .html suffix
+models/*.html       one page per model; written by bake-models.py on every deploy, not committed
 data/benchmark.json GENERATED upstream - read only
 data/harness/       GENERATED upstream - report datasets and menu metadata
 assets/css/site.css all styles, both themes, responsive + print
@@ -55,7 +57,9 @@ assets/js/
   theme.js          theme state, toggle, dark-mode colour rule
   main.js           boot, state, URL sync, hero, selector wiring
   method.js         renders method.html from the same JSON
-  nav.js            Harness Comparisons disclosure and generated menu metadata
+  nav.js            Models and Harness Comparisons menus, and the generated menu metadata
+  model.js          bar widths, colours and theme on a model page (its numbers are already in the HTML)
+  model-pages.js    WRITTEN by bake-models.py: which models have a page, so the table can link them
   report.js         fixed-model reports using the board's table, scatter and coverage renderers
   format.js         vocabularies, formatters, column model, DOM helpers
   table.js          leaderboard: colgroup, sortable head, rows
@@ -65,6 +69,7 @@ assets/js/
   export-png.js     canvas renderer for "Export this view"
 stamp-assets.py     content-hashes CSS/JS URLs; runs on every Netlify deploy
 bake-seo.py         writes title, description and Featured rows into index.html from the JSON; runs first at deploy
+bake-models.py      writes the model pages, the Models menu and their sitemap entries; runs second at deploy
 netlify.toml  _headers  robots.txt  sitemap.xml  og-image.png
 ```
 

@@ -15,7 +15,7 @@
      <html> before the first paint, so a dark-theme visitor never sees a white
      flash. It is a file rather than an inline block because the CSP has no
      'unsafe-inline'. -->
-<script src="/assets/js/theme-boot.js?v=11e9967a90"></script>
+<script src="/assets/js/theme-boot.js?v=be65e559b7"></script>
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bug Hunt Bench">
@@ -38,7 +38,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Inter:wght@400;500;600&amp;display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=11e9967a90">
+<link rel="stylesheet" href="/assets/css/site.css?v=be65e559b7">
+<link rel="stylesheet" href="/assets/css/models.css?v=be65e559b7">
 
 <!-- dateModified is written from data/benchmark.json by bake-seo.py at deploy, and patched again at runtime. -->
 <script type="application/ld+json" id="dataset-schema">
@@ -76,9 +77,9 @@
   ]
 }
 </script>
-<script type="module" src="/assets/js/main.js?v=11e9967a90"></script>
+<script type="module" src="/assets/js/main.js?v=be65e559b7"></script>
 <!-- Microsoft Clarity analytics. A file, not an inline block: the CSP has no 'unsafe-inline'. -->
-<script src="/assets/js/clarity.js?v=11e9967a90" async></script>
+<script src="/assets/js/clarity.js?v=be65e559b7" async></script>
 </head>
 <body>
 <a class="skip-link" href="#leaderboard">Skip to the leaderboard</a>
@@ -89,6 +90,44 @@
     <div class="masthead__right">
       <nav class="masthead__nav" aria-label="Sections">
         <a href="#leaderboard" aria-current="page">The board</a>
+        <!-- models-menu:start -->
+        <details class="navmenu">
+          <summary>Models</summary>
+          <div class="navmenu__panel">
+            <div class="navmenu__group">
+              <p class="navmenu__bench">Newest on the board</p>
+              <a class="navmenu__item" href="/models/mistral-5-flash">
+                <span class="navmenu__title">Mistral 5 Flash</span>
+                <span class="navmenu__meta">49 of 105</span>
+              </a>
+              <a class="navmenu__item" href="/models/opus-5-6">
+                <span class="navmenu__title">Opus 5.6</span>
+                <span class="navmenu__meta">64.3 of 105</span>
+              </a>
+              <a class="navmenu__item" href="/models/sonnet-5-6">
+                <span class="navmenu__title">Sonnet 5.6</span>
+                <span class="navmenu__meta">49 of 105</span>
+              </a>
+              <a class="navmenu__item" href="/models/gemini-helium">
+                <span class="navmenu__title">Gemini Helium</span>
+                <span class="navmenu__meta">45 of 105</span>
+              </a>
+              <a class="navmenu__item" href="/models/deepseek-v4-1-flash-1214">
+                <span class="navmenu__title">DeepSeek V4.1 Flash 1214</span>
+                <span class="navmenu__meta">49 of 105</span>
+              </a>
+              <a class="navmenu__item" href="/models/gpt-6-3-astra">
+                <span class="navmenu__title">GPT-6.3 Astra</span>
+                <span class="navmenu__meta">64.7 of 105</span>
+              </a>
+              <a class="navmenu__item" href="/models/ergo-1-0">
+                <span class="navmenu__title">Ergo 1.0</span>
+                <span class="navmenu__meta">41 of 105</span>
+              </a>
+            </div>
+          </div>
+        </details>
+        <!-- models-menu:end -->
         <details class="navmenu">
           <summary>Harness Comparisons</summary>
           <div class="navmenu__panel">
@@ -165,6 +204,7 @@
       <p class="eyebrow">What this is</p>
       <p>Each run gets the same prompt and one round per repo. An independent judge grades the diff against an answer key the model never sees.</p>
       <p class="bridge__more"><a href="/method">Method, caveats and definitions</a></p>
+      <p class="bridge__maker">From the same maker: <a href="https://afkpilot.com/?utm_source=bughunt&amp;utm_medium=referral&amp;utm_campaign=home-top">AFK Pilot</a>, for Grok Build, Mistral Vibe and more, on your computer and phone.</p>
     </aside>
 
     <figure class="tickrule">
@@ -309,14 +349,19 @@
        every view and never between a reader and a number. The frame is Substack's
        own subscribe document (allowed by frame-src in _headers); the link in the
        sentence is the way in for anyone whose browser blocks third-party frames. -->
-  <section class="coda wrap" aria-label="Subscribe to The Product Compass">
-    <div class="coda__inner">
+  <!-- bake-models.py copies this block onto every model page, with that model's own heading and campaign name -->
+  <section class="coda wrap" aria-label="AFK Pilot">
+    <div class="coda__inner maker">
       <div class="coda__text">
-        <p>Bug Hunt Bench is run by Pawel Huryn, who writes <a href="https://www.productcompass.pm/subscribe">The Product Compass</a>, a newsletter on AI for product managers and builders. Same standards as this board: hands-on, no hype, nothing that was not run first.</p>
+        <p class="eyebrow">From the maker of this bench</p>
+        <h2 class="maker__h">Run Grok Build, Mistral Vibe and more from your phone</h2>
+        <p>I also build AFK Pilot, a free app that runs Grok Build, Mistral Vibe, Muse Code, Antigravity, Claude Code, Codex and DeepSeek in one window. The work runs on your computer, and you follow it, answer questions and approve changes from the <a href="https://play.google.com/store/apps/details?id=com.productcompass.afkpilot&amp;referrer=utm_source%3Dbughunt%26utm_campaign%3Dhome">Android app</a> or any browser.</p>
+        <p class="maker__do"><a class="maker__go" href="https://afkpilot.com/?utm_source=bughunt&amp;utm_medium=referral&amp;utm_campaign=home">Get AFK Pilot</a><a href="https://marketplace.visualstudio.com/items?itemName=PawelHuryn.grok-vscode-phuryn">VS Code extension</a></p>
       </div>
-      <div class="coda__frame">
-        <iframe class="coda__embed" src="https://www.productcompass.pm/embed" width="480" height="320" title="Subscribe to The Product Compass" loading="lazy" scrolling="no"></iframe>
-      </div>
+      <a class="maker__pic" href="https://afkpilot.com/?utm_source=bughunt&amp;utm_medium=referral&amp;utm_campaign=home">
+        <img class="on-light" src="/assets/afk-light.webp" width="1200" height="675" alt="AFK Pilot on a desktop and three phones: Grok Build next to Mistral Vibe, a command to approve, the model picker and the changed files" loading="lazy">
+        <img class="on-dark" src="/assets/afk-dark.webp" width="1200" height="675" alt="AFK Pilot on a desktop and three phones: Grok Build next to Mistral Vibe, a command to approve, the model picker and the changed files" loading="lazy">
+      </a>
     </div>
   </section>
 </main>
@@ -325,6 +370,7 @@
   <div class="wrap footer__inner">
     <p><strong>Bug Hunt Bench</strong> — built and run by <a href="https://www.productcompass.pm">Pawel Huryn</a>. Updated <time id="footer-updated" datetime="">&nbsp;</time>. <a href="/method">How it works, and what it does not tell you</a>. <a href="https://staygreen.io/s/bug-hunt-benchmark" target="_blank" rel="noopener" aria-label="Status (opens in a new tab)">Status</a>.</p>
     <p>Every number on this page is read from <a href="/data/benchmark.json">data/benchmark.json</a>, generated from the <a href="https://github.com/phuryn/bug-hunt-bench/tree/main/results">public scoreboards</a>. Nothing here is typed by hand.</p>
+    <p>Pawel writes <a href="https://www.productcompass.pm/subscribe">The Product Compass</a>, a newsletter on AI for product managers and builders.</p>
   </div>
 </footer>
 </body>

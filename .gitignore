@@ -3,3 +3,5 @@ Thumbs.db
 node_modules/
 .netlify/
 _screenshots/
+# written by bake-models.py on every deploy
+models/

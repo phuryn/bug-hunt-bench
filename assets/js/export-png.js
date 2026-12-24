@@ -12,11 +12,11 @@ import {
   COLUMNS, GROUPS, TOTALS, BAR_SCALE_NOTE, NOTE_MARK, fmtCost, fmtWall, fmtInt,
   fmtDate, barRatio, barScales, effortSuffix, compareRuns, firstSentence,
   costSentence, segmentsText, runName, reportRunNotes, reportFootnotes,
-} from './format.js?v=11e9967a90';
-import { scatterLayout, resolveAxis } from './scatter.js?v=11e9967a90';
-import { coverageLayout, coverageOrderNote, coverageSummaryNote, coverageColor } from './coverage.js?v=11e9967a90';
-import { runColor, activeTheme } from './theme.js?v=11e9967a90';
-import { nRuns } from './table.js?v=11e9967a90';
+} from './format.js?v=be65e559b7';
+import { scatterLayout, resolveAxis } from './scatter.js?v=be65e559b7';
+import { coverageLayout, coverageOrderNote, coverageSummaryNote, coverageColor } from './coverage.js?v=be65e559b7';
+import { runColor, activeTheme } from './theme.js?v=be65e559b7';
+import { nRuns } from './table.js?v=be65e559b7';
 
 const SCALE = 2;
 const PAD = 32;
