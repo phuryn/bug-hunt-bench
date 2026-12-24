@@ -64,7 +64,7 @@ function renderKeys(meta, runs) {
   ]));
   const authors = runs.some((r) => r.authors_harness);
   if (meta.configuration_notes?.length) keys.appendChild(el('div', {}, [
-    el('h3', { text: meta.configuration_count ? 'Context settings' : 'Setup' }),
+    el('h3', { text: 'Setup' }),
     ...meta.configuration_notes.map((text) => el('p', { text })),
   ]));
   if (authors || runs.some((r) => r.native)) keys.appendChild(el('div', {}, [

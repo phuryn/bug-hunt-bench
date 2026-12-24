@@ -5027,7 +5027,7 @@
     "bug-hunt-bench-gpt-6-2-astra": "52a45f610cb889fcbe3e42d03a77d20607274055865d7de6a429c6ca9b1b8311",
     "bug-hunt-bench-gpt-6-2-sol": "8977c9d91774e7cda4d5dd1c5e1c7245d520d3a0df30fe2c50988192d6f856f6",
     "bug-hunt-bench-gpt-6-luna": "280c0b30b0f5519295836f7c3050eb0e49a664b463f84330efc20a89cec9f913",
-    "bug-hunt-bench-mistral-5-flash": "f1c21bf2fe977ad9e0a003cef06bb5e5eaca2d3d2949f3d7ac56d9d12c49dadc",
+    "bug-hunt-bench-mistral-5-flash": "a16840d13ae0d3ff8d56ab12a1f7562e86b2fc324268c1e83111d1058f460f56",
     "terminal-bench-2-1-claude-haiku-5-5": "5f899cad374463ebd8f8544e63a944d209e2f0687cab112c5bbf01fa9b9371db",
     "terminal-bench-2-1-deepseek-v4-1-flash-1017": "b83855c6c861d7a52788a8e6efbe0852cbe8775de4cd81f6da005fc0609a68c0"
   },

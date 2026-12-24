@@ -12,6 +12,56 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
+  <!-- models:start -->
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/gpt-6-3-astra</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/opus-5-6</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/gpt-6-2-astra</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/gemini-4-neon</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/fable-5-2</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/gemini-4-carbon</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/gpt-6-2-sol</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/deepseek-v4-1-flash-1214</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/mistral-5-flash</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/sonnet-5-6</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/gemini-helium</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/ergo-1-0</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <!-- models:end -->
   <url>
     <loc>https://bughunt.productcompass.pm/harness/bug-hunt-bench-deepseek-v4-1-flash-1017</loc>
   </url>
@@ -36,54 +86,4 @@
   <url>
     <loc>https://bughunt.productcompass.pm/harness/terminal-bench-2-1-deepseek-v4-1-flash-1017</loc>
   </url>
-  <!-- models:start -->
-  <url>
-    <loc>https://bughunt.productcompass.pm/models/gpt-6-3-astra</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://bughunt.productcompass.pm/models/opus-5-6</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
-    <loc>https://bughunt.productcompass.pm/models/gpt-6-2-astra</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://bughunt.productcompass.pm/models/gemini-4-neon</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://bughunt.productcompass.pm/models/fable-5-2</loc>
-    <lastmod>2026-11-10</lastmod>
-  </url>
-  <url>
-    <loc>https://bughunt.productcompass.pm/models/gemini-4-carbon</loc>
-    <lastmod>2026-11-13</lastmod>
-  </url>
-  <url>
-    <loc>https://bughunt.productcompass.pm/models/gpt-6-2-sol</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://bughunt.productcompass.pm/models/deepseek-v4-1-flash-1214</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://bughunt.productcompass.pm/models/mistral-5-flash</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://bughunt.productcompass.pm/models/sonnet-5-6</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
-    <loc>https://bughunt.productcompass.pm/models/gemini-helium</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://bughunt.productcompass.pm/models/ergo-1-0</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <!-- models:end -->
 </urlset>
