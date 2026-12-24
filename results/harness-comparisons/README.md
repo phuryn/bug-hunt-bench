@@ -8,3 +8,4 @@ the rest.
 |---|---|---|---|---|
 | DeepSeek V4.1 Flash 1017 | 5 | 10 | [deepseek-v4.1-flash-1017](deepseek-v4.1-flash-1017/) | [site](https://bughunt.productcompass.pm/harness/bug-hunt-bench-deepseek-v4-1-flash-1017) |
 | Amazon Ergo 1.0 | 3 | 4 | [amazon-ergo-1.0](amazon-ergo-1.0/) | [site](https://bughunt.productcompass.pm/harness/bug-hunt-bench-amazon-ergo-1-0) |
+| Mistral 5 Flash | 3 or 5, at 3 effort levels | 2 | [mistral-5-flash](mistral-5-flash/) | [site](https://bughunt.productcompass.pm/harness/bug-hunt-bench-mistral-5-flash) |

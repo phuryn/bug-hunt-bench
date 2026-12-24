@@ -1,0 +1,7 @@
+harness,version,effort,runs,fixed_run_1,fixed_run_2,fixed_run_3,fixed_run_4,fixed_run_5,mean_fixed,wall_minutes_per_run,cost_per_run_usd
+mistral-vibe,3.2.9,max,3,46,53,48,,,49.0,88.1,12.17
+mistral-vibe,3.2.9,high,3,47,47,41,,,45.0,46.0,6.96
+claude-code,2.1.321,max,5,50,43,36,42,42,42.6,48.1,4.06
+mistral-vibe,3.2.9,low,3,42,43,41,,,42.0,26.2,4.17
+claude-code,2.1.321,high,5,39,37,42,40,46,40.8,32.7,3.64
+claude-code,2.1.321,low,5,34,40,44,37,37,38.4,28.0,2.79
