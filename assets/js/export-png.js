@@ -200,7 +200,10 @@ function drawHarness(ctx, T, run, c, baseline, mark) {
   const nameFont = `600 14px ${SANS}`;
   text(ctx, name, x, baseline, nameFont, T.ink);
   let tagX = x + ctx.measureText(name).width + 6;
+  // The same tags as the row on screen, the effort first (a report with several efforts has a row per harness and effort).
+  const suffix = effortSuffix(run);
   const tags = [
+    run.effort ? [`${String(run.effort).toUpperCase()}${suffix ? ` · ${suffix}` : ''}`, []] : null,
     run.native ? ['NATIVE', []] : null,
     run.authors_harness ? ['AUTHOR’S HARNESS', [2, 2]] : null,
   ].filter(Boolean);
