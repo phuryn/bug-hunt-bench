@@ -5317,3 +5317,24 @@ Runs: max: 51, 49 and 47 (of 105).
 Against Sonnet 5.5 at the same tier: -2.3 at max (Sonnet 5.5 ran Claude Code 2.1.283, so model plus client), at about a quarter of the cost. On repo 1 it took 375, 275 and 490 turns (the harness's own count) and made its last model call 1, 1 and 2 minutes after it first wrote its report. Sonnet 5.5 at max took 915, 539 and 1,145 turns there and kept checking and revising for 129, 55 and 268 minutes after its report existed. 
 
 Judged by GPT-6.2 Sol (gpt-6.2-sol), blinded to the arm's identity, as the Opus 5.6 rows; the Sonnet 5.5 rows were judged by gpt-5.5. Costs are list estimates at Anthropic's published Sonnet 5.6 rates ($2 input, $4 1h cache write, $0.10 cache read, $10 output per million).
+
+## Mistral 5 Flash in Mistral Vibe CLI 3.2.9 — max, high and low, mean of 3 each (Dec 24)
+
+Mistral 5 Flash in Mistral's own agent, Vibe CLI 3.2.9, with the new system prompt Mistral is rolling out for it, at all three effort levels, three identical runs each. The prompt is not in the 3.2.9 package: it comes from Mistral's experiment service, and was applied here with Vibe's own switches. The Claude Code rows are from Dec 20, same API, five runs each.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Mistral 5 Flash (max effort, Mistral Vibe CLI 3.2.9) - mean of 3 | Mistral Vibe CLI 3.2.9 / Mistral API | **49.0** / 105 | 23.7 / 45 | 25.3 / 60 | 88.2 min | $12.18 |
+| Mistral 5 Flash (high effort, Mistral Vibe CLI 3.2.9) - mean of 3 | Mistral Vibe CLI 3.2.9 / Mistral API | **45.0** / 105 | 22 / 45 | 23 / 60 | 45.9 min | $6.97 |
+| Mistral 5 Flash (low effort, Mistral Vibe CLI 3.2.9) - mean of 3 | Mistral Vibe CLI 3.2.9 / Mistral API | **42.0** / 105 | 19.7 / 45 | 22.3 / 60 | 26.2 min | $4.16 |
+| Mistral 5 Flash (max effort, Mistral API) - mean of 5 | Claude Code / Mistral API | 42.6 / 105 | 19.2 / 45 | 23.4 / 60 | 48.1 min | $4.06 |
+| Mistral 5 Flash (high effort, Mistral API) - mean of 5 | Claude Code / Mistral API | 40.8 / 105 | 17.6 / 45 | 23.2 / 60 | 32.7 min | $3.64 |
+| Mistral 5 Flash (low effort, Mistral API) - mean of 5 | Claude Code / Mistral API | 38.4 / 105 | 17 / 45 | 21.4 / 60 | 27.9 min | $2.79 |
+
+Runs in Vibe: max 46, 53 and 48; high 47, 47 and 41; low 42, 43 and 41 of 105. Against Claude Code: +6.4 at max, +4.2 at high and +3.6 at low. Max > high > low in both harnesses, with overlapping runs. A Vibe run costs more at every level.
+
+One of the three max runs fixed repo-1 bug #11, which no published run had fixed before, so the count of never-fixed bugs goes from 17 to 16. It is a one-run event.
+
+With a row in its lab's own harness, the model's board rows are now the Vibe ones; the Claude Code rows moved to its harness comparison page. One of those runs, at low, holds the only fix ever of bug #54, which still counts as fixed.
+
+Cost is token math at Mistral's list price ($0.21 input, $0.025 cache read, $0.60 output per million). Judged by Grok, blinded to the arm's identity.

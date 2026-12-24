@@ -298,3 +298,6 @@ Sonnet 5.6 (high effort) - mean of 3,Claude Code,43.7,20.7,23.0,66.3,27.1,10.46
 Sonnet 5.6 (medium effort) - mean of 3,Claude Code,37.3,20.0,17.3,47.7,13.6,7.08
 Sonnet 5.6 (low effort) - mean of 3,Claude Code,38.3,19.3,19.0,44.3,10.5,5.32
 Sonnet 5.6 (max effort) - mean of 3,Claude Code,49.0,20.7,28.3,98.0,107.3,37.41
+"Mistral 5 Flash (low effort, Mistral Vibe CLI 3.2.9) - mean of 3",Mistral Vibe CLI 3.2.9 / Mistral API,42.0,19.7,22.3,73.0,26.2,4.16
+"Mistral 5 Flash (high effort, Mistral Vibe CLI 3.2.9) - mean of 3",Mistral Vibe CLI 3.2.9 / Mistral API,45.0,22.0,23.0,77.3,45.9,6.97
+"Mistral 5 Flash (max effort, Mistral Vibe CLI 3.2.9) - mean of 3",Mistral Vibe CLI 3.2.9 / Mistral API,49.0,23.7,25.3,86.7,88.2,12.18

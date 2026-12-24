@@ -190,7 +190,7 @@ function showUnavailableRuns(missing) {
     if (row.report_slug) reports.set(row.report_slug, row.model);
   }
   links.replaceChildren(...Array.from(reports, ([slug, model]) =>
-    el('a', { href: `/harness/${slug}`, text: `${model} harness comparison (high effort)` })));
+    el('a', { href: `/harness/${slug}`, text: `${model} harness comparison` })));
 }
 
 function clearUnavailableRuns() {
