@@ -179,7 +179,7 @@ function showUnavailableRuns(missing) {
   const count = missing.length === 1 ? '1 run in this link is' : `${missing.length} runs in this link are`;
   const moved = new Map((DATA.harness_comparison_runs || []).map((r) => [slugify(r.id), r]));
   const movedRows = missing.map((slug) => moved.get(slug)).filter(Boolean);
-  const rule = 'keeps each model in its lab’s own harness when available.';
+  const rule = 'keeps each model in its lab’s own harness when available, in the newest version tested.';
   const detail = movedRows.length === missing.length
     ? `The board ${rule}`
     : movedRows.length ? `Some moved because the board ${rule} See the run records for the others.`

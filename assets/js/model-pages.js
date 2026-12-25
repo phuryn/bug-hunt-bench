@@ -11,5 +11,6 @@ export const MODEL_PAGES = {
   "Mistral 5 Flash": "/models/mistral-5-flash",
   "Sonnet 5.6": "/models/sonnet-5-6",
   "Gemini Helium": "/models/gemini-helium",
+  "Mistral 5 Nano": "/models/mistral-5-nano",
   "Ergo 1.0": "/models/ergo-1-0"
 };

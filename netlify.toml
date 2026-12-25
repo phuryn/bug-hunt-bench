@@ -116,3 +116,13 @@
   from = "/harness/bug-hunt-bench-mistral-5-flash.html"
   to = "/harness/bug-hunt-bench-mistral-5-flash"
   status = 301
+
+[[redirects]]
+  from = "/harness/bug-hunt-bench-mistral-5-nano"
+  to = "/harness/bug-hunt-bench-mistral-5-nano.html"
+  status = 200
+
+[[redirects]]
+  from = "/harness/bug-hunt-bench-mistral-5-nano.html"
+  to = "/harness/bug-hunt-bench-mistral-5-nano"
+  status = 301

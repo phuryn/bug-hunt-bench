@@ -5338,3 +5338,22 @@ One of the three max runs fixed repo-1 bug #11, which no published run had fixed
 With a row in its lab's own harness, the model's board rows are now the Vibe ones; the Claude Code rows moved to its harness comparison page. One of those runs, at low, holds the only fix ever of bug #54, which still counts as fixed.
 
 Cost is token math at Mistral's list price ($0.21 input, $0.025 cache read, $0.60 output per million). Judged by Grok, blinded to the arm's identity.
+
+## Mistral 5 Nano in Mistral Vibe CLI 3.2.9 — max, high and low, means of 3 and 5 (Dec 24-25)
+
+Mistral 5 Nano in Mistral's own agent, Vibe CLI 3.2.9, with the new system prompt Mistral is rolling out for it, at all three effort levels, three identical runs at max and low and five at high: the setup of the Mistral 5 Flash wave above. High's runs 4 and 5 were added after its first three (43, 49 and 43) came out level with max. The 3.2.7 rows are from Dec 21, same API, three runs each, with the system prompt built into that version.
+
+| Row | Harness | Score | Repo 1 | Repo 2 | Wall | Cost |
+|---|---|---|---|---|---|---|
+| Mistral 5 Nano (max effort, Mistral Vibe CLI 3.2.9) - mean of 3 | Mistral Vibe CLI 3.2.9 / Mistral API | **44.3** / 105 | 20.7 / 45 | 23.7 / 60 | 69.1 min | $8.17 |
+| Mistral 5 Nano (high effort, Mistral Vibe CLI 3.2.9) - mean of 5 | Mistral Vibe CLI 3.2.9 / Mistral API | **42.0** / 105 | 19.4 / 45 | 22.6 / 60 | 36.2 min | $4.07 |
+| Mistral 5 Nano (low effort, Mistral Vibe CLI 3.2.9) - mean of 3 | Mistral Vibe CLI 3.2.9 / Mistral API | **36.0** / 105 | 17.3 / 45 | 18.7 / 60 | 18.6 min | $2.03 |
+| Mistral 5 Nano (max effort, Mistral Vibe) - mean of 3 | Mistral Vibe CLI 3.2.7 / Mistral API | 39.7 / 105 | 15 / 45 | 24.7 / 60 | 85.6 min | $6.82 |
+| Mistral 5 Nano (high effort, Mistral Vibe) - mean of 3 | Mistral Vibe CLI 3.2.7 / Mistral API | 32.3 / 105 | 16.3 / 45 | 16 / 60 | 37.2 min | $2.21 |
+| Mistral 5 Nano (low effort, Mistral Vibe) - mean of 3 | Mistral Vibe CLI 3.2.7 / Mistral API | 25.7 / 105 | 7 / 45 | 18.7 / 60 | 24.6 min | $1.34 |
+
+Runs in 3.2.9: max 39, 44 and 50; high 43, 49, 43, 39 and 36; low 35, 38 and 35 of 105. Against 3.2.7: +4.6 at max, +9.7 at high and +10.3 at low. The version and the prompt both changed, so the difference can't be put down to either one alone.
+
+The model's board rows are now the 3.2.9 ones; the 3.2.7 rows moved to its harness comparison page.
+
+Cost is token math at Mistral's list price ($0.105 input, $0.0125 cache read, $0.30 output per million). Judged by Grok, blinded to the arm's identity.

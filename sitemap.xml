@@ -2,64 +2,68 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bughunt.productcompass.pm/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/method</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <!-- models:start -->
   <url>
     <loc>https://bughunt.productcompass.pm/models/gpt-6-3-astra</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/models/opus-5-6</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/models/gpt-6-2-astra</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/models/gemini-4-neon</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/models/fable-5-2</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/models/gemini-4-carbon</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/models/gpt-6-2-sol</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/models/deepseek-v4-1-flash-1214</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/models/mistral-5-flash</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/models/sonnet-5-6</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/models/gemini-helium</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/models/mistral-5-nano</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/models/ergo-1-0</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <!-- models:end -->
   <url>
@@ -79,6 +83,9 @@
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/harness/bug-hunt-bench-mistral-5-flash</loc>
+  </url>
+  <url>
+    <loc>https://bughunt.productcompass.pm/harness/bug-hunt-bench-mistral-5-nano</loc>
   </url>
   <url>
     <loc>https://bughunt.productcompass.pm/harness/terminal-bench-2-1-claude-haiku-5-5</loc>

@@ -104,6 +104,25 @@
     "runs_label": "3 effort levels"
   },
   {
+    "slug": "bug-hunt-bench-mistral-5-nano",
+    "bench": "Bug Hunt Bench",
+    "model": "Mistral 5 Nano",
+    "harness_count": 1,
+    "runs_per_harness": null,
+    "title": "Bug Hunt Bench · Mistral 5 Nano",
+    "board_model": "Mistral 5 Nano",
+    "score_total": 105,
+    "other_harness_count": 0,
+    "updated": "2026-12-25",
+    "configuration_count": 2,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ],
+    "runs_label": "3 effort levels"
+  },
+  {
     "slug": "terminal-bench-2-1-claude-haiku-5-5",
     "bench": "Terminal-Bench 2.1",
     "model": "Claude Haiku 5.5",

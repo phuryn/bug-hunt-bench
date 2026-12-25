@@ -138,7 +138,10 @@ function comparisonLink(report) {
   return report ? el('a', {
     class: 'picker__out',
     href: `/harness/${report.slug}`,
-    text: `Same model in ${report.other_harness_count} other harness${report.other_harness_count === 1 ? '' : 'es'} →`,
+    // no other harness: the report compares versions of the one on the board (Mistral 5 Nano, Vibe CLI 3.2.9 and 3.2.7)
+    text: report.other_harness_count
+      ? `Same model in ${report.other_harness_count} other harness${report.other_harness_count === 1 ? '' : 'es'} →`
+      : 'Same model in an older version of its harness →',
   }) : null;
 }
 
